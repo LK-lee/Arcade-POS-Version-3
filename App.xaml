@@ -1,0 +1,821 @@
+﻿<Application x:Class="arcadeAdminPanel.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:fa="http://schemas.awesome.incremented/wpf/xaml/fontawesome.sharp"
+             xmlns:local="clr-namespace:arcadeAdminPanel">
+    <Application.Resources>
+
+      
+       <!--Normal Menu CSS-->
+        <Style x:Key="menuButton" TargetType="Button">
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="Foreground" Value="#707db2"/>
+            <Setter Property="Margin" Value="0 0 0 5"/>
+            <Setter Property="Height" Value="45"/>
+            <Setter Property="FocusVisualStyle" Value="{x:Null}"/>
+            <Setter Property="Tag" Value="#6673b7"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}" BorderThickness="4 0 0 0" BorderBrush="Transparent">
+                            <ContentPresenter HorizontalAlignment="Stretch" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+
+
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Foreground" Value="#bccaf1"/>
+                    <Setter Property="Tag" Value="#7071f0" />
+                    <Setter Property="Background">
+                        <Setter.Value>
+                            <LinearGradientBrush StartPoint="0,0.5" EndPoint="1,0.5" >
+                                <GradientStop Color="#31407b" Offset="0"/>
+                                <GradientStop Color="#495385" Offset="1"/>
+                            </LinearGradientBrush>
+                        </Setter.Value>
+                    </Setter>
+
+                    <Setter Property="Template">
+                        <Setter.Value>
+                            <ControlTemplate TargetType="Button">
+                                <Border Background="{TemplateBinding Background}" BorderThickness="4 0 0 0" BorderBrush="#a5a1f5">
+                                    <ContentPresenter HorizontalAlignment="Stretch" VerticalAlignment="Center"/>
+                                </Border>
+                            </ControlTemplate>
+                        </Setter.Value>
+                    </Setter>
+
+                </Trigger>
+            </Style.Triggers>
+
+        </Style>
+        <Style x:Key="menuButtonIcon" TargetType="fa:IconImage">
+            <Setter Property="Width" Value="23"/>
+            <Setter Property="Height" Value="23"/>
+            <Setter Property="Margin" Value="35 0 20 0"/>
+            <Setter Property="Foreground" Value="White"/>
+            <!-- <Setter Property="Foreground" Value="{Binding Path=Tag,RelativeSource={RelativeSource FindAncestor,AncestorType={x:Type Button}}}"/> -->
+        </Style>
+        <Style x:Key="menuButtonText" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="Foreground" Value="White"/>
+            <!-- <Setter Property="Foreground" Value="{Binding Path=Foreground,RelativeSource={RelativeSource FindAncestor,AncestorType={x:Type Button}}}"/> -->
+        </Style>
+
+        <!--Active Menu CSS-->
+        <Style x:Key="menuButtonActive" TargetType="Button">
+
+            <Setter Property="Background">
+                <Setter.Value>
+                    <LinearGradientBrush StartPoint="0,0.5" EndPoint="1,0.5" >
+                        <GradientStop Color="#31407b" Offset="0"/>
+                        <GradientStop Color="#495385" Offset="3"/>
+                    </LinearGradientBrush>
+                </Setter.Value>
+            </Setter>
+
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="Margin" Value="0 0 0 5"/>
+            <Setter Property="Height" Value="45"/>
+            <Setter Property="FocusVisualStyle" Value="{x:Null}"/>
+            <Setter Property="Tag" Value="#7071f0"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}" BorderThickness="4 0 0 0" BorderBrush="#a5a1f5">
+                            <ContentPresenter HorizontalAlignment="Stretch" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+        <Style x:Key="ActiveMenuButtonIcon" TargetType="fa:IconImage">
+            <Setter Property="Width" Value="23"/>
+            <Setter Property="Height" Value="23"/>
+            <Setter Property="Margin" Value="35 0 20 0"/>
+            <Setter Property="Foreground" Value="Black"/>
+            <!-- <Setter Property="Foreground" Value="{Binding Path=Tag,RelativeSource={RelativeSource FindAncestor,AncestorType={x:Type Button}}}"/> -->
+        </Style>
+        <Style x:Key="ActiveMenuButtonText" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="Foreground" Value="Black"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <!-- <Setter Property="Foreground" Value="{Binding Path=Foreground,RelativeSource={RelativeSource FindAncestor,AncestorType={x:Type Button}}}"/> -->
+        </Style>
+
+
+        <Style x:Key="topMenuButton" TargetType="Button">
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="Foreground" Value="#9eabe2"/>
+            <Setter Property="Margin" Value="5 0 0 0"/>
+            <Setter Property="Height" Value="30"/>
+            <Setter Property="Width" Value="80"/>
+            <Setter Property="FocusVisualStyle" Value="{x:Null}"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}" CornerRadius="15">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+
+
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="#5b60c4"/>
+                    <Setter Property="Foreground" Value="#ffffff" />
+
+
+                </Trigger>
+            </Style.Triggers>
+
+        </Style>
+
+
+        <!-- ToggleButton Style with Rounded Corners, Hover Effect, and Active State -->
+        <!-- I am not Using this in the rechnage buttons  i am going to write new css for it -->
+        <Style x:Key="RoundedToggleButtonStyle" TargetType="ToggleButton">
+            <Setter Property="Width" Value="100"/>
+            <Setter Property="Height" Value="40"/>
+            <Setter Property="Margin" Value="5"/>
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="Foreground" Value="Black"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="BorderBrush" Value="SkyBlue"/>
+            <Setter Property="BorderThickness" Value="2"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ToggleButton">
+                        <Border Background="{TemplateBinding Background}" 
+                                BorderBrush="{TemplateBinding BorderBrush}" 
+                                BorderThickness="{TemplateBinding BorderThickness}" 
+                                CornerRadius="10" Padding="5">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+
+            <!-- Trigger for Hover Effect -->
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="LightBlue"/>
+                    <Setter Property="BorderBrush" Value="Black"/>
+                </Trigger>
+
+                <!-- Trigger for Active (Pressed) Effect -->
+                <Trigger Property="IsPressed" Value="True">
+                    <Setter Property="Background" Value="MediumSeaGreen"/>
+                    <Setter Property="BorderBrush" Value="MediumSeaGreen"/>
+                    <Setter Property="Foreground" Value="White"/>
+                </Trigger>
+
+                <!-- Trigger for Active (Checked) State -->
+                <Trigger Property="IsChecked" Value="True">
+                    <Setter Property="Background" Value="MediumSeaGreen"/>
+                    <Setter Property="BorderBrush" Value="MediumSeaGreen"/>
+                    <Setter Property="Foreground" Value="White"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+        
+        <!-- NEw Recharge Toogle Buttons -->
+        <Style x:Key="RechargeToggleButtonStyle" TargetType="ToggleButton">
+            <!-- Layout setters removed — sizes are set directly on each button in the Grid -->
+            <Setter Property="Background"         Value="#fff"/>
+            <Setter Property="Foreground"         Value="#000"/>
+            <Setter Property="FontWeight"         Value="SemiBold"/>
+            <Setter Property="FontSize"           Value="13"/>
+            <Setter Property="FontFamily"         Value="Segoe UI"/>
+            <Setter Property="BorderBrush"        Value="#2A4A6A"/>
+            <Setter Property="BorderThickness"    Value="1.5"/>
+            <Setter Property="HorizontalAlignment" Value="Stretch"/>
+            <Setter Property="VerticalAlignment"   Value="Stretch"/>
+            <Setter Property="Cursor"             Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ToggleButton">
+                        <Border x:Name="rootBorder"
+                        Background="{TemplateBinding Background}"
+                        BorderBrush="{TemplateBinding BorderBrush}"
+                        BorderThickness="{TemplateBinding BorderThickness}"
+                        CornerRadius="10">
+                            <!-- Inner teal top-highlight line (glassy feel) -->
+                            <Grid>
+                                <Border x:Name="topShine"
+                                VerticalAlignment="Top"
+                                Height="1"
+                                Margin="12 2 12 0"
+                                CornerRadius="4"
+                                Opacity="0.25">
+                                    <Border.Background>
+                                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                                            <GradientStop Color="Transparent" Offset="0"/>
+                                            <GradientStop Color="#76D7C4"     Offset="0.5"/>
+                                            <GradientStop Color="Transparent" Offset="1"/>
+                                        </LinearGradientBrush>
+                                    </Border.Background>
+                                </Border>
+                                <ContentPresenter HorizontalAlignment="Center"
+                                          VerticalAlignment="Center"/>
+                            </Grid>
+                        </Border>
+
+                        <ControlTemplate.Triggers>
+
+                            <!-- Hover: subtle teal tint + brighter border -->
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="rootBorder" Property="Background">
+                                    <Setter.Value>
+                                        <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                                            <GradientStop Color="#1A3A50" Offset="0"/>
+                                            <GradientStop Color="#0E2535" Offset="1"/>
+                                        </LinearGradientBrush>
+                                    </Setter.Value>
+                                </Setter>
+                                <Setter TargetName="rootBorder" Property="BorderBrush"  Value="#76D7C4"/>
+                                <Setter Property="Foreground" Value="#76D7C4"/>
+                                <Setter TargetName="topShine" Property="Opacity" Value="0.55"/>
+                            </Trigger>
+
+                            <!-- Pressed: deep teal flash -->
+                            <Trigger Property="IsPressed" Value="True">
+                                <Setter TargetName="rootBorder" Property="Background">
+                                    <Setter.Value>
+                                        <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                                            <GradientStop Color="#0F6E56" Offset="0"/>
+                                            <GradientStop Color="#085041" Offset="1"/>
+                                        </LinearGradientBrush>
+                                    </Setter.Value>
+                                </Setter>
+                                <Setter TargetName="rootBorder" Property="BorderBrush" Value="#76D7C4"/>
+                                <Setter Property="Foreground" Value="White"/>
+                            </Trigger>
+
+                            <!-- Checked: glowing teal selected state -->
+                            <Trigger Property="IsChecked" Value="True">
+                                <Setter TargetName="rootBorder" Property="Background">
+                                    <Setter.Value>
+                                        <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                                            <GradientStop Color="#1D9E75" Offset="0"/>
+                                            <GradientStop Color="#0F6E56" Offset="1"/>
+                                        </LinearGradientBrush>
+                                    </Setter.Value>
+                                </Setter>
+                                <Setter TargetName="rootBorder" Property="BorderBrush" Value="#76D7C4"/>
+                                <Setter Property="Foreground" Value="White"/>
+                                <Setter TargetName="topShine" Property="Opacity" Value="0.7"/>
+                            </Trigger>
+
+                            <!-- Checked + Hover: keep selected look, slightly brighter -->
+                            <MultiTrigger>
+                                <MultiTrigger.Conditions>
+                                    <Condition Property="IsChecked"    Value="True"/>
+                                    <Condition Property="IsMouseOver"  Value="True"/>
+                                </MultiTrigger.Conditions>
+                                <Setter TargetName="rootBorder" Property="Background">
+                                    <Setter.Value>
+                                        <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                                            <GradientStop Color="#25B887" Offset="0"/>
+                                            <GradientStop Color="#1D9E75" Offset="1"/>
+                                        </LinearGradientBrush>
+                                    </Setter.Value>
+                                </Setter>
+                                <Setter Property="Foreground" Value="White"/>
+                            </MultiTrigger>
+
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!--Submit Button Styles of Reset,Back,Submit-->
+        <!-- Reset Button Style for "Back" and "Reset" -->
+        <Style x:Key="ResetButtonStyle" TargetType="Button">
+            <Setter Property="Background" Value="#0056b3"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="BorderBrush" Value="#0056b3"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Style.Triggers>
+                <!-- Hover Effect for Reset Button -->
+                <DataTrigger Binding="{Binding IsMouseOver, RelativeSource={RelativeSource Self}}" Value="True">
+                    <Setter Property="Background" Value="White"/>
+                    <!-- Lighter Reset on Hover -->
+                    <Setter Property="BorderBrush" Value="#dc3545"/>
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+
+
+        <!-- Bootstrap Back Button Style for "Submit" -->
+        <Style x:Key="BackButton" TargetType="Button">
+            <Setter Property="Background" Value="#007bff"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="BorderBrush" Value="#007bff"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Style.Triggers>
+                <!-- Hover Effect for Back Button -->
+                <DataTrigger Binding="{Binding IsMouseOver, RelativeSource={RelativeSource Self}}" Value="True">
+                    <Setter Property="Background" Value="Green"/>
+                    <!-- Change background to Green on hover -->
+                    <Setter Property="Foreground" Value="Black"/>
+                    <!-- Change text color to Black on hover -->
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+
+
+
+
+        <!-- Bootstrap Success Button Style for "Submit" -->
+        <Style x:Key="BootstrapSuccessButtonStyle" TargetType="Button">
+            <Setter Property="Background" Value="#28a745"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="BorderBrush" Value="#28a745"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Style.Triggers>
+                <!-- Hover Effect for Success Button -->
+                <DataTrigger Binding="{Binding IsMouseOver, RelativeSource={RelativeSource Self}}" Value="True">
+                    <Setter Property="Foreground" Value="Black"/>
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+
+
+
+
+
+
+
+
+        <!--Table Styles-->
+
+        <Style x:Key="DataGridStyle" TargetType="DataGrid">
+            <Setter Property="AutoGenerateColumns" Value="False"/>
+            <Setter Property="HorizontalAlignment" Value="Stretch"/>
+            <Setter Property="VerticalAlignment" Value="Stretch"/>
+            <Setter Property="Margin" Value="10"/>
+            <Setter Property="BorderBrush" Value="#ccc"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="FontFamily" Value="Segoe UI"/>
+            <Setter Property="FontSize" Value="14"/>
+        </Style>
+
+        <!-- Header Style -->
+        <Style x:Key="HeaderStyle" TargetType="DataGridColumnHeader">
+            <Setter Property="Background" Value="#f8f9fa"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="black"/>
+            <Setter Property="HorizontalContentAlignment" Value="Center"/>
+            <Setter Property="Height" Value="40"/>
+        </Style>
+
+        <!-- Row Style -->
+        <Style x:Key="RowStyle" TargetType="DataGridRow">
+            <Setter Property="Background" Value="white"/>
+            <Setter Property="Height" Value="35"/>
+        </Style>
+
+        <!-- Cell Style -->
+        <Style x:Key="CellStyle" TargetType="DataGridCell">
+            <Setter Property="Padding" Value="10"/>
+            <Setter Property="HorizontalContentAlignment" Value="Center"/>
+        </Style>
+
+
+
+
+        <Style TargetType="DataGrid">
+            <Style.Setters>
+                <Setter Property="DataGrid.ItemsSource" Value="{Binding}" />
+            </Style.Setters>
+        </Style>
+
+
+        <Style x:Key="titleHead" TargetType="Label">
+            <Setter Property="Foreground" Value="#ffffff"/>
+            <Setter Property="FontSize" Value="20"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Margin" Value="5"/>
+        </Style>
+        
+        <Style x:Key="formLabel" TargetType="Label">
+            <Setter Property="Foreground" Value="#ffffff"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="FontFamily" Value="Arial"/>
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="Margin" Value="5 0 0 0"/>
+        </Style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- Style for the Circular Card -->
+        <Style x:Key="CircularCardStyle" TargetType="Border">
+            <Setter Property="Width" Value="100"/>
+            <Setter Property="Height" Value="100"/>
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="Margin" Value="10"/>
+            <Setter Property="BorderBrush" Value="Gray"/>
+            <Setter Property="BorderThickness" Value="2"/>
+            <Setter Property="CornerRadius" Value="50"/>
+            <Setter Property="Effect">
+                <Setter.Value>
+                    <DropShadowEffect BlurRadius="10" ShadowDepth="2" Color="Gray"/>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Style for the Label -->
+        <Style x:Key="CenteredLabelStyle" TargetType="Label">
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="FontSize" Value="24"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            
+            
+        </Style>
+
+
+
+        <!-- Game Info Table Status Column Styles -->
+        <Style x:Key="statusActiveInactive" TargetType="TextBlock">
+            <Setter Property="Foreground" Value="Black" />
+            <Style.Triggers>
+                <DataTrigger Binding="{Binding Status}" Value="Active">
+                    <Setter Property="Foreground" Value="Green" />
+                </DataTrigger>
+                <DataTrigger Binding="{Binding Status}" Value="Inactive">
+                    <Setter Property="Foreground" Value="Red" />
+                </DataTrigger>
+            </Style.Triggers>
+        </Style>
+
+
+<!-- ====================================================================
+                        Game Datatable Revenue Datatable
+     ==================================================================== -->
+        <!-- Add these styles to your App.xaml within the <Application.Resources> section -->
+
+        <!-- DataTable Container -->
+        <Style x:Key="dataTableContainer" TargetType="Border">
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="CornerRadius" Value="8"/>
+            <Setter Property="Padding" Value="0"/>
+            <Setter Property="Effect">
+                <Setter.Value>
+                    <DropShadowEffect Color="#000000" 
+                              Opacity="0.15" 
+                              BlurRadius="10" 
+                              ShadowDepth="2" 
+                              Direction="270"/>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- DataTable Label -->
+        <Style x:Key="dataTableLabel" TargetType="TextBlock">
+            <Setter Property="FontFamily" Value="Segoe UI"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="Foreground" Value="#333333"/>
+        </Style>
+
+        <!-- DataTable ComboBox -->
+        <Style x:Key="dataTableComboBox" TargetType="ComboBox">
+            <Setter Property="FontFamily" Value="Segoe UI"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="Padding" Value="8 5"/>
+            <Setter Property="BorderBrush" Value="#dcdcdc"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Background" Value="White"/>
+        </Style>
+
+        <!-- DataTable Search Box -->
+        <Style x:Key="dataTableSearchBox" TargetType="TextBox">
+            <Setter Property="FontFamily" Value="Segoe UI"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="Padding" Value="8 5"/>
+            <Setter Property="BorderBrush" Value="#dcdcdc"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+        </Style>
+
+        <!-- DataGrid Style -->
+        <Style x:Key="dataTableGrid" TargetType="DataGrid">
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="BorderBrush" Value="#dee2e6"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="RowBackground" Value="White"/>
+            <Setter Property="AlternatingRowBackground" Value="#f9f9f9"/>
+            <Setter Property="FontFamily" Value="Segoe UI"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="HorizontalGridLinesBrush" Value="#dee2e6"/>
+            <Setter Property="VerticalGridLinesBrush" Value="Transparent"/>
+        </Style>
+
+        <!-- DataTable Column Header -->
+        <Style x:Key="dataTableColumnHeader" TargetType="DataGridColumnHeader">
+            <Setter Property="Background" Value="#f8f9fa"/>
+            <Setter Property="Foreground" Value="#333333"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="Padding" Value="12 10"/>
+            <Setter Property="BorderBrush" Value="#dee2e6"/>
+            <Setter Property="BorderThickness" Value="0 0 0 2"/>
+            <Setter Property="HorizontalContentAlignment" Value="Left"/>
+        </Style>
+
+        <!-- DataTable Cell Style -->
+        <Style x:Key="dataTableCell" TargetType="TextBlock">
+            <Setter Property="Padding" Value="12 8"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="Foreground" Value="#333333"/>
+        </Style>
+
+        <!-- DataTable Action Button -->
+        <Style x:Key="dataTableActionButton" TargetType="Button">
+            <Setter Property="Background" Value="#007bff"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="Padding" Value="10 4"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                        CornerRadius="3"
+                        Padding="{TemplateBinding Padding}">
+                            <ContentPresenter HorizontalAlignment="Center"
+                                      VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="#0056b3"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+
+        <!-- DataTable Action Button Danger -->
+        <Style x:Key="dataTableActionButtonDanger" TargetType="Button">
+            <Setter Property="Background" Value="#dc3545"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="FontSize" Value="12"/>
+            <Setter Property="Padding" Value="10 4"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                        CornerRadius="3"
+                        Padding="{TemplateBinding Padding}">
+                            <ContentPresenter HorizontalAlignment="Center"
+                                      VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="#c82333"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+
+        <!-- DataTable Pagination Button -->
+        <Style x:Key="dataTablePaginationButton" TargetType="Button">
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="Foreground" Value="#007bff"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="Padding" Value="10 6"/>
+            <Setter Property="Margin" Value="2 0"/>
+            <Setter Property="BorderBrush" Value="#dee2e6"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="MinWidth" Value="40"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                        BorderBrush="{TemplateBinding BorderBrush}"
+                        BorderThickness="{TemplateBinding BorderThickness}"
+                        CornerRadius="3"
+                        Padding="{TemplateBinding Padding}">
+                            <ContentPresenter HorizontalAlignment="Center"
+                                      VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="#e9ecef"/>
+                </Trigger>
+                <Trigger Property="IsEnabled" Value="False">
+                    <Setter Property="Foreground" Value="#6c757d"/>
+                    <Setter Property="Opacity" Value="0.6"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+
+        <!-- DataTable Pagination Button Active -->
+        <Style x:Key="dataTablePaginationButtonActive" TargetType="Button">
+            <Setter Property="Background" Value="#007bff"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="Padding" Value="10 6"/>
+            <Setter Property="Margin" Value="2 0"/>
+            <Setter Property="BorderBrush" Value="#007bff"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="MinWidth" Value="40"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border Background="{TemplateBinding Background}"
+                        BorderBrush="{TemplateBinding BorderBrush}"
+                        BorderThickness="{TemplateBinding BorderThickness}"
+                        CornerRadius="3"
+                        Padding="{TemplateBinding Padding}">
+                            <ContentPresenter HorizontalAlignment="Center"
+                                      VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+
+
+
+
+        <!-- ═══════════════════════════════════════════════════════
+     darkDatePicker — used on addJoinDate / editjoindate
+     ═══════════════════════════════════════════════════════ -->
+        <Style x:Key="darkDatePicker" TargetType="DatePicker">
+            <Setter Property="Background"               Value="#0d1b2e"/>
+            <Setter Property="Foreground"               Value="#e0e8ff"/>
+            <Setter Property="BorderBrush"              Value="#2a4a6a"/>
+            <Setter Property="BorderThickness"          Value="1"/>
+            <Setter Property="FontFamily"               Value="Segoe UI"/>
+            <Setter Property="FontSize"                 Value="14"/>
+            <Setter Property="FontWeight"               Value="SemiBold"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+            <Setter Property="Padding"                  Value="6 0"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="DatePicker">
+                        <Border x:Name="dpBorder"
+                        Background="{TemplateBinding Background}"
+                        BorderBrush="{TemplateBinding BorderBrush}"
+                        BorderThickness="{TemplateBinding BorderThickness}"
+                        CornerRadius="4">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="Auto"/>
+                                </Grid.ColumnDefinitions>
+
+                                <DatePickerTextBox x:Name="PART_TextBox"
+                                           Grid.Column="0"
+                                           Background="Transparent"
+                                           Foreground="{TemplateBinding Foreground}"
+                                           BorderThickness="0"
+                                           Padding="{TemplateBinding Padding}"
+                                           VerticalContentAlignment="{TemplateBinding VerticalContentAlignment}"
+                                           CaretBrush="#76D7C4"
+                                           SelectionBrush="#76D7C4"/>
+
+                                <Button x:Name="PART_Button"
+                                Grid.Column="1"
+                                Width="30"
+                                Focusable="False"
+                                Background="Transparent"
+                                BorderThickness="0"
+                                Cursor="Hand">
+                                    <Button.Template>
+                                        <ControlTemplate TargetType="Button">
+                                            <Border Background="{TemplateBinding Background}" CornerRadius="0 4 4 0">
+                                                <Path Data="M2,3 H4 V1 H6 V3 H10 V1 H12 V3 H14 V15 H2 Z"
+                                              Stroke="#76D7C4" StrokeThickness="1.4"
+                                              Width="14" Height="14" Stretch="Uniform"
+                                              HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                            </Border>
+                                        </ControlTemplate>
+                                    </Button.Template>
+                                </Button>
+
+                                <Popup x:Name="PART_Popup"
+                               AllowsTransparency="True"
+                               Placement="Bottom"
+                               PlacementTarget="{Binding ElementName=dpBorder}"
+                               StaysOpen="False"/>
+                            </Grid>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsKeyboardFocusWithin" Value="True">
+                                <Setter TargetName="dpBorder" Property="BorderBrush"     Value="#76D7C4"/>
+                                <Setter TargetName="dpBorder" Property="BorderThickness" Value="1.5"/>
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter TargetName="dpBorder" Property="Opacity" Value="0.45"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- ═══════════════════════════════════════════════════════
+     viewFieldCard — card tile in the View User panel
+     ═══════════════════════════════════════════════════════ -->
+        <Style x:Key="viewFieldCard" TargetType="Border">
+            <Setter Property="Margin"          Value="5 4"/>
+            <Setter Property="Padding"         Value="14 10"/>
+            <Setter Property="CornerRadius"    Value="8"/>
+            <Setter Property="BorderThickness" Value="1.5 0 0 0"/>
+            <Setter Property="BorderBrush"     Value="#76D7C4"/>
+            <Setter Property="Background">
+                <Setter.Value>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                        <GradientStop Color="#0d1b2e" Offset="0"/>
+                        <GradientStop Color="#122740" Offset="1"/>
+                    </LinearGradientBrush>
+                </Setter.Value>
+            </Setter>
+            <Setter Property="Effect">
+                <Setter.Value>
+                    <DropShadowEffect Color="#000000" Opacity="0.35"
+                              BlurRadius="8" ShadowDepth="2" Direction="270"/>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- ═══════════════════════════════════════════════════════
+     viewFieldLabel — ALL-CAPS caption inside each card
+     ═══════════════════════════════════════════════════════ -->
+        <Style x:Key="viewFieldLabel" TargetType="TextBlock">
+            <Setter Property="FontFamily"  Value="Segoe UI"/>
+            <Setter Property="FontSize"    Value="10"/>
+            <Setter Property="FontWeight"  Value="SemiBold"/>
+            <Setter Property="Foreground"  Value="#76D7C4"/>
+            <Setter Property="Margin"      Value="0 0 0 4"/>
+            <Setter Property="Opacity"     Value="0.85"/>
+        </Style>
+
+        <!-- ═══════════════════════════════════════════════════════
+     viewFieldValue — data value text inside each card
+     ═══════════════════════════════════════════════════════ -->
+        <Style x:Key="viewFieldValue" TargetType="TextBlock">
+            <Setter Property="FontFamily"   Value="Segoe UI"/>
+            <Setter Property="FontSize"     Value="14"/>
+            <Setter Property="FontWeight"   Value="SemiBold"/>
+            <Setter Property="Foreground"   Value="#e0e8ff"/>
+            <Setter Property="TextTrimming" Value="CharacterEllipsis"/>
+        </Style>
+
+
+
+
+
+
+
+
+
+
+
+    </Application.Resources>
+</Application>

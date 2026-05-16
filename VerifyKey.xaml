@@ -1,0 +1,97 @@
+﻿<Window x:Class="arcadeAdminPanel.VerifyKey"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:fa="http://schemas.awesome.incremented/wpf/xaml/fontawesome.sharp"
+        mc:Ignorable="d"
+        Title="VerifyKey" Height="750" Width="1200" WindowState="Maximized" WindowStyle="None" ResizeMode="NoResize">
+    <Grid>
+        <!-- Main Background Color -->
+        <Grid.Background>
+            <LinearGradientBrush StartPoint="0.2,0" EndPoint="0.5,2">
+                <GradientStop Color="#09203F" Offset="0"/>
+                <GradientStop Color="#000" Offset="1"/>
+            </LinearGradientBrush>
+        </Grid.Background>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <!--Username with menu Items-->
+
+
+
+        <Border Grid.Column="1" CornerRadius="20 20 20 20" Background="#ffffff"  Width="650" Height="400">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="auto"/>
+                    <RowDefinition Height="auto"/>
+                    <RowDefinition Height="auto"/>
+                </Grid.RowDefinitions>
+
+                <Border  Grid.Row="0" Margin="15">
+                    <Label Content="License Key Update" FontSize="30" FontWeight="Bold" HorizontalAlignment="Center" FontFamily="sans" />
+                </Border>
+
+                <Border Grid.Row="2" Margin="18 25 18 0">
+                    <Grid>
+                        <Grid.RowDefinitions>
+                            <RowDefinition Height="*"/>
+                            <RowDefinition Height="*"/>
+                            <RowDefinition Height="*"/>
+                        </Grid.RowDefinitions>
+
+                        <StackPanel Grid.Row="0" Margin="5">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="auto"/>
+                                </Grid.ColumnDefinitions>
+                                <Label Grid.Column="0" Content="Generated Finger Print Key" Foreground="Black" FontFamily="Arial" FontWeight="SemiBold" FontSize="18"/>
+                                <Button Grid.Column="1" Width="50"  Click ="CopyKeyButton_Click"  Style="{StaticResource ResetButtonStyle}">
+                                    <fa:IconImage Icon="Copy" Foreground="White" Height="25"/>
+                                </Button>
+                            </Grid>
+                            <TextBox x:Name="HardwareKeyTextBox" Height="60" BorderBrush="Black" BorderThickness="2" VerticalContentAlignment="Center" FontSize="20" FontWeight="SemiBold" FontFamily="sans" Foreground="Gray" IsReadOnly="True" />
+                        </StackPanel>
+
+                        <StackPanel Grid.Row="1" Margin="5">
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="auto"/>
+                                </Grid.ColumnDefinitions>
+                                <Label Grid.Column="0" Content="Paste Subscription Key" Foreground="Black" FontFamily="Arial" FontWeight="SemiBold" FontSize="18"/>
+                                <Button Grid.Column="1" Width="50" Click ="PastKeyButton_Click"  Style="{StaticResource BootstrapSuccessButtonStyle}">
+                                    <fa:IconImage Icon="Paste" Foreground="White" Height="25"/>
+                                </Button>
+                            </Grid>
+
+                            <TextBox  x:Name="SubscriptionKeyTextBox" Height="60" BorderBrush="Black" BorderThickness="2" VerticalContentAlignment="Center"  FontSize="16"  FontWeight="SemiBold" FontFamily="sans"  Foreground="Gray" IsReadOnly="True" />
+                        </StackPanel>
+
+                        <Border Grid.Row="2" CornerRadius="10,10,10,10" Margin="0 30 0 0" >
+
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+
+                                <Border Grid.Column="1" Margin="10 0 0 0" Cursor="Hand" MouseEnter="Border_MouseEnter" MouseLeave="Border_MouseLeave">
+                                    <Border.Background>
+                                        <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                                            <GradientStop Color="#000" Offset="0"/>
+                                            <GradientStop Color="#09203F" Offset="1"/>
+                                        </LinearGradientBrush>
+                                    </Border.Background>
+                                    <Label Content="Verify Key" FontSize="20" FontWeight="SemiBold" VerticalContentAlignment="Center" HorizontalAlignment="Center" Foreground="White"  Cursor="Hand"  MouseDown="VerifyKeyButton_Click"/>
+                                </Border>
+                            </Grid>
+                        </Border>
+                    </Grid>
+                </Border>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>

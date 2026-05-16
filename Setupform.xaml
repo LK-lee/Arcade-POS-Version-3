@@ -1,0 +1,99 @@
+﻿<Window x:Class="arcadeAdminPanel.Setupform"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:fa="http://schemas.awesome.incremented/wpf/xaml/fontawesome.sharp"
+        mc:Ignorable="d"
+        Title="Setupform"  Background="Black" Height="750" Width="1200" WindowState="Maximized" WindowStyle="None">
+    <Grid>
+        <!-- Main Background Color -->
+        <Grid.Background>
+            <LinearGradientBrush StartPoint="0.2,0" EndPoint="0.5,3">
+                <GradientStop Color="#09203F" Offset="0"/>
+                <GradientStop Color="#000" Offset="1"/>
+            </LinearGradientBrush>
+        </Grid.Background>
+
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <!--Username with menu Items-->
+
+
+        <Border Grid.Row="1" Margin="50 150 100 100" Height="450" Width="700"  CornerRadius="15" BorderBrush="Black" BorderThickness="2.5" Visibility="Visible">
+            <!-- Background Gradient -->
+            <Border.Background>
+                <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1.5">
+                    <GradientStop Color="#09203F" Offset="0" />
+                    <GradientStop Color="#000" Offset="1" />
+                </LinearGradientBrush>
+            </Border.Background>
+
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="auto"/>
+                    <RowDefinition Height="auto"/>
+                    <RowDefinition Height="auto"/>
+                    <RowDefinition Height="auto"/>
+
+
+                </Grid.RowDefinitions>
+
+                <Label Grid.Row="0"  Content=" Application Settings" Style="{StaticResource titleHead}"/>
+
+
+                <StackPanel Grid.Row="1">
+                    <Label Content="IP Address" FontSize="20" Foreground="White" Margin="10 40 0 0" FontWeight="SemiBold"/>
+
+                    <!-- Use a Grid to place the TextBox and Button side by side -->
+                    <Grid Margin="10 10 0 0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*" />
+                            <!-- TextBox takes available space -->
+                            <ColumnDefinition Width="Auto" />
+                            <!-- Button takes minimal space -->
+                        </Grid.ColumnDefinitions>
+
+                        <!-- TextBox -->
+                        <TextBox x:Name="IpAddressTextBox" Height="40" Grid.Column="0" IsReadOnly="True" FontSize="20" FontWeight="SemiBold" Foreground="DarkBlue" Background="LightGray" />
+
+                        <!-- Copy Button -->
+                        <Button  Height="40" Width="60" Grid.Column="1" Margin="5,0,10,0" Click="CopyButton_Click" Style="{ StaticResource ResetButtonStyle}"
+         >
+                            <fa:IconImage Icon="Copy" Foreground="White" Height="25"/>
+                        </Button>
+                    </Grid>
+                </StackPanel>
+
+
+                <StackPanel Grid.Row="2" Margin="0 20 0 0">
+                    <Label Content="Domain Name" FontSize="20" Foreground="White" Margin="10 0 0 0" FontWeight="SemiBold"/>
+                    <TextBox Name="NameInput" Height="40" FontSize="20" Margin="10 0 0 0"/>
+                </StackPanel>
+
+
+
+
+                <StackPanel Grid.Row="3"  Margin="0 45 0 0">
+
+                    <Grid>
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+                        <StackPanel Grid.Column="0" Margin="10 0 10 0">
+                            <Button Content="Close" Style="{StaticResource ResetButtonStyle}" Height="40" Margin="5 0 0 0" Click="backToDashbaord_Click" />
+                        </StackPanel>
+                        <StackPanel Grid.Column="1" Margin="10 0 10 0">
+                            <Button Name="SaveButton" Content="Submit" Style="{StaticResource BootstrapSuccessButtonStyle}" Height="40" Margin="5 0 0 0" Click="SaveButton_Click" />
+
+                        </StackPanel>
+                    </Grid>
+
+                </StackPanel>
+
+            </Grid>
+        </Border>
+    </Grid>
+</Window>

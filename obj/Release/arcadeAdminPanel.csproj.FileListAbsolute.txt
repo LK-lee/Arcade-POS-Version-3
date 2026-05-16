@@ -1,0 +1,447 @@
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\arcadeAdminPanel.exe.config
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\arcadeAdminPanel.exe
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\arcadeAdminPanel.pdb
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\EntityFramework.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\EntityFramework.SqlServer.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\FontAwesome.Sharp.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\Newtonsoft.Json.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\System.Buffers.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\System.CodeDom.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\System.Data.SQLite.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\System.Data.SQLite.EF6.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\System.Data.SQLite.Linq.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\System.IO.Pipelines.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\System.Memory.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\System.Net.Http.Json.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\System.Numerics.Vectors.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\System.Security.Cryptography.Cng.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\System.Text.Encodings.Web.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\System.Text.Json.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\System.Threading.Tasks.Extensions.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\System.ValueTuple.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\EntityFramework.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\EntityFramework.SqlServer.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\Newtonsoft.Json.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\System.Buffers.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\System.CodeDom.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\System.Data.SQLite.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\System.IO.Pipelines.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\System.Memory.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\System.Net.Http.Json.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\System.Numerics.Vectors.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\System.Security.Cryptography.Cng.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\System.Text.Encodings.Web.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\System.Text.Json.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\System.Threading.Tasks.Extensions.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Release\System.ValueTuple.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\arcadeAdminPanel.csproj.AssemblyReference.cache
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\PaymentDetails.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\Settings.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\Setupform.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\User Controls\InfoCard.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\VerifyKey.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\CardDetails.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\GameInfo.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\Login.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\MainWindow.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\ManageUsers.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\NewCard.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\PaymentDetails.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\Recharge.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\RechargePlans.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\Settings.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\Setupform.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\Subscription.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\SuperAdmin.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\User Controls\InfoCard.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\VerifyKey.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\App.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\GeneratedInternalTypeHelper.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\arcadeAdminPanel_MarkupCompile.cache
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\arcadeAdminPanel_MarkupCompile.lref
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\App.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\CardDetails.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\GameInfo.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\Login.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\MainWindow.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\ManageUsers.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\NewCard.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\Recharge.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\RechargePlans.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\Subscription.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\SuperAdmin.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\arcadeAdminPanel.g.resources
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\arcadeAdminPanel.Properties.Resources.resources
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\arcadeAdminPanel.csproj.GenerateResource.cache
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\arcadeAdminPanel.csproj.CoreCompileInputs.cache
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\arcadeAd.07F51764.Up2Date
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\arcadeAdminPanel.exe
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Release\arcadeAdminPanel.pdb
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\arcadeAdminPanel.exe.config
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\arcadeAdminPanel.exe
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\arcadeAdminPanel.pdb
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\EntityFramework.dll
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\EntityFramework.SqlServer.dll
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\FontAwesome.Sharp.dll
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\Newtonsoft.Json.dll
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\System.Buffers.dll
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\System.CodeDom.dll
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\System.Data.SQLite.dll
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\System.Data.SQLite.EF6.dll
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\System.Data.SQLite.Linq.dll
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\System.IO.Pipelines.dll
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\System.Memory.dll
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\System.Net.Http.Json.dll
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\System.Numerics.Vectors.dll
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\System.Security.Cryptography.Cng.dll
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\System.Text.Encodings.Web.dll
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\System.Text.Json.dll
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\System.Threading.Tasks.Extensions.dll
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\System.ValueTuple.dll
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\EntityFramework.xml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\EntityFramework.SqlServer.xml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\Newtonsoft.Json.xml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\System.Buffers.xml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\System.CodeDom.xml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\System.Data.SQLite.xml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\System.IO.Pipelines.xml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\System.Memory.xml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\System.Net.Http.Json.xml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\System.Numerics.Vectors.xml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\System.Security.Cryptography.Cng.xml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\System.Text.Encodings.Web.xml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\System.Text.Json.xml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\System.Threading.Tasks.Extensions.xml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\bin\Release\System.ValueTuple.xml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\arcadeAdminPanel.csproj.AssemblyReference.cache
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\arcadeAdminPanel.exe.config
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\PaymentDetails.baml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\Settings.baml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\Setupform.baml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\User Controls\InfoCard.baml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\VerifyKey.baml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\CardDetails.g.cs
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\GameInfo.g.cs
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\Login.g.cs
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\MainWindow.g.cs
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\ManageUsers.g.cs
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\NewCard.g.cs
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\PaymentDetails.g.cs
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\Recharge.g.cs
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\RechargePlans.g.cs
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\Settings.g.cs
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\Setupform.g.cs
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\Subscription.g.cs
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\SuperAdmin.g.cs
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\User Controls\InfoCard.g.cs
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\VerifyKey.g.cs
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\App.g.cs
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\GeneratedInternalTypeHelper.g.cs
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\arcadeAdminPanel_MarkupCompile.cache
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\arcadeAdminPanel_MarkupCompile.lref
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\App.baml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\CardDetails.baml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\GameInfo.baml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\Login.baml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\MainWindow.baml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\ManageUsers.baml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\NewCard.baml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\Recharge.baml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\RechargePlans.baml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\Subscription.baml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\SuperAdmin.baml
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\arcadeAdminPanel.g.resources
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\arcadeAdminPanel.Properties.Resources.resources
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\arcadeAdminPanel.csproj.GenerateResource.cache
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\arcadeAdminPanel.csproj.CoreCompileInputs.cache
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\arcadeAd.07F51764.Up2Date
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\arcadeAdminPanel.exe
+C:\Users\kleel\OneDrive\Desktop\Dot Net\WPF Applications\FAP\obj\Release\arcadeAdminPanel.pdb
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\arcadeAdminPanel.exe.config
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\arcadeAdminPanel.exe
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\arcadeAdminPanel.pdb
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\EntityFramework.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\EntityFramework.SqlServer.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\FontAwesome.Sharp.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\Newtonsoft.Json.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\System.Buffers.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\System.CodeDom.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\System.Data.SQLite.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\System.Data.SQLite.EF6.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\System.Data.SQLite.Linq.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\System.IO.Pipelines.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\System.Memory.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\System.Net.Http.Json.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\System.Numerics.Vectors.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\System.Security.Cryptography.Cng.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\System.Text.Encodings.Web.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\System.Text.Json.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\System.Threading.Tasks.Extensions.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\System.ValueTuple.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\EntityFramework.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\EntityFramework.SqlServer.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\Newtonsoft.Json.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\System.Buffers.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\System.CodeDom.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\System.Data.SQLite.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\System.IO.Pipelines.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\System.Memory.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\System.Net.Http.Json.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\System.Numerics.Vectors.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\System.Security.Cryptography.Cng.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\System.Text.Encodings.Web.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\System.Text.Json.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\System.Threading.Tasks.Extensions.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Release\System.ValueTuple.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\arcadeAdminPanel.csproj.AssemblyReference.cache
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\arcadeAdminPanel.exe.config
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\PaymentDetails.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\Settings.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\Setupform.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\User Controls\InfoCard.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\VerifyKey.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\CardDetails.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\DayScaleStats.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\GameHistory.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\GameInfo.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\Login.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\MainWindow.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\ManageUsers.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\NewCard.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\PaymentDetails.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\Recharge.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\RechargePlans.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\Settings.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\Setupform.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\Subscription.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\SuperAdmin.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\User Controls\InfoCard.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\VerifyKey.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\App.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\GeneratedInternalTypeHelper.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\arcadeAdminPanel_MarkupCompile.cache
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\arcadeAdminPanel_MarkupCompile.lref
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\App.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\CardDetails.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\DayScaleStats.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\GameHistory.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\GameInfo.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\Login.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\MainWindow.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\ManageUsers.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\NewCard.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\Recharge.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\RechargePlans.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\Subscription.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\SuperAdmin.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\arcadeAdminPanel.g.resources
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\arcadeAdminPanel.Properties.Resources.resources
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\arcadeAdminPanel.csproj.GenerateResource.cache
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\arcadeAdminPanel.csproj.CoreCompileInputs.cache
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\arcadeAd.07F51764.Up2Date
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\arcadeAdminPanel.exe
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\arcadeAdminPanel.pdb
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\PremiumCustomers.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Release\PremiumCustomers.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\arcadeAdminPanel.exe.config
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\arcadeAdminPanel.exe
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\arcadeAdminPanel.pdb
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\EntityFramework.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\EntityFramework.SqlServer.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\FontAwesome.Sharp.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\Newtonsoft.Json.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\System.Buffers.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\System.CodeDom.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\System.Data.SQLite.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\System.Data.SQLite.EF6.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\System.Data.SQLite.Linq.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\System.IO.Pipelines.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\System.Memory.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\System.Net.Http.Json.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\System.Numerics.Vectors.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\System.Security.Cryptography.Cng.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\System.Text.Encodings.Web.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\System.Text.Json.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\System.Threading.Tasks.Extensions.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\System.ValueTuple.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\EntityFramework.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\EntityFramework.SqlServer.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\Newtonsoft.Json.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\System.Buffers.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\System.CodeDom.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\System.Data.SQLite.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\System.IO.Pipelines.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\System.Memory.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\System.Net.Http.Json.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\System.Numerics.Vectors.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\System.Security.Cryptography.Cng.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\System.Text.Encodings.Web.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\System.Text.Json.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\System.Threading.Tasks.Extensions.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\System.ValueTuple.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\arcadeAdminPanel.csproj.AssemblyReference.cache
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\PaymentDetails.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\Settings.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\Setupform.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\User Controls\InfoCard.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\VerifyKey.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\CardDetails.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\DayScaleStats.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\GameHistory.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\GameInfo.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\Login.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\MainWindow.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\ManageUsers.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\NewCard.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\PaymentDetails.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\PremiumCustomers.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\Recharge.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\RechargePlans.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\Settings.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\Setupform.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\Subscription.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\SuperAdmin.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\User Controls\InfoCard.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\VerifyKey.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\App.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\GeneratedInternalTypeHelper.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\arcadeAdminPanel_MarkupCompile.cache
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\arcadeAdminPanel_MarkupCompile.lref
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\App.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\CardDetails.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\DayScaleStats.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\GameHistory.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\GameInfo.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\Login.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\MainWindow.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\ManageUsers.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\NewCard.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\PremiumCustomers.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\Recharge.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\RechargePlans.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\Subscription.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\SuperAdmin.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\arcadeAdminPanel.g.resources
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\arcadeAdminPanel.Properties.Resources.resources
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\arcadeAdminPanel.csproj.GenerateResource.cache
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\arcadeAdminPanel.csproj.CoreCompileInputs.cache
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\arcadeAd.07F51764.Up2Date
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\arcadeAdminPanel.exe
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\arcadeAdminPanel.pdb
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\arcadeAdminPanel.exe.config
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\arcadeAdminPanel.exe
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\arcadeAdminPanel.pdb
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\EntityFramework.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\EntityFramework.SqlServer.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\FontAwesome.Sharp.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\Newtonsoft.Json.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\System.Buffers.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\System.CodeDom.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\System.Data.SQLite.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\System.Data.SQLite.EF6.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\System.Data.SQLite.Linq.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\System.IO.Pipelines.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\System.Memory.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\System.Net.Http.Json.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\System.Numerics.Vectors.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\System.Security.Cryptography.Cng.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\System.Text.Encodings.Web.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\System.Text.Json.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\System.Threading.Tasks.Extensions.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\System.ValueTuple.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\EntityFramework.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\EntityFramework.SqlServer.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\Newtonsoft.Json.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\System.Buffers.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\System.CodeDom.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\System.Data.SQLite.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\System.IO.Pipelines.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\System.Memory.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\System.Net.Http.Json.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\System.Numerics.Vectors.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\System.Security.Cryptography.Cng.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\System.Text.Encodings.Web.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\System.Text.Json.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\System.Threading.Tasks.Extensions.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\System.ValueTuple.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\arcadeAdminPanel.csproj.AssemblyReference.cache
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\PaymentDetails.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\Settings.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\Setupform.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\User Controls\InfoCard.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\VerifyKey.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\CardDetails.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\CardReplacement.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\DayScaleStats.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\GameHistory.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\GameInfo.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\Login.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\MainWindow.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\ManageUsers.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\NewCard.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\PaymentDetails.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\PremiumCustomers.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\Recharge.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\RechargePlans.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\Settings.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\Setupform.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\Subscription.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\SuperAdmin.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\User Controls\InfoCard.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\VerifyKey.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\App.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\GeneratedInternalTypeHelper.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\arcadeAdminPanel_MarkupCompile.cache
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\arcadeAdminPanel_MarkupCompile.lref
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\App.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\CardDetails.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\CardReplacement.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\DayScaleStats.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\GameHistory.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\GameInfo.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\Login.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\MainWindow.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\ManageUsers.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\NewCard.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\PremiumCustomers.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\Recharge.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\RechargePlans.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\Subscription.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\SuperAdmin.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\arcadeAdminPanel.g.resources
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\arcadeAdminPanel.Properties.Resources.resources
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\arcadeAdminPanel.csproj.GenerateResource.cache
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\arcadeAdminPanel.csproj.CoreCompileInputs.cache
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\arcadeAd.07F51764.Up2Date
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\arcadeAdminPanel.exe
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\arcadeAdminPanel.pdb
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\arcadeAdminPanel.exe.manifest
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Release\arcadeAdminPanel.application
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\arcadeAdminPanel.exe.manifest
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Release\arcadeAdminPanel.application
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\arcadeAdminPanel.exe.manifest
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Release\arcadeAdminPanel.application
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\CardReplacement.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\CardReplacement.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\arcadeAdminPanel.exe.manifest
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\arcadeAdminPanel.application

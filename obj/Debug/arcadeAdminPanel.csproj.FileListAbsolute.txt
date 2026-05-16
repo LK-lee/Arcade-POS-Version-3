@@ -1,0 +1,1095 @@
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\arcadeAdminPanel.exe
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\System.Data.SQLite.dll
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\arcadeAdminPanel.csproj.AssemblyReference.cache
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\NewCard.baml
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\User Controls\InfoCard.baml
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\MainWindow.g.cs
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\NewCard.g.cs
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\User Controls\InfoCard.g.cs
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\App.g.cs
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\arcadeAdminPanel_MarkupCompile.cache
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\arcadeAdminPanel_MarkupCompile.lref
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\arcadeAdminPanel.exe.config
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\arcadeAdminPanel.pdb
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\EntityFramework.dll
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\EntityFramework.xml
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\System.Data.SQLite.xml
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\App.baml
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\MainWindow.baml
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\arcadeAdminPanel.g.resources
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\arcadeAdminPanel.Properties.Resources.resources
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\arcadeAdminPanel.csproj.GenerateResource.cache
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\arcadeAdminPanel.csproj.CoreCompileInputs.cache
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\arcadeAd.07F51764.Up2Date
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\arcadeAdminPanel.exe
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\arcadeAdminPanel.pdb
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\Newtonsoft.Json.dll
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\Newtonsoft.Json.xml
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\System.Buffers.dll
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\System.IO.Pipelines.dll
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\System.Memory.dll
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\System.Net.Http.Json.dll
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\System.Text.Json.dll
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\System.ValueTuple.dll
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\System.Buffers.xml
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\System.IO.Pipelines.xml
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\System.Memory.xml
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\System.Net.Http.Json.xml
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\System.Text.Json.xml
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\kleel\source\repos\arcadeAdminPanel\bin\Debug\System.ValueTuple.xml
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\Recharge.g.cs
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\Recharge.baml
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\CardDetails.g.cs
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\CardDetails.baml
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\RechargePlans.g.cs
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\RechargePlans.baml
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\GameInfo.g.cs
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\GameInfo.baml
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\Login.g.cs
+C:\Users\kleel\source\repos\arcadeAdminPanel\obj\Debug\Login.baml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\arcadeAdminPanel.exe.config
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\arcadeAdminPanel.exe
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\arcadeAdminPanel.pdb
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\EntityFramework.dll
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\System.Buffers.dll
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\System.Data.SQLite.dll
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\System.IO.Pipelines.dll
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\System.Memory.dll
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\System.Net.Http.Json.dll
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\System.Text.Json.dll
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\System.ValueTuple.dll
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\EntityFramework.xml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\System.Buffers.xml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\System.Data.SQLite.xml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\System.IO.Pipelines.xml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\System.Memory.xml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\System.Net.Http.Json.xml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\System.Text.Json.xml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\System.ValueTuple.xml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\arcadeAdminPanel.csproj.AssemblyReference.cache
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\User Controls\InfoCard.baml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\CardDetails.g.cs
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\GameInfo.g.cs
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\Login.g.cs
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\MainWindow.g.cs
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\NewCard.g.cs
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\Recharge.g.cs
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\RechargePlans.g.cs
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\User Controls\InfoCard.g.cs
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\App.g.cs
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\arcadeAdminPanel_MarkupCompile.cache
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\arcadeAdminPanel_MarkupCompile.lref
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\App.baml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\CardDetails.baml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\GameInfo.baml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\Login.baml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\MainWindow.baml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\NewCard.baml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\Recharge.baml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\RechargePlans.baml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\arcadeAdminPanel.g.resources
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\arcadeAdminPanel.Properties.Resources.resources
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\arcadeAdminPanel.csproj.GenerateResource.cache
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\arcadeAdminPanel.csproj.CoreCompileInputs.cache
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\arcadeAd.07F51764.Up2Date
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\arcadeAdminPanel.exe
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\arcadeAdminPanel.pdb
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\Settings.baml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\Settings.g.cs
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\ManageUsers.g.cs
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\PaymentDetails.g.cs
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\ManageUsers.baml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\PaymentDetails.baml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\Subscription.g.cs
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\SuperAdmin.g.cs
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\Subscription.baml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\SuperAdmin.baml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\VerifyKey.g.cs
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\obj\Debug\VerifyKey.baml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\System.CodeDom.dll
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\System.Security.Cryptography.Cng.dll
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\System.CodeDom.xml
+C:\Users\Narayana\Desktop\WPF Application\arcadeAdminPanel\bin\Debug\System.Security.Cryptography.Cng.xml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\arcadeAdminPanel.exe.config
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\arcadeAdminPanel.exe
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\arcadeAdminPanel.pdb
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\EntityFramework.dll
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\Newtonsoft.Json.dll
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\System.Buffers.dll
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\System.CodeDom.dll
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\System.Data.SQLite.dll
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\System.IO.Pipelines.dll
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\System.Memory.dll
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\System.Net.Http.Json.dll
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\System.Security.Cryptography.Cng.dll
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\System.Text.Json.dll
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\System.ValueTuple.dll
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\EntityFramework.xml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\Newtonsoft.Json.xml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\System.Buffers.xml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\System.CodeDom.xml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\System.Data.SQLite.xml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\System.IO.Pipelines.xml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\System.Memory.xml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\System.Net.Http.Json.xml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\System.Security.Cryptography.Cng.xml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\System.Text.Json.xml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\bin\Debug\System.ValueTuple.xml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\arcadeAdminPanel.csproj.AssemblyReference.cache
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\PaymentDetails.baml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\Settings.baml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\User Controls\InfoCard.baml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\CardDetails.g.cs
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\GameInfo.g.cs
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\Login.g.cs
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\MainWindow.g.cs
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\ManageUsers.g.cs
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\NewCard.g.cs
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\PaymentDetails.g.cs
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\Recharge.g.cs
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\RechargePlans.g.cs
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\Settings.g.cs
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\Subscription.g.cs
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\SuperAdmin.g.cs
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\User Controls\InfoCard.g.cs
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\VerifyKey.g.cs
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\App.g.cs
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\arcadeAdminPanel_MarkupCompile.cache
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\arcadeAdminPanel_MarkupCompile.lref
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\App.baml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\CardDetails.baml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\GameInfo.baml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\Login.baml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\MainWindow.baml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\ManageUsers.baml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\NewCard.baml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\Recharge.baml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\RechargePlans.baml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\Subscription.baml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\SuperAdmin.baml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\VerifyKey.baml
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\arcadeAdminPanel.g.resources
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\arcadeAdminPanel.Properties.Resources.resources
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\arcadeAdminPanel.csproj.GenerateResource.cache
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\arcadeAdminPanel.csproj.CoreCompileInputs.cache
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\arcadeAd.07F51764.Up2Date
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\arcadeAdminPanel.exe
+C:\Users\kleel\OneDrive\Desktop\aPos\FuntimeArcadePos\obj\Debug\arcadeAdminPanel.pdb
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\arcadeAdminPanel.csproj.AssemblyReference.cache
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\PaymentDetails.baml
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\Settings.baml
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\User Controls\InfoCard.baml
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\VerifyKey.baml
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\CardDetails.g.cs
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\GameInfo.g.cs
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\Login.g.cs
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\MainWindow.g.cs
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\ManageUsers.g.cs
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\NewCard.g.cs
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\PaymentDetails.g.cs
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\Recharge.g.cs
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\RechargePlans.g.cs
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\Settings.g.cs
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\Subscription.g.cs
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\SuperAdmin.g.cs
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\User Controls\InfoCard.g.cs
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\VerifyKey.g.cs
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\App.g.cs
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\arcadeAdminPanel_MarkupCompile.cache
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\arcadeAdminPanel_MarkupCompile.lref
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\arcadeAdminPanel.exe
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\arcadeAdminPanel.pdb
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\arcadeAdminPanel.exe.config
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\arcadeAdminPanel.exe
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\arcadeAdminPanel.pdb
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\EntityFramework.dll
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\Newtonsoft.Json.dll
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\System.Buffers.dll
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\System.CodeDom.dll
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\System.Data.SQLite.dll
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\System.IO.Pipelines.dll
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\System.Memory.dll
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\System.Net.Http.Json.dll
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\System.Security.Cryptography.Cng.dll
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\System.Text.Json.dll
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\System.ValueTuple.dll
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\EntityFramework.xml
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\Newtonsoft.Json.xml
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\System.Buffers.xml
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\System.CodeDom.xml
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\System.Data.SQLite.xml
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\System.IO.Pipelines.xml
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\System.Memory.xml
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\System.Net.Http.Json.xml
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\System.Security.Cryptography.Cng.xml
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\System.Text.Json.xml
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\kleel\source\repos\FuntimeArcadePos\bin\Debug\System.ValueTuple.xml
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\App.baml
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\CardDetails.baml
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\GameInfo.baml
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\Login.baml
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\MainWindow.baml
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\ManageUsers.baml
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\NewCard.baml
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\Recharge.baml
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\RechargePlans.baml
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\Subscription.baml
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\SuperAdmin.baml
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\arcadeAdminPanel.g.resources
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\arcadeAdminPanel.Properties.Resources.resources
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\arcadeAdminPanel.csproj.GenerateResource.cache
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\arcadeAdminPanel.csproj.CoreCompileInputs.cache
+C:\Users\kleel\source\repos\FuntimeArcadePos\obj\Debug\arcadeAd.07F51764.Up2Date
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\arcadeAdminPanel.exe.config
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\arcadeAdminPanel.exe
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\arcadeAdminPanel.pdb
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\EntityFramework.dll
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\System.Buffers.dll
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\System.CodeDom.dll
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\System.Data.SQLite.dll
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\System.IO.Pipelines.dll
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\System.Memory.dll
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\System.Net.Http.Json.dll
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\System.Security.Cryptography.Cng.dll
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\System.Text.Json.dll
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\System.ValueTuple.dll
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\EntityFramework.xml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\System.Buffers.xml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\System.CodeDom.xml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\System.Data.SQLite.xml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\System.IO.Pipelines.xml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\System.Memory.xml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\System.Net.Http.Json.xml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\System.Security.Cryptography.Cng.xml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\System.Text.Json.xml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\bin\Debug\System.ValueTuple.xml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\arcadeAdminPanel.csproj.AssemblyReference.cache
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\PaymentDetails.baml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\Settings.baml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\User Controls\InfoCard.baml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\VerifyKey.baml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\CardDetails.g.cs
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\GameInfo.g.cs
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\Login.g.cs
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\MainWindow.g.cs
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\ManageUsers.g.cs
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\NewCard.g.cs
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\PaymentDetails.g.cs
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\Recharge.g.cs
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\RechargePlans.g.cs
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\Settings.g.cs
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\Subscription.g.cs
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\SuperAdmin.g.cs
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\User Controls\InfoCard.g.cs
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\VerifyKey.g.cs
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\App.g.cs
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\arcadeAdminPanel_MarkupCompile.cache
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\arcadeAdminPanel_MarkupCompile.lref
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\App.baml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\CardDetails.baml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\GameInfo.baml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\Login.baml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\MainWindow.baml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\ManageUsers.baml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\NewCard.baml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\Recharge.baml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\RechargePlans.baml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\Subscription.baml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\SuperAdmin.baml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\arcadeAdminPanel.g.resources
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\arcadeAdminPanel.Properties.Resources.resources
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\arcadeAdminPanel.csproj.GenerateResource.cache
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\arcadeAdminPanel.csproj.CoreCompileInputs.cache
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\arcadeAd.07F51764.Up2Date
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\arcadeAdminPanel.exe
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\arcadeAdminPanel.pdb
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\Setupform.baml
+C:\Users\Narayana\Desktop\WPF Application\FuntimeArcadePos\FuntimeArcadePos\obj\Debug\Setupform.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\arcadeAdminPanel.exe.config
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\arcadeAdminPanel.exe
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\arcadeAdminPanel.pdb
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\EntityFramework.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\Newtonsoft.Json.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\System.Buffers.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\System.CodeDom.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\System.Data.SQLite.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\System.IO.Pipelines.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\System.Memory.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\System.Net.Http.Json.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\System.Security.Cryptography.Cng.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\System.Text.Json.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\System.ValueTuple.dll
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\EntityFramework.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\Newtonsoft.Json.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\System.Buffers.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\System.CodeDom.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\System.Data.SQLite.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\System.IO.Pipelines.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\System.Memory.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\System.Net.Http.Json.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\System.Security.Cryptography.Cng.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\System.Text.Json.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\bin\Debug\System.ValueTuple.xml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\arcadeAdminPanel.csproj.AssemblyReference.cache
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\PaymentDetails.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\Settings.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\Setupform.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\User Controls\InfoCard.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\VerifyKey.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\CardDetails.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\GameInfo.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\Login.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\MainWindow.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\ManageUsers.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\NewCard.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\PaymentDetails.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\Recharge.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\RechargePlans.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\Settings.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\Setupform.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\Subscription.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\SuperAdmin.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\User Controls\InfoCard.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\VerifyKey.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\App.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\arcadeAdminPanel_MarkupCompile.cache
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\arcadeAdminPanel_MarkupCompile.lref
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\App.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\CardDetails.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\GameInfo.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\Login.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\MainWindow.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\ManageUsers.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\NewCard.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\Recharge.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\RechargePlans.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\Subscription.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\SuperAdmin.baml
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\arcadeAdminPanel.g.resources
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\arcadeAdminPanel.Properties.Resources.resources
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\arcadeAdminPanel.csproj.GenerateResource.cache
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\arcadeAdminPanel.csproj.CoreCompileInputs.cache
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\arcadeAd.07F51764.Up2Date
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\arcadeAdminPanel.exe
+C:\Users\kleel\OneDrive\Desktop\FuntimeArcadePos\obj\Debug\arcadeAdminPanel.pdb
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\arcadeAdminPanel.exe.config
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\arcadeAdminPanel.exe
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\arcadeAdminPanel.pdb
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\EntityFramework.dll
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Buffers.dll
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.CodeDom.dll
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Data.SQLite.dll
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.IO.Pipelines.dll
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Memory.dll
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Net.Http.Json.dll
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Security.Cryptography.Cng.dll
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Text.Json.dll
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.ValueTuple.dll
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\EntityFramework.xml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Buffers.xml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.CodeDom.xml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Data.SQLite.xml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.IO.Pipelines.xml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Memory.xml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Net.Http.Json.xml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Security.Cryptography.Cng.xml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Text.Json.xml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.ValueTuple.xml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\arcadeAdminPanel.csproj.AssemblyReference.cache
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\PaymentDetails.baml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\Settings.baml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\Setupform.baml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\User Controls\InfoCard.baml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\VerifyKey.baml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\CardDetails.g.cs
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\GameInfo.g.cs
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\Login.g.cs
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\MainWindow.g.cs
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\ManageUsers.g.cs
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\NewCard.g.cs
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\PaymentDetails.g.cs
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\Recharge.g.cs
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\RechargePlans.g.cs
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\Settings.g.cs
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\Setupform.g.cs
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\Subscription.g.cs
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\SuperAdmin.g.cs
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\User Controls\InfoCard.g.cs
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\VerifyKey.g.cs
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\App.g.cs
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\arcadeAdminPanel_MarkupCompile.cache
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\arcadeAdminPanel_MarkupCompile.lref
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\App.baml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\CardDetails.baml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\GameInfo.baml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\Login.baml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\MainWindow.baml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\ManageUsers.baml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\NewCard.baml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\Recharge.baml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\RechargePlans.baml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\Subscription.baml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\SuperAdmin.baml
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\arcadeAdminPanel.g.resources
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\arcadeAdminPanel.Properties.Resources.resources
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\arcadeAdminPanel.csproj.GenerateResource.cache
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\arcadeAdminPanel.csproj.CoreCompileInputs.cache
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\arcadeAd.07F51764.Up2Date
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\arcadeAdminPanel.exe
+C:\Users\Narayana\Downloads\arcadeAdminPanel_Latest_jun01_2025\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\arcadeAdminPanel.pdb
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\arcadeAdminPanel.exe
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\arcadeAdminPanel.exe.config
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\EntityFramework.dll
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\Newtonsoft.Json.dll
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Buffers.dll
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.CodeDom.dll
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Data.SQLite.dll
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.IO.Pipelines.dll
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Memory.dll
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Net.Http.Json.dll
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Security.Cryptography.Cng.dll
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Text.Json.dll
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.ValueTuple.dll
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\EntityFramework.xml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\Newtonsoft.Json.xml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Buffers.xml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.CodeDom.xml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Data.SQLite.xml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.IO.Pipelines.xml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Memory.xml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Net.Http.Json.xml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Security.Cryptography.Cng.xml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Text.Json.xml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\System.ValueTuple.xml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\arcadeAdminPanel.csproj.AssemblyReference.cache
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\PaymentDetails.baml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\Settings.baml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\Setupform.baml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\User Controls\InfoCard.baml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\VerifyKey.baml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\CardDetails.g.cs
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\GameDataPoints.g.cs
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\GameInfo.g.cs
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\Login.g.cs
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\MainWindow.g.cs
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\ManageUsers.g.cs
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\NewCard.g.cs
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\PaymentDetails.g.cs
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\Recharge.g.cs
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\RechargePlans.g.cs
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\Settings.g.cs
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\Setupform.g.cs
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\Subscription.g.cs
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\SuperAdmin.g.cs
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\User Controls\InfoCard.g.cs
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\VerifyKey.g.cs
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\App.g.cs
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\arcadeAdminPanel_MarkupCompile.cache
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\arcadeAdminPanel_MarkupCompile.lref
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\App.baml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\CardDetails.baml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\GameDataPoints.baml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\GameInfo.baml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\Login.baml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\MainWindow.baml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\ManageUsers.baml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\NewCard.baml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\Recharge.baml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\RechargePlans.baml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\Subscription.baml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\SuperAdmin.baml
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\arcadeAdminPanel.g.resources
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\arcadeAdminPanel.Properties.Resources.resources
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\arcadeAdminPanel.csproj.GenerateResource.cache
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\arcadeAdminPanel.csproj.CoreCompileInputs.cache
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\arcadeAd.07F51764.Up2Date
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\arcadeAdminPanel.exe
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\arcadeAdminPanel.pdb
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\bin\Debug\arcadeAdminPanel.pdb
+C:\Users\kleel\OneDrive\Desktop\arcadeAdminPanel_Latest_jun01_2025\obj\Debug\arcadeAdminPanel.exe.config
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\arcadeAdminPanel.exe.config
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\arcadeAdminPanel.exe
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\arcadeAdminPanel.pdb
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\EntityFramework.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\Newtonsoft.Json.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\System.Buffers.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\System.CodeDom.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\System.Data.SQLite.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\System.IO.Pipelines.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\System.Memory.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\System.Net.Http.Json.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\System.Security.Cryptography.Cng.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\System.Text.Json.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\System.ValueTuple.dll
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\EntityFramework.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\Newtonsoft.Json.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\System.Buffers.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\System.CodeDom.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\System.Data.SQLite.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\System.IO.Pipelines.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\System.Memory.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\System.Net.Http.Json.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\System.Security.Cryptography.Cng.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\System.Text.Json.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\bin\Debug\System.ValueTuple.xml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.csproj.AssemblyReference.cache
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.exe.config
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\PaymentDetails.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\Settings.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\Setupform.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\User Controls\InfoCard.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\VerifyKey.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\CardDetails.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\GameInfo.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\Login.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\MainWindow.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\ManageUsers.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\NewCard.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\PaymentDetails.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\Recharge.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\RechargePlans.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\Settings.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\Setupform.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\Subscription.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\SuperAdmin.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\User Controls\InfoCard.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\VerifyKey.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\App.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel_MarkupCompile.cache
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel_MarkupCompile.lref
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\App.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\CardDetails.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\GameInfo.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\Login.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\MainWindow.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\ManageUsers.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\NewCard.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\Recharge.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\RechargePlans.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\Subscription.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\SuperAdmin.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.g.resources
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.Properties.Resources.resources
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.csproj.GenerateResource.cache
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.csproj.CoreCompileInputs.cache
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\arcadeAd.07F51764.Up2Date
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.exe
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.pdb
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\GameHistory.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\GameHistory.baml
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\DayScaleStats.g.cs
+C:\Users\kleel\OneDrive\Desktop\K\C Sharp\WPF\Arcade POS Dashboard\obj\Debug\DayScaleStats.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\arcadeAdminPanel.exe.config
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\arcadeAdminPanel.exe
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\arcadeAdminPanel.pdb
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\EntityFramework.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\Newtonsoft.Json.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\System.Buffers.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\System.CodeDom.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\System.Data.SQLite.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\System.IO.Pipelines.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\System.Memory.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\System.Net.Http.Json.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\System.Security.Cryptography.Cng.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\System.Text.Json.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\System.ValueTuple.dll
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\EntityFramework.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\Newtonsoft.Json.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\System.Buffers.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\System.CodeDom.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\System.Data.SQLite.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\System.IO.Pipelines.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\System.Memory.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\System.Net.Http.Json.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\System.Security.Cryptography.Cng.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\System.Text.Json.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\System.ValueTuple.xml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.csproj.AssemblyReference.cache
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\PaymentDetails.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\Settings.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\Setupform.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\User Controls\InfoCard.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\VerifyKey.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\CardDetails.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\DayScaleStats.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\GameHistory.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\GameInfo.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\Login.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\MainWindow.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\ManageUsers.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\NewCard.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\PaymentDetails.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\PremiumCustomers.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\Recharge.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\RechargePlans.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\Settings.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\Setupform.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\Subscription.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\SuperAdmin.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\User Controls\InfoCard.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\VerifyKey.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\App.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel_MarkupCompile.cache
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel_MarkupCompile.lref
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\App.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\CardDetails.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\DayScaleStats.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\GameHistory.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\GameInfo.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\Login.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\MainWindow.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\ManageUsers.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\NewCard.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\PremiumCustomers.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\Recharge.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\RechargePlans.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\Subscription.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\SuperAdmin.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.g.resources
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.Properties.Resources.resources
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.csproj.GenerateResource.cache
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.csproj.CoreCompileInputs.cache
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\arcadeAd.07F51764.Up2Date
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.exe
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.pdb
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\arcadeAdminPanel.exe.config
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\arcadeAdminPanel.exe
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\arcadeAdminPanel.pdb
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\EntityFramework.dll
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\Newtonsoft.Json.dll
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\System.Buffers.dll
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\System.CodeDom.dll
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\System.Data.SQLite.dll
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\System.IO.Pipelines.dll
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\System.Memory.dll
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\System.Net.Http.Json.dll
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\System.Security.Cryptography.Cng.dll
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\System.Text.Json.dll
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\System.ValueTuple.dll
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\EntityFramework.xml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\Newtonsoft.Json.xml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\System.Buffers.xml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\System.CodeDom.xml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\System.Data.SQLite.xml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\System.IO.Pipelines.xml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\System.Memory.xml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\System.Net.Http.Json.xml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\System.Security.Cryptography.Cng.xml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\System.Text.Json.xml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\bin\Debug\System.ValueTuple.xml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.csproj.AssemblyReference.cache
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\PaymentDetails.baml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\Settings.baml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\Setupform.baml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\User Controls\InfoCard.baml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\VerifyKey.baml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\CardDetails.g.cs
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\DayScaleStats.g.cs
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\GameHistory.g.cs
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\GameInfo.g.cs
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\Login.g.cs
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\MainWindow.g.cs
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\ManageUsers.g.cs
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\NewCard.g.cs
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\PaymentDetails.g.cs
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\PremiumCustomers.g.cs
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\Recharge.g.cs
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\RechargePlans.g.cs
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\Settings.g.cs
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\Setupform.g.cs
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\Subscription.g.cs
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\SuperAdmin.g.cs
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\User Controls\InfoCard.g.cs
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\VerifyKey.g.cs
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\App.g.cs
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel_MarkupCompile.cache
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel_MarkupCompile.lref
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\App.baml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\CardDetails.baml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\DayScaleStats.baml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\GameHistory.baml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\GameInfo.baml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\Login.baml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\MainWindow.baml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\ManageUsers.baml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\NewCard.baml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\PremiumCustomers.baml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\Recharge.baml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\RechargePlans.baml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\Subscription.baml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\SuperAdmin.baml
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.g.resources
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.Properties.Resources.resources
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.csproj.GenerateResource.cache
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.csproj.CoreCompileInputs.cache
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\arcadeAd.07F51764.Up2Date
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.exe
+C:\Users\Narayana\Downloads\Arcade POS Dashboard (1)\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.pdb
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\arcadeAdminPanel.exe.config
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\arcadeAdminPanel.exe
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\arcadeAdminPanel.pdb
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\EntityFramework.dll
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\Newtonsoft.Json.dll
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\System.Buffers.dll
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\System.CodeDom.dll
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\System.Data.SQLite.dll
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\System.IO.Pipelines.dll
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\System.Memory.dll
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\System.Net.Http.Json.dll
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\System.Security.Cryptography.Cng.dll
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\System.Text.Json.dll
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\System.ValueTuple.dll
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\EntityFramework.xml
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\Newtonsoft.Json.xml
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\System.Buffers.xml
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\System.CodeDom.xml
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\System.Data.SQLite.xml
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\System.IO.Pipelines.xml
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\System.Memory.xml
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\System.Net.Http.Json.xml
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\System.Security.Cryptography.Cng.xml
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\System.Text.Json.xml
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\multi\Desktop\Arcade POS Dashboard\bin\Debug\System.ValueTuple.xml
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.csproj.AssemblyReference.cache
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\PaymentDetails.baml
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\Settings.baml
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\Setupform.baml
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\User Controls\InfoCard.baml
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\VerifyKey.baml
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\CardDetails.g.cs
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\DayScaleStats.g.cs
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\GameHistory.g.cs
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\GameInfo.g.cs
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\Login.g.cs
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\MainWindow.g.cs
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\ManageUsers.g.cs
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\NewCard.g.cs
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\PaymentDetails.g.cs
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\PremiumCustomers.g.cs
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\Recharge.g.cs
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\RechargePlans.g.cs
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\Settings.g.cs
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\Setupform.g.cs
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\Subscription.g.cs
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\SuperAdmin.g.cs
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\User Controls\InfoCard.g.cs
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\VerifyKey.g.cs
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\App.g.cs
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel_MarkupCompile.cache
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel_MarkupCompile.lref
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\App.baml
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\CardDetails.baml
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\DayScaleStats.baml
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\GameHistory.baml
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\GameInfo.baml
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\Login.baml
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\MainWindow.baml
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\ManageUsers.baml
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\NewCard.baml
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\PremiumCustomers.baml
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\Recharge.baml
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\RechargePlans.baml
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\Subscription.baml
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\SuperAdmin.baml
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.g.resources
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.Properties.Resources.resources
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.csproj.GenerateResource.cache
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.csproj.CoreCompileInputs.cache
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\arcadeAd.07F51764.Up2Date
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.exe
+C:\Users\multi\Desktop\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.pdb
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\arcadeAdminPanel.exe.config
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\arcadeAdminPanel.exe
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\arcadeAdminPanel.pdb
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\EntityFramework.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\FontAwesome.Sharp.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\Newtonsoft.Json.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\System.Buffers.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\System.CodeDom.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\System.Data.SQLite.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\System.Data.SQLite.EF6.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\System.Data.SQLite.Linq.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\System.IO.Pipelines.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\System.Memory.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\System.Net.Http.Json.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\System.Numerics.Vectors.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\System.Runtime.CompilerServices.Unsafe.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\System.Security.Cryptography.Cng.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\System.Text.Encodings.Web.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\System.Text.Json.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\System.Threading.Tasks.Extensions.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\System.ValueTuple.dll
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\EntityFramework.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\Microsoft.Bcl.AsyncInterfaces.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\Newtonsoft.Json.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\System.Buffers.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\System.CodeDom.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\System.Data.SQLite.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\System.IO.Pipelines.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\System.Memory.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\System.Net.Http.Json.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\System.Numerics.Vectors.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\System.Runtime.CompilerServices.Unsafe.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\System.Security.Cryptography.Cng.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\System.Text.Encodings.Web.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\System.Text.Json.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\System.Threading.Tasks.Extensions.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\bin\Debug\System.ValueTuple.xml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.csproj.AssemblyReference.cache
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\PaymentDetails.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\Settings.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\Setupform.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\User Controls\InfoCard.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\VerifyKey.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\CardDetails.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\DayScaleStats.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\GameHistory.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\GameInfo.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\Login.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\MainWindow.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\ManageUsers.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\NewCard.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\PaymentDetails.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\PremiumCustomers.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\Recharge.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\RechargePlans.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\Settings.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\Setupform.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\Subscription.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\SuperAdmin.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\User Controls\InfoCard.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\VerifyKey.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\App.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel_MarkupCompile.cache
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel_MarkupCompile.lref
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\App.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\CardDetails.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\DayScaleStats.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\GameHistory.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\GameInfo.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\Login.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\MainWindow.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\ManageUsers.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\NewCard.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\PremiumCustomers.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\Recharge.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\RechargePlans.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\Subscription.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\SuperAdmin.baml
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.g.resources
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.Properties.Resources.resources
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.csproj.GenerateResource.cache
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.csproj.CoreCompileInputs.cache
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\arcadeAd.07F51764.Up2Date
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.exe
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.pdb
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\CardReplacement.g.cs
+C:\Users\kleel\Music\Arcade POS Dashboard\obj\Debug\CardReplacement.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\arcadeAdminPanel.exe.manifest
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\bin\Debug\arcadeAdminPanel.application
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\CardReplacement.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\CardReplacement.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.exe.manifest
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.application

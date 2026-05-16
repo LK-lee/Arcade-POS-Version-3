@@ -1,0 +1,802 @@
+﻿<Window x:Class="arcadeAdminPanel.CardDetails"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:fa="http://schemas.awesome.incremented/wpf/xaml/fontawesome.sharp"
+        xmlns:local="clr-namespace:arcadeAdminPanel"
+        mc:Ignorable="d"
+        Title="CardDetails" Height="750" Width="1200"
+        WindowState="Maximized" WindowStyle="None">
+
+    <Window.Resources>
+
+        <!-- ── DataGrid Column Header ──────────────────────────────────── -->
+        <Style x:Key="DarkColumnHeader" TargetType="DataGridColumnHeader">
+            <Setter Property="Background" Value="#0b2340"/>
+            <Setter Property="Foreground" Value="#d6e4ff"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Padding" Value="14,12"/>
+            <Setter Property="BorderBrush" Value="#1a4a80"/>
+            <Setter Property="BorderThickness" Value="0,0,1,2"/>
+            <Setter Property="HorizontalContentAlignment" Value="Left"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="DataGridColumnHeader">
+                        <Border Background="{TemplateBinding Background}"
+                  BorderBrush="{TemplateBinding BorderBrush}"
+                  BorderThickness="{TemplateBinding BorderThickness}"
+                  Padding="{TemplateBinding Padding}">
+                            <ContentPresenter
+                  HorizontalAlignment="{TemplateBinding HorizontalContentAlignment}"
+                  VerticalAlignment="Center"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+
+        <!-- ── Modern Row Style ───────────────────────────────────────── -->
+        <Style x:Key="DarkDataGridRow" TargetType="DataGridRow">
+
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="Height" Value="52"/>
+            <Setter Property="VerticalAlignment" Value="Center"/>
+            <Setter Property="Margin" Value="0,2"/>
+
+            <Style.Triggers>
+
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="#163d6e"/>
+                </Trigger>
+
+                <Trigger Property="IsSelected" Value="True">
+                    <Setter Property="Background" Value="#1a4a80"/>
+                </Trigger>
+
+            </Style.Triggers>
+
+        </Style>
+
+        <!-- ── Dark TabControl ─────────────────────────────────────────── -->
+        <Style x:Key="DarkTabControl" TargetType="TabControl">
+            <Setter Property="Background"      Value="Transparent"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Padding"         Value="0"/>
+        </Style>
+
+        <!-- ── Dark TabItem ────────────────────────────────────────────── -->
+        <Style x:Key="DarkTabItem" TargetType="TabItem">
+            <Setter Property="Foreground"      Value="#aac4ff"/>
+            <Setter Property="Background"      Value="#0d2a4a"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Padding"         Value="16,9"/>
+            <Setter Property="FontSize"        Value="13"/>
+            <Setter Property="FontWeight"      Value="SemiBold"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="TabItem">
+                        <Border x:Name="TabBorder"
+                                Background="{TemplateBinding Background}"
+                                CornerRadius="8,8,0,0"
+                                Margin="2,0"
+                                Padding="{TemplateBinding Padding}">
+                            <ContentPresenter ContentSource="Header"
+                                              HorizontalAlignment="Center"
+                                              VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsSelected" Value="True">
+                                <Setter TargetName="TabBorder" Property="Background" Value="#1a4a80"/>
+                                <Setter Property="Foreground" Value="White"/>
+                            </Trigger>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="TabBorder" Property="Background" Value="#163d6e"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- ── Shared Tab DataGrid ─────────────────────────────────────── -->
+        <Style x:Key="TabDataGrid" TargetType="DataGrid">
+            <Setter Property="AutoGenerateColumns"      Value="False"/>
+            <Setter Property="IsReadOnly"               Value="True"/>
+            <Setter Property="FontWeight"               Value="Normal"/>
+            <Setter Property="FontSize"                 Value="13"/>
+            <Setter Property="Margin"                   Value="0"/>
+            <Setter Property="HorizontalAlignment"      Value="Stretch"/>
+            <Setter Property="RowBackground"            Value="Transparent"/>
+            <Setter Property="AlternatingRowBackground" Value="#071828"/>
+            <Setter Property="Foreground"               Value="White"/>
+            <Setter Property="GridLinesVisibility"      Value="Horizontal"/>
+            <Setter Property="HorizontalGridLinesBrush" Value="#1a3a5c"/>
+            <Setter Property="BorderThickness"          Value="0"/>
+            <Setter Property="Background"               Value="Transparent"/>
+            <Setter Property="ColumnHeaderStyle"        Value="{StaticResource DarkColumnHeader}"/>
+            <Setter Property="RowStyle"                 Value="{StaticResource DarkDataGridRow}"/>
+            <Setter Property="SelectionMode"            Value="Single"/>
+            <Setter Property="HeadersVisibility"        Value="Column"/>
+        </Style>
+
+      
+
+        <!-- ── Modern DataGrid Cell Style ─────────────────────────────── -->
+        <Style x:Key="DarkDataGridCell" TargetType="DataGridCell">
+
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="Background" Value="Transparent"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Padding" Value="14,0"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+            <Setter Property="HorizontalContentAlignment" Value="Left"/>
+            <Setter Property="FontSize" Value="14"/>
+
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="DataGridCell">
+                        <Border Background="{TemplateBinding Background}"
+                        Padding="{TemplateBinding Padding}">
+                            <ContentPresenter
+                        VerticalAlignment="Center"
+                        HorizontalAlignment="Left"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+
+            <Style.Triggers>
+
+                <Trigger Property="IsSelected" Value="True">
+                    <Setter Property="Background" Value="#1a4a80"/>
+                </Trigger>
+
+            </Style.Triggers>
+
+        </Style>
+
+    
+
+    </Window.Resources>
+
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="250"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- ══ LEFT SIDEBAR BACKGROUND ══════════════════════════════════ -->
+        <Border>
+            <Border.Background>
+                <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                    <GradientStop Color="#09203F" Offset="0"/>
+                    <GradientStop Color="#000"    Offset="1"/>
+                </LinearGradientBrush>
+            </Border.Background>
+        </Border>
+
+        <!-- ══ LEFT SIDEBAR CONTENT ══════════════════════════════════════ -->
+        <StackPanel>
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,20,0,0">
+                <Image x:Name="LogoImage" Width="170"/>
+            </StackPanel>
+
+            <Separator Height="2" Margin="10,20" Background="White"/>
+
+            <Button Style="{StaticResource menuButton}" Click="RouteToDashboard">
+                <StackPanel Orientation="Horizontal">
+                    <fa:IconImage Icon="Home"        Style="{StaticResource menuButtonIcon}"/>
+                    <TextBlock Text="Dashboard"      Style="{StaticResource menuButtonText}"/>
+                </StackPanel>
+            </Button>
+
+            <!-- Active -->
+            <Button Style="{StaticResource menuButtonActive}">
+                <StackPanel Orientation="Horizontal">
+                    <fa:IconImage Icon="AddressCard"  Style="{StaticResource ActiveMenuButtonIcon}"/>
+                    <TextBlock Text="Card Details"    Style="{StaticResource ActiveMenuButtonText}"/>
+                </StackPanel>
+            </Button>
+
+            <Button Style="{StaticResource menuButton}" Click="RouteToNewCard">
+                <StackPanel Orientation="Horizontal">
+                    <fa:IconImage Icon="AddressCard"  Style="{StaticResource menuButtonIcon}"/>
+                    <TextBlock Text="New Card"        Style="{StaticResource menuButtonText}"/>
+                </StackPanel>
+            </Button>
+
+            <Button Style="{StaticResource menuButton}" Click="RouteToCardReplacement">
+                <StackPanel Orientation="Horizontal">
+                    <fa:IconImage Icon="ExchangeAlt"  Style="{StaticResource menuButtonIcon}"/>
+                    <TextBlock Text="Card Replacement" Style="{StaticResource menuButtonText}"/>
+                </StackPanel>
+            </Button>
+
+            <Button Style="{StaticResource menuButton}" Click="RouteToRechargePlans" x:Name="MenuRechargePlans">
+                <StackPanel Orientation="Horizontal">
+                    <fa:IconImage Icon="Superpowers"  Style="{StaticResource menuButtonIcon}"/>
+                    <TextBlock Text="Recharge Plans"  Style="{StaticResource menuButtonText}"/>
+                </StackPanel>
+            </Button>
+
+            <Button Style="{StaticResource menuButton}" Click="RouteToRecharge">
+                <StackPanel Orientation="Horizontal">
+                    <fa:IconImage Icon="ChargingStation" Style="{StaticResource menuButtonIcon}"/>
+                    <TextBlock Text="Recharge"           Style="{StaticResource menuButtonText}"/>
+                </StackPanel>
+            </Button>
+
+            <Button Style="{StaticResource menuButton}" Click="RouteToGameInfo" x:Name="MenuGameInfo">
+                <StackPanel Orientation="Horizontal">
+                    <fa:IconImage Icon="Gamepad"      Style="{StaticResource menuButtonIcon}"/>
+                    <TextBlock Text="Game Info"        Style="{StaticResource menuButtonText}"/>
+                </StackPanel>
+            </Button>
+
+            <Button Style="{StaticResource menuButton}" Click="RouteToPaymentDetails" x:Name="MenuPaymentDetails">
+                <StackPanel Orientation="Horizontal">
+                    <fa:IconImage Icon="SyncAlt"       Style="{StaticResource menuButtonIcon}"/>
+                    <TextBlock Text="Payment Details"  Style="{StaticResource menuButtonText}"/>
+                </StackPanel>
+            </Button>
+
+            <Button Style="{StaticResource menuButton}" Click="RouteToPremiumCustomers" x:Name="MenuPremiumCustomers">
+                <StackPanel Orientation="Horizontal">
+                    <fa:IconImage Icon="Accusoft"         Style="{StaticResource menuButtonIcon}"/>
+                    <TextBlock Text="Premium Customers"   Style="{StaticResource menuButtonText}"/>
+                </StackPanel>
+            </Button>
+
+            <Button Style="{StaticResource menuButton}" Click="RouteToManageUsers" x:Name="MenuManageUsersItem">
+                <StackPanel Orientation="Horizontal">
+                    <fa:IconImage Icon="UserFriends"  Style="{StaticResource menuButtonIcon}"/>
+                    <TextBlock Text="Manage Users"    Style="{StaticResource menuButtonText}"/>
+                </StackPanel>
+            </Button>
+
+            <Button Style="{StaticResource menuButton}" Click="RouteToSettings" x:Name="MenuSettingsItem">
+                <StackPanel Orientation="Horizontal">
+                    <fa:IconImage Icon="Cog"          Style="{StaticResource menuButtonIcon}"/>
+                    <TextBlock Text="Settings"        Style="{StaticResource menuButtonText}"/>
+                </StackPanel>
+            </Button>
+
+            <Button Style="{StaticResource menuButton}" Click="LogoutButton_Click">
+                <StackPanel Orientation="Horizontal">
+                    <fa:IconImage Icon="WindowClose"  Style="{StaticResource menuButtonIcon}"/>
+                    <TextBlock Text="Logout"          Style="{StaticResource menuButtonText}"/>
+                </StackPanel>
+            </Button>
+        </StackPanel>
+
+        <!-- ══ MAIN CONTENT ══════════════════════════════════════════════ -->
+        <Border Grid.Column="1" MouseDown="Border_MouseDown">
+            <Border.Background>
+                <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                    <GradientStop Color="#09203F" Offset="0"/>
+                    <GradientStop Color="#0d1f38" Offset="1"/>
+                </LinearGradientBrush>
+            </Border.Background>
+
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="70"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <!-- Top Bar -->
+                <Border Grid.Row="0" Background="#071525" Padding="30,0">
+                    <Grid>
+                        <TextBlock x:Name="Login_userText"
+                                   FontSize="22" FontWeight="SemiBold"
+                                   Foreground="#ccd7ff"
+                                   VerticalAlignment="Center"
+                                   HorizontalAlignment="Left"/>
+                    </Grid>
+                </Border>
+
+                <ScrollViewer Grid.Row="1" x:Name="MainScrollViewer" VerticalScrollBarVisibility="Auto" Padding="30,20">
+
+                    <!-- ── RFID SCANNER UI ─────────────────────────────── -->
+                    <Grid>
+                        <Border x:Name="rrdevice"
+                                CornerRadius="14" BorderBrush="#1a4a80" BorderThickness="1"
+                                Visibility="Collapsed" Height="280"
+                                VerticalAlignment="Top">
+                            <Border.Background>
+                                <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                                    <GradientStop Color="#071828" Offset="0"/>
+                                    <GradientStop Color="#09203F" Offset="1"/>
+                                </LinearGradientBrush>
+                            </Border.Background>
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="220"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+
+                                <Canvas Grid.Column="0">
+                                    <Image x:Name="Swipe" Width="140" Height="220"
+                                           Canvas.Left="40" Canvas.Top="30"/>
+                                </Canvas>
+
+                                <StackPanel Grid.Column="1" VerticalAlignment="Center" Margin="0,0,40,0">
+                                    <Label x:Name="lblStatus"
+                                           Content="Waiting for Scan.."
+                                           FontSize="28" FontWeight="Bold"
+                                           Foreground="White" Padding="0,0,0,8"/>
+                                    <Label Content="Tap your card on the RFID scanner"
+                                           FontSize="16" FontWeight="Normal"
+                                           Foreground="LightSkyBlue" Padding="0"/>
+                                    <!-- hidden port status dot -->
+                                    <Button x:Name="portstatus" Width="12" Height="12"
+                                            Visibility="Hidden" Margin="0,12,0,0"
+                                            HorizontalAlignment="Left"/>
+                                </StackPanel>
+                            </Grid>
+                        </Border>
+
+                        <!-- ── CUSTOMER LIST TABLE ──────────────────────── -->
+                        <Border x:Name="CardDetailsTable"
+                                CornerRadius="14" BorderBrush="#1a4a80" BorderThickness="1"
+                                Visibility="Visible">
+                            <Border.Background>
+                                <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                                    <GradientStop Color="#071828" Offset="0"/>
+                                    <GradientStop Color="#09203F" Offset="1"/>
+                                </LinearGradientBrush>
+                            </Border.Background>
+
+                            <Grid>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="60"/>
+                                    <RowDefinition Height="*" MinHeight="400"/>
+                                    <RowDefinition Height="52"/>
+                                </Grid.RowDefinitions>
+
+                                <!-- Header row -->
+                                <Border Grid.Row="0" Background="#0b2340"
+                                        CornerRadius="14,14,0,0" Padding="16,0">
+                                    <Grid VerticalAlignment="Center">
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="Auto"/>
+                                            <ColumnDefinition Width="*"/>
+                                            <ColumnDefinition Width="Auto"/>
+                                        </Grid.ColumnDefinitions>
+
+                                        <TextBlock Grid.Column="0" Text="Card Details"
+                                                   Foreground="White" FontSize="18"
+                                                   FontWeight="SemiBold"
+                                                   VerticalAlignment="Center"/>
+
+                                        <!-- Search box -->
+                                        <Border Grid.Column="1" HorizontalAlignment="Right"
+                                                Background="#071828" CornerRadius="6"
+                                                BorderBrush="#1a4a80" BorderThickness="1"
+                                                Width="280" Height="34" Margin="0 0 30 0">
+                                            <TextBox x:Name="searchTextBox"
+                                                     Background="Transparent"
+                                                     Foreground="Gray"
+                                                     BorderThickness="0"
+                                                     FontSize="14"
+                                                     VerticalAlignment="Center"
+                                                     Padding="8,0"
+                                                     CaretBrush="White"
+                                                     TextChanged="SearchTextBox_TextChanged"
+                                                     GotFocus="SearchTextBox_GotFocus"
+                                                     LostFocus="SearchTextBox_LostFocus"/>
+                                        </Border>
+
+                                        <!-- Scan button -->
+                                        <Button Grid.Column="2"
+                                                Content="📡  Scan Card"
+                                                Height="34" Width="120"
+                                                Background="#e07b39" Foreground="White"
+                                                FontWeight="SemiBold" FontSize="13"
+                                                BorderThickness="0" Cursor="Hand"
+                                                Click="ScanButton_Click">
+                                            <Button.Template>
+                                                <ControlTemplate TargetType="Button">
+                                                    <Border Background="{TemplateBinding Background}"
+                                                            CornerRadius="6"
+                                                            Padding="10,0">
+                                                        <ContentPresenter HorizontalAlignment="Center"
+                                                                          VerticalAlignment="Center"/>
+                                                    </Border>
+                                                    <ControlTemplate.Triggers>
+                                                        <Trigger Property="IsMouseOver" Value="True">
+                                                            <Setter Property="Background" Value="#c96b2a"/>
+                                                        </Trigger>
+                                                    </ControlTemplate.Triggers>
+                                                </ControlTemplate>
+                                            </Button.Template>
+                                        </Button>
+                                    </Grid>
+                                </Border>
+
+                                <!-- DataGrid -->
+                                <DataGrid x:Name="RechargePlansTable"
+          Grid.Row="1"
+          AutoGenerateColumns="False"
+          IsReadOnly="True"
+
+          FontSize="14"
+          FontWeight="Normal"
+
+          Foreground="White"
+
+          RowHeight="52"
+
+          GridLinesVisibility="Horizontal"
+          HorizontalGridLinesBrush="#122840"
+
+          RowBackground="Transparent"
+          AlternatingRowBackground="#0b2038"
+
+          BorderThickness="0"
+
+
+          ColumnHeaderStyle="{StaticResource DarkColumnHeader}"
+          RowStyle="{StaticResource DarkDataGridRow}"
+          CellStyle="{StaticResource DarkDataGridCell}"
+
+          HeadersVisibility="Column"
+          SelectionMode="Single"
+
+          ScrollViewer.CanContentScroll="True"
+          ScrollViewer.VerticalScrollBarVisibility="Auto">
+
+                                    <DataGrid.Background>
+                                        <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                                            <GradientStop Color="#071828" Offset="0"/>
+                                            <GradientStop Color="#09203F" Offset="1"/>
+                                        </LinearGradientBrush>
+                                    </DataGrid.Background>
+
+                                    <DataGrid.Columns>
+
+                                        <!-- S.No -->
+                                        <DataGridTextColumn Header="S.No"
+                            Binding="{Binding SNo}"
+                            Width="70"/>
+
+                                        <!-- Contact -->
+                                        <DataGridTemplateColumn Header="Contact"
+                                Width="1.8*">
+
+                                            <DataGridTemplateColumn.CellTemplate>
+
+                                                <DataTemplate>
+
+                                                    <Button Content="{Binding contactNo}"
+                            Foreground="#4da6ff"
+                            Background="Transparent"
+                            BorderThickness="0"
+                            Cursor="Hand"
+
+                            FontWeight="SemiBold"
+                            FontSize="14"
+
+                            Height="32"
+                            Padding="0"
+
+                            VerticalAlignment="Center"
+                            HorizontalAlignment="Left"
+
+                            Click="Contact_Click">
+
+                                                        <Button.Template>
+                                                            <ControlTemplate TargetType="Button">
+                                                                <TextBlock Text="{TemplateBinding Content}"
+                                           Foreground="{TemplateBinding Foreground}"
+                                           VerticalAlignment="Center"/>
+                                                            </ControlTemplate>
+                                                        </Button.Template>
+
+                                                    </Button>
+
+                                                </DataTemplate>
+
+                                            </DataGridTemplateColumn.CellTemplate>
+
+                                        </DataGridTemplateColumn>
+
+                                        <!-- Name -->
+                                        <DataGridTextColumn Header="Name"
+                            Binding="{Binding candName}"
+                            Width="2*"/>
+
+                                        <!-- Email -->
+                                        <DataGridTextColumn Header="Email"
+                            Binding="{Binding email}"
+                            Width="2.5*"/>
+
+                                        <!-- Status -->
+                                        <DataGridTemplateColumn Header="Status"
+                                Width="1.2*">
+
+                                            <DataGridTemplateColumn.CellTemplate>
+
+                                                <DataTemplate>
+
+                                                    <Border Background="#12351f"
+                            CornerRadius="12"
+                            Padding="10,4"
+                            HorizontalAlignment="Left">
+
+                                                        <TextBlock Text="{Binding status}"
+                                   Foreground="#00e676"
+                                   FontWeight="SemiBold"
+                                   VerticalAlignment="Center"/>
+
+                                                    </Border>
+
+                                                </DataTemplate>
+
+                                            </DataGridTemplateColumn.CellTemplate>
+
+                                        </DataGridTemplateColumn>
+
+                                    </DataGrid.Columns>
+
+                                </DataGrid>
+
+                                <!-- Pagination -->
+                                <Border Grid.Row="2" Background="#0b2340"
+                                        CornerRadius="0,0,14,14" Padding="12,0">
+                                    <StackPanel Orientation="Horizontal"
+                                                HorizontalAlignment="Right"
+                                                VerticalAlignment="Center">
+                                        <Button Content="← Previous" Width="100" Height="32" Margin="5,0"
+                                                Style="{StaticResource BackButton}" Click="PreviousPage"/>
+                                        <Button Content="Next →"     Width="90"  Height="32" Margin="5,0"
+                                                Style="{StaticResource BackButton}" Click="NextPage"/>
+                                    </StackPanel>
+                                </Border>
+                            </Grid>
+                        </Border>
+
+                        <!-- ── CUSTOMER DETAIL VIEW ─────────────────────── -->
+                        <Border x:Name="ViewCardDetails"
+                                CornerRadius="14" BorderBrush="#1a4a80" BorderThickness="1"
+                                Visibility="Collapsed">
+                            <Border.Background>
+                                <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                                    <GradientStop Color="#071828" Offset="0"/>
+                                    <GradientStop Color="#09203F" Offset="1"/>
+                                </LinearGradientBrush>
+                            </Border.Background>
+
+                            <Grid>
+                                <Grid.RowDefinitions>
+                                    <RowDefinition Height="60"/>
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="1"/>
+                                    <RowDefinition Height="*" MinHeight="460"/>
+                                </Grid.RowDefinitions>
+
+                                <!-- Header -->
+                                <Border Grid.Row="0" Background="#0b2340"
+                                        CornerRadius="14,14,0,0" Padding="20,0">
+                                    <Grid VerticalAlignment="Center">
+                                        <TextBlock Text="Customer Profile"
+                                                   Foreground="White" FontSize="18"
+                                                   FontWeight="SemiBold"
+                                                   HorizontalAlignment="Left"
+                                                   VerticalAlignment="Center"/>
+                                        <Button Content="← Back to List"
+                                                HorizontalAlignment="Right"
+                                                Width="130" Height="32"
+                                                Background="#1a4a80" Foreground="White"
+                                                FontWeight="SemiBold" FontSize="13"
+                                                BorderThickness="0" Cursor="Hand"
+                                                Click="BackToList_Click">
+                                            <Button.Template>
+                                                <ControlTemplate TargetType="Button">
+                                                    <Border Background="{TemplateBinding Background}"
+                                                            CornerRadius="6" Padding="10,0">
+                                                        <ContentPresenter HorizontalAlignment="Center"
+                                                                          VerticalAlignment="Center"/>
+                                                    </Border>
+                                                    <ControlTemplate.Triggers>
+                                                        <Trigger Property="IsMouseOver" Value="True">
+                                                            <Setter Property="Background" Value="#265c9e"/>
+                                                        </Trigger>
+                                                    </ControlTemplate.Triggers>
+                                                </ControlTemplate>
+                                            </Button.Template>
+                                        </Button>
+                                    </Grid>
+                                </Border>
+
+                                <!-- Customer info panel -->
+                                <Border Grid.Row="1" Background="#071828"
+                                        Margin="16,16,16,0" CornerRadius="10" Padding="20,14">
+                                    <Grid>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*"/>
+                                            <ColumnDefinition Width="Auto"/>
+                                        </Grid.ColumnDefinitions>
+
+                                        <!-- Info fields -->
+                                        <Grid Grid.Column="0">
+                                            <Grid.RowDefinitions>
+                                                <RowDefinition Height="32"/>
+                                                <RowDefinition Height="32"/>
+                                                <RowDefinition Height="32"/>
+                                                <RowDefinition Height="32"/>
+                                            </Grid.RowDefinitions>
+                                            <Grid.ColumnDefinitions>
+                                                <ColumnDefinition Width="100"/>
+                                                <ColumnDefinition Width="*"/>
+                                            </Grid.ColumnDefinitions>
+
+                                            <TextBlock Grid.Row="0" Grid.Column="0" Text="UID"
+                                                       Foreground="#7bafd4" FontSize="14"
+                                                       FontWeight="SemiBold" VerticalAlignment="Center"/>
+                                            <Label Grid.Row="0" Grid.Column="1" x:Name="CardUID"
+                                                   Foreground="White" FontSize="14"
+                                                   VerticalAlignment="Center" Padding="0"/>
+
+                                            <TextBlock Grid.Row="1" Grid.Column="0" Text="Name"
+                                                       Foreground="#7bafd4" FontSize="14"
+                                                       FontWeight="SemiBold" VerticalAlignment="Center"/>
+                                            <Label Grid.Row="1" Grid.Column="1" x:Name="CardName"
+                                                   Foreground="White" FontSize="14"
+                                                   VerticalAlignment="Center" Padding="0"/>
+
+                                            <TextBlock Grid.Row="2" Grid.Column="0" Text="Contact"
+                                                       Foreground="#7bafd4" FontSize="14"
+                                                       FontWeight="SemiBold" VerticalAlignment="Center"/>
+                                            <Label Grid.Row="2" Grid.Column="1" x:Name="CardContact"
+                                                   Foreground="White" FontSize="14"
+                                                   VerticalAlignment="Center" Padding="0"/>
+
+                                            <TextBlock Grid.Row="3" Grid.Column="0" Text="Email"
+                                                       Foreground="#7bafd4" FontSize="14"
+                                                       FontWeight="SemiBold" VerticalAlignment="Center"/>
+                                            <Label Grid.Row="3" Grid.Column="1" x:Name="CardEmail"
+                                                   Foreground="White" FontSize="14"
+                                                   VerticalAlignment="Center" Padding="0"/>
+                                        </Grid>
+
+                                        <!-- Credit circles -->
+                                        <StackPanel Grid.Column="1" Orientation="Horizontal"
+                                                    VerticalAlignment="Center" Margin="30,0,10,0">
+                                            <StackPanel Margin="10,0">
+                                                <TextBlock Text="Balance" Foreground="#aac4ff"
+                                                           FontSize="12" FontWeight="SemiBold"
+                                                           HorizontalAlignment="Center" Margin="0,0,0,6"/>
+                                                <Border Style="{StaticResource CircularCardStyle}">
+                                                    <Label x:Name="CardBalanceCredits"
+                                                           Foreground="#00e676"
+                                                           Style="{StaticResource CenteredLabelStyle}"/>
+                                                </Border>
+                                            </StackPanel>
+                                            <StackPanel Margin="10,0">
+                                                <TextBlock Text="Spent" Foreground="#aac4ff"
+                                                           FontSize="12" FontWeight="SemiBold"
+                                                           HorizontalAlignment="Center" Margin="0,0,0,6"/>
+                                                <Border Style="{StaticResource CircularCardStyle}">
+                                                    <Label x:Name="CardSpentCredits"
+                                                           Foreground="#ff5252"
+                                                           Style="{StaticResource CenteredLabelStyle}"/>
+                                                </Border>
+                                            </StackPanel>
+                                        </StackPanel>
+                                    </Grid>
+                                </Border>
+
+                                <!-- Divider -->
+                                <Border Grid.Row="2" Background="#1a4a80" Margin="16,10,16,0"/>
+
+                                <!-- Three-tab section -->
+                                <TabControl Grid.Row="3" Margin="16,0,16,16"
+                                            Style="{StaticResource DarkTabControl}"
+                                            Background="Transparent">
+
+                                    <!-- TAB 1 – Game History -->
+                                    <TabItem Header="🎮  Game History"
+                                             Style="{StaticResource DarkTabItem}">
+                                        <Grid Background="Transparent">
+                                            <Grid.RowDefinitions>
+                                                <RowDefinition Height="*"/>
+                                                <RowDefinition Height="44"/>
+                                            </Grid.RowDefinitions>
+                                            <DataGrid x:Name="gameInfoTable" Grid.Row="0"
+                                                      Style="{StaticResource TabDataGrid}">
+                                                <DataGrid.Columns>
+                                                    <DataGridTextColumn Header="S.No"       Binding="{Binding SNo}"           Width="60"/>
+                                                    <DataGridTextColumn Header="Game Name"  Binding="{Binding gameName}"      Width="2*"/>
+                                                    <DataGridTextColumn Header="Game ID"    Binding="{Binding gameId}"        Width="1.2*"/>
+                                                    <DataGridTextColumn Header="Cost (pts)" Binding="{Binding spentPoints}"   Width="1.4*"/>
+                                                    <DataGridTextColumn Header="Date"       Binding="{Binding gameStartDate}" Width="2*"/>
+                                                    <DataGridTextColumn Header="Status"     Binding="{Binding status}"        Width="1.2*"/>
+                                                </DataGrid.Columns>
+                                            </DataGrid>
+                                            <StackPanel Grid.Row="1" Orientation="Horizontal"
+                                                        HorizontalAlignment="Right"
+                                                        VerticalAlignment="Center" Margin="0,4">
+                                                <Button Content="← Prev" Width="80" Height="30" Margin="4,0"
+                                                        Style="{StaticResource BackButton}" Click="GamePrevPage"/>
+                                                <Button Content="Next →" Width="80" Height="30" Margin="4,0"
+                                                        Style="{StaticResource BackButton}" Click="GameNextPage"/>
+                                            </StackPanel>
+                                        </Grid>
+                                    </TabItem>
+
+                                    <!-- TAB 2 – Payment Details -->
+                                    <TabItem Header="💳  Payment Details"
+                                             Style="{StaticResource DarkTabItem}">
+                                        <Grid Background="Transparent">
+                                            <Grid.RowDefinitions>
+                                                <RowDefinition Height="*"/>
+                                                <RowDefinition Height="44"/>
+                                            </Grid.RowDefinitions>
+                                            <DataGrid x:Name="paymentInfoTable" Grid.Row="0"
+                                                      Style="{StaticResource TabDataGrid}">
+                                                <DataGrid.Columns>
+                                                    <DataGridTextColumn Header="S.No"          Binding="{Binding SNo}"          Width="60"/>
+                                                    <DataGridTextColumn Header="Plan"          Binding="{Binding planId}"       Width="1.2*"/>
+                                                    <DataGridTextColumn Header="Mode"          Binding="{Binding payment_mode}" Width="1.4*"/>
+                                                    <DataGridTextColumn Header="RC Credits"    Binding="{Binding rcPoints}"     Width="1.4*"/>
+                                                    <DataGridTextColumn Header="Bonus Credits" Binding="{Binding bonusPoints}"  Width="1.6*"/>
+                                                    <DataGridTextColumn Header="Total Credits" Binding="{Binding TotalCredits}" Width="1.6*"/>
+                                                    <DataGridTextColumn Header="By Employee"   Binding="{Binding employee}"     Width="1.6*"/>
+                                                    <DataGridTextColumn Header="Date"          Binding="{Binding rechargeDate}" Width="2*"/>
+                                                </DataGrid.Columns>
+                                            </DataGrid>
+                                            <StackPanel Grid.Row="1" Orientation="Horizontal"
+                                                        HorizontalAlignment="Right"
+                                                        VerticalAlignment="Center" Margin="0,4">
+                                                <Button Content="← Prev" Width="80" Height="30" Margin="4,0"
+                                                        Style="{StaticResource BackButton}" Click="PaymentPrevPage"/>
+                                                <Button Content="Next →" Width="80" Height="30" Margin="4,0"
+                                                        Style="{StaticResource BackButton}" Click="PaymentNextPage"/>
+                                            </StackPanel>
+                                        </Grid>
+                                    </TabItem>
+
+                                    <!-- TAB 3 – Refund History -->
+                                    <TabItem Header="↩  Refund History"
+                                             Style="{StaticResource DarkTabItem}">
+                                        <Grid Background="Transparent">
+                                            <Grid.RowDefinitions>
+                                                <RowDefinition Height="*"/>
+                                                <RowDefinition Height="44"/>
+                                            </Grid.RowDefinitions>
+                                            <DataGrid x:Name="refundInfoTable" Grid.Row="0"
+                                                      Style="{StaticResource TabDataGrid}">
+                                                <DataGrid.Columns>
+                                                    <DataGridTextColumn Header="S.No"          Binding="{Binding SNo}"          Width="60"/>
+                                                    <DataGridTextColumn Header="Refund Points" Binding="{Binding refund_points}" Width="2*"/>
+                                                    <DataGridTextColumn Header="Reason"        Binding="{Binding reason}"       Width="3*"/>
+                                                    <DataGridTextColumn Header="Date"          Binding="{Binding created_at}"   Width="2.5*"/>
+                                                </DataGrid.Columns>
+                                            </DataGrid>
+                                            <StackPanel Grid.Row="1" Orientation="Horizontal"
+                                                        HorizontalAlignment="Right"
+                                                        VerticalAlignment="Center" Margin="0,4">
+                                                <Button Content="← Prev" Width="80" Height="30" Margin="4,0"
+                                                        Style="{StaticResource BackButton}" Click="RefundPrevPage"/>
+                                                <Button Content="Next →" Width="80" Height="30" Margin="4,0"
+                                                        Style="{StaticResource BackButton}" Click="RefundNextPage"/>
+                                            </StackPanel>
+                                        </Grid>
+                                    </TabItem>
+
+                                </TabControl>
+                            </Grid>
+                        </Border>
+                    </Grid>
+                </ScrollViewer>
+            </Grid>
+        </Border>
+    </Grid>
+</Window>

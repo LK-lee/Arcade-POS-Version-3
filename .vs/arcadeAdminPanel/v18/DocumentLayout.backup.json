@@ -1,0 +1,70 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\kleel\\OneDrive\\Desktop\\Arcade POS Dashboard\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5402DB12-2D80-483F-A3C2-8C64851BCBE8}|arcadeAdminPanel.csproj|c:\\users\\kleel\\onedrive\\desktop\\arcade pos dashboard\\gamehistory.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5402DB12-2D80-483F-A3C2-8C64851BCBE8}|arcadeAdminPanel.csproj|solutionrelative:gamehistory.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5402DB12-2D80-483F-A3C2-8C64851BCBE8}|arcadeAdminPanel.csproj|c:\\users\\kleel\\onedrive\\desktop\\arcade pos dashboard\\gamehistory.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5402DB12-2D80-483F-A3C2-8C64851BCBE8}|arcadeAdminPanel.csproj|solutionrelative:gamehistory.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5402DB12-2D80-483F-A3C2-8C64851BCBE8}|arcadeAdminPanel.csproj|c:\\users\\kleel\\onedrive\\desktop\\arcade pos dashboard\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5402DB12-2D80-483F-A3C2-8C64851BCBE8}|arcadeAdminPanel.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kleel\\OneDrive\\Desktop\\Arcade POS Dashboard\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\kleel\\OneDrive\\Desktop\\Arcade POS Dashboard\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAD0BAAAAAAAAAAAAAEsBAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T14:21:18.633Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameHistory.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kleel\\OneDrive\\Desktop\\Arcade POS Dashboard\\GameHistory.xaml.cs",
+              "RelativeDocumentMoniker": "GameHistory.xaml.cs",
+              "ToolTip": "C:\\Users\\kleel\\OneDrive\\Desktop\\Arcade POS Dashboard\\GameHistory.xaml.cs",
+              "RelativeToolTip": "GameHistory.xaml.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAuwBwAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T13:36:31.238Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "GameHistory.xaml",
+              "DocumentMoniker": "C:\\Users\\kleel\\OneDrive\\Desktop\\Arcade POS Dashboard\\GameHistory.xaml",
+              "RelativeDocumentMoniker": "GameHistory.xaml",
+              "ToolTip": "C:\\Users\\kleel\\OneDrive\\Desktop\\Arcade POS Dashboard\\GameHistory.xaml",
+              "RelativeToolTip": "GameHistory.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-16T13:36:25.639Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
