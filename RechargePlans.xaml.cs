@@ -492,6 +492,26 @@ namespace arcadeAdminPanel
                 MessageBox.Show(ex.Message);
             }
         }
+
+        private void RouteToGameRefund(object sender, RoutedEventArgs e)
+        {
+            try
+            {
+                // Create an instance of the NewCard window
+                GameRefund RouteToGameRefundWindow = new GameRefund(Username, Role);
+
+                // Close the current window (optional)
+                this.Close();
+
+                // Show the new window
+                RouteToGameRefundWindow.Show();
+            }
+            catch (Exception ex)
+            {
+                // Show any exceptions in a MessageBox
+                MessageBox.Show(ex.Message);
+            }
+        }
         private void RouteToPaymentDetails(Object sender, RoutedEventArgs e)
         {
             try

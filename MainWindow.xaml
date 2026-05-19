@@ -83,6 +83,13 @@
                 </StackPanel>
             </Button>
 
+            <Button x:Name="MenuGameRefund" Style="{StaticResource menuButton}" Click="RouteToGameRefund" Visibility="Visible">
+                <StackPanel Orientation="Horizontal">
+                    <fa:IconImage Icon="Undo"   Style="{StaticResource menuButtonIcon}"/>
+                    <TextBlock   Text="Game Refund" Style="{StaticResource menuButtonText}"/>
+                </StackPanel>
+            </Button>
+
             <Button x:Name="MenuPaymentDetails" Style="{StaticResource menuButton}" Click="RouteToPaymentDetails" Visibility="Visible">
                 <StackPanel Orientation="Horizontal">
                     <fa:IconImage Icon="SyncAlt"         Style="{StaticResource menuButtonIcon}"/>
@@ -177,9 +184,10 @@
                         </Border>
 
                         <!-- Total Bills Today -->
-                        <Border Grid.Column="4" Background="Transparent" Cursor="Hand">
+                        <Border Grid.Column="4" Background="Transparent" Cursor="Hand"  MouseDown="BillRoute_MouseDown">
                             <uc:InfoCard
                                 Title="Total Bills Today"
+                               
                                 Number="{Binding TotalBillsText}"
                                 Icon="Receipt"
                                 Background1="#7F00FF" Background2="#E100FF"
@@ -203,7 +211,7 @@
                         </Grid.ColumnDefinitions>
 
                         <!-- Today Recharge -->
-                        <Border Grid.Column="0" Background="Transparent" Cursor="Hand">
+                        <Border Grid.Column="4" Background="Transparent" Cursor="Hand">
                             <uc:InfoCard
                                 Title="Today Recharge"
                                 Number="{Binding TodayRechargeText}"
@@ -212,26 +220,27 @@
                                 EllipseBackground1="#FFF" EllipseBackground2="#FFF"/>
                         </Border>
 
-                        <!-- Net Revenue -->
-                        <Border Grid.Column="2" Background="Transparent" Cursor="Hand">
+                        <!-- Cash Today -->
+                        <Border Grid.Column="0" Background="Transparent" Cursor="Hand">
                             <uc:InfoCard
-                                Title="Net Revenue"
-                                Number="{Binding NetRevenueText}"
-                                Icon="Coins"
-                                Background1="#11998e" Background2="#38ef7d"
-                                EllipseBackground1="#FFF" EllipseBackground2="#FFF"/>
+                              Title="Cash Today"
+                              Number="{Binding CashText}"
+                              Icon="MoneyBill"
+                              Background1="#f7971e" Background2="#ffd200"
+                              EllipseBackground1="#FFF" EllipseBackground2="#FFF"/>
                         </Border>
 
-                        <!-- Refunds Today (Admin only) -->
-                        <Border Grid.Column="4" Background="Transparent" Cursor="Hand">
+                        <!-- Online Today -->
+                        <Border Grid.Column="2" Background="Transparent" Cursor="Hand">
                             <uc:InfoCard
-                                x:Name="RefundsCard"
-                                Title="Refunds Today"
-                                Number="{Binding RefundsText}"
-                                Icon="Undo"
-                                Background1="#c0392b" Background2="#e74c3c"
-                                EllipseBackground1="#FFF" EllipseBackground2="#FFF"/>
+                              Title="Online Today"
+                              Number="{Binding OnlineText}"
+                              Icon="CreditCard"
+                              Background1="#4776E6" Background2="#8E54E9"
+                              EllipseBackground1="#FFF" EllipseBackground2="#FFF"/>
                         </Border>
+
+
                     </Grid>
 
                     <!-- ─────────────── ROW 3 · PAYMENT CHANNELS ─────────────── -->
@@ -249,25 +258,28 @@
                             <ColumnDefinition Width="*"/>
                         </Grid.ColumnDefinitions>
 
-                        <!-- Cash Today -->
+
+                        <!-- Net Revenue -->
                         <Border Grid.Column="0" Background="Transparent" Cursor="Hand">
                             <uc:InfoCard
-                                Title="Cash Today"
-                                Number="{Binding CashText}"
-                                Icon="MoneyBill"
-                                Background1="#f7971e" Background2="#ffd200"
+                                Title="Net Revenue"
+                                Number="{Binding NetRevenueText}"
+                                Icon="Coins"
+                                Background1="#11998e" Background2="#38ef7d"
                                 EllipseBackground1="#FFF" EllipseBackground2="#FFF"/>
                         </Border>
 
-                        <!-- Online Today -->
+                        <!-- Refunds Today (Admin only) -->
                         <Border Grid.Column="2" Background="Transparent" Cursor="Hand">
                             <uc:InfoCard
-                                Title="Online Today"
-                                Number="{Binding OnlineText}"
-                                Icon="CreditCard"
-                                Background1="#4776E6" Background2="#8E54E9"
+                                x:Name="RefundsCard"
+                                Title="Refunds Today"
+                                Number="{Binding RefundsText}"
+                                Icon="Undo"
+                                Background1="#c0392b" Background2="#e74c3c"
                                 EllipseBackground1="#FFF" EllipseBackground2="#FFF"/>
                         </Border>
+                      
 
                         <!-- Game Revenue (Admin only) -->
                         <Border Grid.Column="4" Background="Transparent" Cursor="Hand"

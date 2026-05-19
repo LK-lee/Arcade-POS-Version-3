@@ -256,6 +256,7 @@ namespace arcadeAdminPanel
         private void RouteToRechargePlans(object sender, RoutedEventArgs e) => Navigate(new RechargePlans(Username, Role));
         private void RouteToRecharge(object sender, RoutedEventArgs e) => Navigate(new Recharge(Username, Role));
         private void RouteToGameInfo(object sender, RoutedEventArgs e) => Navigate(new GameInfo(Username, Role));
+        private void RouteToGameRefund(object s, RoutedEventArgs e) => Navigate(new GameRefund(Username, Role));
         private void RouteToPremiumCustomers(object s, RoutedEventArgs e) => Navigate(new PremiumCustomers(Username, Role));
         private void RouteToPaymentDetails(object sender, RoutedEventArgs e) => Navigate(new PaymentDetails(Username, Role));
         private void RouteToManageUsers(object sender, RoutedEventArgs e) => Navigate(new ManageUsers(Username, Role));

@@ -306,6 +306,9 @@ namespace arcadeAdminPanel
         private void RouteToCardDetails(object sender, RoutedEventArgs e)
             => Navigate(() => new CardDetails(Username, Role));
 
+        private void RouteToGameRefund(object sender, RoutedEventArgs e)
+            => Navigate(() => new GameRefund(Username, Role));
+
         private void RouteToNewCard(object sender, RoutedEventArgs e)
             => Navigate(() => new NewCard(Username, Role));
 

@@ -1,613 +1,117 @@
 ﻿using System;
 using System.Collections.Generic;
-using System.IO; // For file handling (e.g., System.IO.Path)
+using System.IO;
 using System.IO.Ports;
 using System.Linq;
+using System.Net.Http;
+using System.Net.Security;
+using System.Security.Cryptography.X509Certificates;
 using System.Threading.Tasks;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Input;
 using System.Windows.Media.Imaging;
-using System.Net.Http;
 using Newtonsoft.Json;
-
-
-
 
 namespace arcadeAdminPanel
 {
-    /// <summary>
-    /// Interaction logic for Settings.xaml
-    /// </summary>
     public partial class Settings : Window
     {
-        private readonly string secretFilePath = System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "Arcard", "SecureKey", "secret.txt");
-        private readonly string secretPortFilePath = System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "Arcard", "SecureKey", "secretPort.txt");
+        // ── File paths ──────────────────────────────────────────────────────────
+        private readonly string _secretFilePath =
+            Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData),
+                         "Arcard", "SecureKey", "secret.txt");
 
+        private readonly string _secretPortFilePath =
+            Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData),
+                         "Arcard", "SecureKey", "secretPort.txt");
+
+     
         private string Username;
         private string Role;
-        public Settings(string Username, string Role)
+
+        public Settings(string username, string role)
         {
             InitializeComponent();
-            this.Username = Username;
-            this.Role = Role;
-            string greeting = GetGreeting();
-            Login_userText.Text = $"{greeting} {Username}";
-            InitializeApp();
+            Username = username;
+            Role = role;
+
+            Login_userText.Text = $"{GetGreeting()},  {username}";
+
+            EnsureDirectoryExists();
             LoadImage();
-            LoadSavedSettings();
-            GetDomainNameFromFile();
+            LoadDomainFromFile();
+            LoadSavedPortSettings();
+            LoadInstalledPrinters();
+
+            _ = LoadSettingsFromApiAsync();
         }
 
-        // Helper method to get greeting based on system time
+        // ════════════════════════════════════════════════════════════════════════
+        //  HTTP CLIENT — SSL bypass (handles self-signed / internal certs)
+        // ════════════════════════════════════════════════════════════════════════
+
+        private static HttpClient CreateHttpClient()
+        {
+            var handler = new HttpClientHandler
+            {
+                ServerCertificateCustomValidationCallback =
+                    (HttpRequestMessage msg, X509Certificate2 cert,
+                     X509Chain chain, SslPolicyErrors errors) => true
+            };
+            return new HttpClient(handler) { Timeout = TimeSpan.FromSeconds(30) };
+        }
+
+        // ════════════════════════════════════════════════════════════════════════
+        //  HELPERS
+        // ════════════════════════════════════════════════════════════════════════
+
         private string GetGreeting()
         {
-            var currentHour = DateTime.Now.Hour;
-
-            if (currentHour >= 5 && currentHour < 12)
-                return "Good Morning";
-            else if (currentHour >= 12 && currentHour < 17)
-                return "Good Afternoon";
-            else if (currentHour >= 17 && currentHour < 21)
-                return "Good Evening";
-            else
-                return "Good Night";
+            int h = DateTime.Now.Hour;
+            if (h >= 5 && h < 12) return "Good Morning";
+            if (h >= 12 && h < 17) return "Good Afternoon";
+            if (h >= 17 && h < 21) return "Good Evening";
+            return "Good Night";
         }
 
+        private void EnsureDirectoryExists()
+        {
+            string dir = Path.Combine(
+                Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData),
+                "Arcard", "SecureKey");
+            if (!Directory.Exists(dir)) Directory.CreateDirectory(dir);
+        }
 
         private void LoadImage()
         {
-            string logoPath = System.IO.Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "images", "funtimelogo.png");
-            if (File.Exists(logoPath))
-            {
-                LogoImage.Source = new BitmapImage(new Uri(logoPath));
-            }
-            else
-            {
-                LogoImage.Source = new BitmapImage(new Uri("pack://application:,,,/Resources/defaultLogo.png"));
-            }
+            string logoPath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "images", "funtimelogo.png");
+            LogoImage.Source = File.Exists(logoPath)
+                ? new BitmapImage(new Uri(logoPath))
+                : new BitmapImage(new Uri("pack://application:,,,/Resources/defaultLogo.png"));
         }
 
-        private void InitializeApp()
+        private string GetDomainName()
         {
-            string directoryPath = System.IO.Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "Arcard", "SecureKey");
+            try { if (File.Exists(_secretFilePath)) return File.ReadAllText(_secretFilePath).Trim(); }
+            catch { }
+            return string.Empty;
+        }
 
-            // Ensure the directory exists
-            if (!Directory.Exists(directoryPath))
+      
+
+        // ════════════════════════════════════════════════════════════════════════
+        //  DOMAIN
+        // ════════════════════════════════════════════════════════════════════════
+
+        private void LoadDomainFromFile()
+        {
+            if (File.Exists(_secretFilePath))
             {
-                Directory.CreateDirectory(directoryPath); // Create the directory if it doesn't exist
-            }
-
-            // Define the file path where the key will be saved
-            string secretFilePath = System.IO.Path.Combine(directoryPath, "secret.txt");
-            if (File.Exists(secretFilePath))
-            {
-                // Read the stored name
-                string name = File.ReadAllText(secretFilePath);
-
-                // Set name in input and make it readonly
-                NameInput.Text = name;
+                NameInput.Text = File.ReadAllText(_secretFilePath).Trim();
                 NameInput.IsReadOnly = true;
                 SaveButton.IsEnabled = false;
             }
-        }
-
-
-
-        private string GetDomainNameFromFile()
-        {
-            string filePath = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData), "Arcard", "SecureKey", "secret.txt");
-
-            try
-            {
-                if (File.Exists(filePath))
-                {
-                    string domainName = File.ReadAllText(filePath); // Synchronous version
-                    return domainName.Trim();
-                }
-                else
-                {
-                    throw new FileNotFoundException("Secret file not found.");
-                }
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show($"Error reading domain name from secret file: {ex.Message}");
-                return string.Empty;
-            }
-        }
-
-
-        private void RefreshPorts()
-        {
-            cmbPorts.ItemsSource = SerialPort.GetPortNames(); // Fetch available COM ports
-        }
-
-        private void BtnRefreshPorts_Click(object sender, RoutedEventArgs e)
-        {
-            RefreshPorts();
-        }
-
-        private void cmbPorts_SelectionChanged(object sender, SelectionChangedEventArgs e)
-        {
-            // Enable Confirm button if both port and baud rate are selected
-            btnConfirm.IsEnabled = cmbPorts.SelectedItem != null && cmbBaudRate.SelectedItem != null;
-        }
-
-        private void BtnConfirm_Click(object sender, RoutedEventArgs e)
-        {
-            if (cmbPorts.SelectedItem != null && cmbBaudRate.SelectedItem != null)
-            {
-                SaveSettings();
-                string selectedPort = cmbPorts.SelectedItem.ToString();
-                string selectedBaudRate = (cmbBaudRate.SelectedItem as ComboBoxItem)?.Content.ToString();
-
-                if (selectedBaudRate != null)
-                {
-                    string dataToSave = $"{selectedPort},{selectedBaudRate}";
-
-                    try
-                    {
-                        // Ensure directory exists before writing
-                        string directoryPath = Path.GetDirectoryName(secretPortFilePath);
-                        if (!string.IsNullOrEmpty(directoryPath) && !Directory.Exists(directoryPath))
-                        {
-                            Directory.CreateDirectory(directoryPath);
-                        }
-
-                        // Save the selected port and baud rate to the file
-                        File.WriteAllText(secretPortFilePath, dataToSave);
-                        //MessageBox.Show("Settings saved successfully!", "Success", MessageBoxButton.OK, MessageBoxImage.Information);
-                    }
-                    catch (Exception ex)
-                    {
-                        MessageBox.Show($"Error saving settings: {ex.Message}", "Error", MessageBoxButton.OK, MessageBoxImage.Error);
-                    }
-                }
-            }
-        }
-
-        private void LoadSavedSettings()
-        {
-            if (File.Exists(secretPortFilePath))
-            {
-                try
-                {
-                    string savedData = File.ReadAllText(secretPortFilePath);
-                    string[] parts = savedData.Split(',');
-
-                    if (parts.Length == 2)
-                    {
-                        string savedPort = parts[0];
-                        string savedBaudRate = parts[1];
-
-                        // Refresh available ports
-                        RefreshPorts();
-
-                        // Set the saved port if it exists in the system
-                        cmbPorts.SelectedItem = cmbPorts.Items.Cast<string>().FirstOrDefault(port => port == savedPort);
-
-                        // Set the saved baud rate if it exists in the ComboBox
-                        foreach (ComboBoxItem item in cmbBaudRate.Items)
-                        {
-                            if (item.Content.ToString() == savedBaudRate)
-                            {
-                                cmbBaudRate.SelectedItem = item;
-                                break;
-                            }
-                        }
-
-                        // Enable Confirm button if values are valid
-                        btnConfirm.IsEnabled = cmbPorts.SelectedItem != null && cmbBaudRate.SelectedItem != null;
-                    }
-                }
-                catch (Exception ex)
-                {
-                    MessageBox.Show($"Error loading settings: {ex.Message}", "Error", MessageBoxButton.OK, MessageBoxImage.Error);
-                }
-            }
-        }
-
-        private void SaveSettings()
-        {
-            try
-            {
-                if (cmbPorts.SelectedItem != null && cmbBaudRate.SelectedItem != null)
-                {
-                    string selectedPort = cmbPorts.SelectedItem.ToString();
-                    string selectedBaudRate = (cmbBaudRate.SelectedItem as ComboBoxItem)?.Content.ToString();
-
-                    if (selectedBaudRate != null)
-                    {
-                        // Save the settings to the file
-                        File.WriteAllText(secretPortFilePath, $"{selectedPort},{selectedBaudRate}");
-
-                        MessageBox.Show(" Port Settings successfully Saved!", "Success", MessageBoxButton.OK, MessageBoxImage.Information);
-
-                        // Reload settings to reflect changes
-                        LoadSavedSettings();
-                    }
-                }
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show($"Error saving settings: {ex.Message}", "Error", MessageBoxButton.OK, MessageBoxImage.Error);
-            }
-        }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-       // This is Opening the Modal of Change Password
-        private void OpenChangePasswordModal(object sender, MouseButtonEventArgs e)
-        {
-            ChangePasswordOverlay.Visibility = Visibility.Visible;
-            txtUsername.Text = Username;
-        }
-        // This is closing the Modal of Change Password
-        private void CloseChangePasswordModal(object sender, RoutedEventArgs e)
-        {
-            ChangePasswordOverlay.Visibility = Visibility.Collapsed;
-        }
-
-        private async void UpdatePassword_Click(object sender, RoutedEventArgs e)
-        {
-            string emailText = txtUsername.Text.Trim();
-            string newPassword = txtNewPassword.Password.Trim();
-            string confirmPassword = txtConfirmPassword.Password.Trim();
-
-            // Basic validation
-            if (string.IsNullOrEmpty(emailText))
-            {
-                MessageBox.Show("Username / Email is required.", "Validation Error", MessageBoxButton.OK, MessageBoxImage.Warning);
-                return;
-            }
-
-           
-
-            if (string.IsNullOrEmpty(newPassword) || string.IsNullOrEmpty(confirmPassword))
-            {
-                MessageBox.Show("Password fields cannot be empty.", "Validation Error", MessageBoxButton.OK, MessageBoxImage.Warning);
-                return;
-            }
-
-            if (newPassword != confirmPassword)
-            {
-                MessageBox.Show("New Password and Confirm Password do not match.", "Validation Error", MessageBoxButton.OK, MessageBoxImage.Warning);
-                return;
-            }
-
-            // Call main password update logic
-            await UpdatePasswordMain(emailText, newPassword);
-        }
-
-        // Change Password API
-        private async Task UpdatePasswordMain(string email, string newPassword)
-        {
-            try
-            {
-                string domainName = GetDomainNameFromFile();
-                if (string.IsNullOrEmpty(domainName))
-                {
-                    MessageBox.Show("Domain name is missing.", "Error", MessageBoxButton.OK, MessageBoxImage.Error);
-                    return;
-                }
-
-                string apiUrl = $"https://{domainName}/getapis.php";
-
-                var parameters = new Dictionary<string, string>
-        {
-            { "email", email },
-            { "password", newPassword },
-            { "action", "changepassword" }
-        };
-
-                using (HttpClient client = new HttpClient())
-                {
-                    var content = new FormUrlEncodedContent(parameters);
-                    HttpResponseMessage httpResponse = await client.PostAsync(apiUrl, content);
-
-                    if (!httpResponse.IsSuccessStatusCode)
-                    {
-                        MessageBox.Show("Server error while updating password.", "Error");
-                        return;
-                    }
-
-                    string responseContent = await httpResponse.Content.ReadAsStringAsync();
-                    ApiResponse response = JsonConvert.DeserializeObject<ApiResponse>(responseContent);
-
-                    if (response.Status == "success")
-                    {
-                        MessageBox.Show(response.Message, "Success", MessageBoxButton.OK, MessageBoxImage.Information);
-                        ChangePasswordOverlay.Visibility = Visibility.Collapsed;
-                    }
-                    else
-                    {
-                        MessageBox.Show(response.Message, "Error", MessageBoxButton.OK, MessageBoxImage.Error);
-                    }
-                }
-            }
-            catch (Exception ex)
-            {
-                MessageBox.Show($"An error occurred: {ex.Message}", "Error", MessageBoxButton.OK, MessageBoxImage.Error);
-            }
-        }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-        private void Border_MouseDown(object sender, MouseButtonEventArgs e)
-        {
-            if (e.ChangedButton == MouseButton.Left)
-            {
-                this.DragMove();
-            }
-        }
-
-        // Dashboard Route
-
-        private void RouteToDashboard(Object sender, RoutedEventArgs e)
-        {
-            try
-            {
-                // Create an instance of the NewCard window
-                MainWindow RouteToDashboardWindow = new MainWindow(Username, Role);
-
-                // Close the current window (optional)
-                this.Close();
-
-                // Show the new window
-                RouteToDashboardWindow.Show();
-            }
-            catch (Exception ex)
-            {
-                // Show any exceptions in a MessageBox
-                MessageBox.Show(ex.Message);
-            }
-        }
-
-        private void RouteToCardReplacement(object s, RoutedEventArgs e)
-        {
-            try
-            {
-                // Create an instance of the NewCard window
-                CardReplacement RCP = new CardReplacement(Username, Role);
-                // Close the current window (optional)
-                this.Close();
-
-                // Show the new window
-                RCP.Show();
-            }
-            catch (Exception ex)
-            {
-                // Show any exceptions in a MessageBox
-                MessageBox.Show(ex.Message);
-            }
-        }
-        //=> Route(new CardReplacement(Username, Role));
-        private void RouteToPremiumCustomers(object sender, RoutedEventArgs e)
-        {
-            try
-            {
-                // Create an instance of the NewCard window
-                PremiumCustomers RTPC = new PremiumCustomers(Username, Role);
-                // Close the current window (optional)
-                this.Close();
-
-                // Show the new window
-                RTPC.Show();
-            }
-            catch (Exception ex)
-            {
-                // Show any exceptions in a MessageBox
-                MessageBox.Show(ex.Message);
-            }
-        }
-        private void RouteToCardDetails(Object sender, RoutedEventArgs e)
-        {
-            try
-            {
-                // Create an instance of the NewCard window
-                CardDetails RouteToCardDetailsWindow = new CardDetails(Username, Role);
-
-                // Close the current window (optional)
-                this.Close();
-
-                // Show the new window
-                RouteToCardDetailsWindow.Show();
-            }
-            catch (Exception ex)
-            {
-                // Show any exceptions in a MessageBox
-                MessageBox.Show(ex.Message);
-            }
-        }
-        private void RouteToNewCard(object sender, RoutedEventArgs e)
-        {
-            try
-            {
-                // Create an instance of the NewCard window
-                NewCard RouteToNewCardWindow = new NewCard(Username, Role);
-
-                // Close the current window (optional)
-                this.Close();
-
-                // Show the new window
-                RouteToNewCardWindow.Show();
-            }
-            catch (Exception ex)
-            {
-                // Show any exceptions in a MessageBox
-                MessageBox.Show(ex.Message);
-            }
-        }
-        private void RouteToRechargePlans(object sender, RoutedEventArgs e)
-        {
-            try
-            {
-                // Create an instance of the NewCard window
-                RechargePlans RouteToRechargePlansWindow = new RechargePlans(Username, Role);
-
-                // Close the current window (optional)
-                this.Close();
-
-                // Show the new window
-                RouteToRechargePlansWindow.Show();
-            }
-            catch (Exception ex)
-            {
-                // Show any exceptions in a MessageBox
-                MessageBox.Show(ex.Message);
-            }
-        }
-        private void RouteToRecharge(object sender, RoutedEventArgs e)
-        {
-            try
-            {
-                // Create an instance of the NewCard window
-                Recharge RouteToRechargeWindow = new Recharge(Username, Role);
-
-                // Close the current window (optional)
-                this.Close();
-
-                // Show the new window
-                RouteToRechargeWindow.Show();
-            }
-            catch (Exception ex)
-            {
-                // Show any exceptions in a MessageBox
-                MessageBox.Show(ex.Message);
-            }
-        }
-        private void RouteToGameInfo(object sender, RoutedEventArgs e)
-        {
-            try
-            {
-                // Create an instance of the NewCard window
-                GameInfo RouteToGameInfoWindow = new GameInfo(Username, Role);
-
-                // Close the current window (optional)
-                this.Close();
-
-                // Show the new window
-                RouteToGameInfoWindow.Show();
-            }
-            catch (Exception ex)
-            {
-                // Show any exceptions in a MessageBox
-                MessageBox.Show(ex.Message);
-            }
-        }
-        private void RouteToPaymentDetails(Object sender, RoutedEventArgs e)
-        {
-            try
-            {
-                // Create an instance of the NewCard window
-                PaymentDetails RouteToPaymentDetailsWindow = new PaymentDetails(Username, Role);
-
-                // Close the current window (optional)
-                this.Close();
-
-                // Show the new window
-                RouteToPaymentDetailsWindow.Show();
-            }
-            catch (Exception ex)
-            {
-                // Show any exceptions in a MessageBox
-                MessageBox.Show(ex.Message);
-            }
-        }
-        private void RouteToManageUsers(Object sender, RoutedEventArgs e)
-        {
-            try
-            {
-                // Create an instance of the NewCard window
-                ManageUsers RouteToManageUsersWindow = new ManageUsers(Username, Role);
-
-                // Close the current window (optional)
-                this.Close();
-
-                // Show the new window
-                RouteToManageUsersWindow.Show();
-            }
-            catch (Exception ex)
-            {
-                // Show any exceptions in a MessageBox
-                MessageBox.Show(ex.Message);
-            }
-        }
-        private void LogoutButton_Click(object sender, RoutedEventArgs e)
-        {
-            try
-            {
-              
-                // Create an instance of the NewCard window
-                Login RouteToLoginWindow = new Login();
-
-                // Close the current window (optional)
-                this.Close();
-
-                // Show the new window
-                RouteToLoginWindow.Show();
-            }
-            catch (Exception ex)
-            {
-                // Show any exceptions in a MessageBox
-                MessageBox.Show(ex.Message);
-            }
-        }
-
-        private void backToDashbaord_Click(object sender, RoutedEventArgs e)
-        {
-            // Optionally, navigate to another window
-            MainWindow adminHome = new MainWindow(Username, Role);
-            adminHome.Show();
-            this.Close();
         }
 
         private void SaveButton_Click(object sender, RoutedEventArgs e)
@@ -615,28 +119,454 @@ namespace arcadeAdminPanel
             string name = NameInput.Text.Trim();
             if (string.IsNullOrEmpty(name))
             {
-                MessageBox.Show("Please enter a valid name.", "Error", MessageBoxButton.OK, MessageBoxImage.Warning);
+                MessageBox.Show("Please enter a valid domain name.", "Validation",
+                    MessageBoxButton.OK, MessageBoxImage.Warning);
                 return;
             }
-
-            // Save the name to the file
-            File.WriteAllText(secretFilePath, name);
-
-            MessageBox.Show("Name saved successfully!", "Success", MessageBoxButton.OK, MessageBoxImage.Information);
-
-            // Set readonly and disable save button
+            File.WriteAllText(_secretFilePath, name);
+            MessageBox.Show("Domain saved successfully!", "Success",
+                MessageBoxButton.OK, MessageBoxImage.Information);
             NameInput.IsReadOnly = true;
             SaveButton.IsEnabled = false;
         }
 
+        // ════════════════════════════════════════════════════════════════════════
+        //  SERIAL PORT
+        // ════════════════════════════════════════════════════════════════════════
+
+        private void RefreshPorts()
+        {
+            // ItemsSource with strings works fine — the dark ComboBox template renders them properly
+            cmbPorts.ItemsSource = SerialPort.GetPortNames();
+            if (cmbPorts.Items.Count == 0)
+                cmbPorts.ItemsSource = new[] { "No ports found" };
+        }
+
+        private void BtnRefreshPorts_Click(object sender, RoutedEventArgs e) => RefreshPorts();
+
+        private void cmbPorts_SelectionChanged(object sender, SelectionChangedEventArgs e)
+        {
+            btnConfirm.IsEnabled = cmbPorts.SelectedItem != null && cmbBaudRate.SelectedItem != null;
+        }
+
+        private void LoadSavedPortSettings()
+        {
+            RefreshPorts();
+            if (!File.Exists(_secretPortFilePath)) return;
+            try
+            {
+                string[] parts = File.ReadAllText(_secretPortFilePath).Split(',');
+                if (parts.Length != 2) return;
+
+                // cmbPorts uses string ItemsSource
+                cmbPorts.SelectedItem = cmbPorts.Items.Cast<string>()
+                                                 .FirstOrDefault(p => p == parts[0].Trim());
+
+                // cmbBaudRate uses ComboBoxItem in XAML
+                foreach (ComboBoxItem item in cmbBaudRate.Items)
+                {
+                    if (item.Content?.ToString() == parts[1].Trim())
+                    { cmbBaudRate.SelectedItem = item; break; }
+                }
+
+                btnConfirm.IsEnabled = cmbPorts.SelectedItem != null && cmbBaudRate.SelectedItem != null;
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Error loading port settings: {ex.Message}", "Error",
+                    MessageBoxButton.OK, MessageBoxImage.Error);
+            }
+        }
+
+        private void BtnConfirm_Click(object sender, RoutedEventArgs e)
+        {
+            if (cmbPorts.SelectedItem == null || cmbBaudRate.SelectedItem == null) return;
+
+            string port = cmbPorts.SelectedItem.ToString();
+            string baudRate = (cmbBaudRate.SelectedItem as ComboBoxItem)?.Content?.ToString();
+            if (baudRate == null) return;
+
+            try
+            {
+                string dir = Path.GetDirectoryName(_secretPortFilePath);
+                if (!string.IsNullOrEmpty(dir) && !Directory.Exists(dir))
+                    Directory.CreateDirectory(dir);
+                File.WriteAllText(_secretPortFilePath, $"{port},{baudRate}");
+                MessageBox.Show("Port settings saved successfully!", "Success",
+                    MessageBoxButton.OK, MessageBoxImage.Information);
+                LoadSavedPortSettings();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"Error saving port settings: {ex.Message}", "Error",
+                    MessageBoxButton.OK, MessageBoxImage.Error);
+            }
+        }
+
+        // ════════════════════════════════════════════════════════════════════════
+        //  PRINTER
+        // ════════════════════════════════════════════════════════════════════════
+
+        private void LoadInstalledPrinters()
+        {
+            cmbPrinterName.Items.Clear();
+
+            var printers = PrinterManager.GetInstalledPrinters();
+            foreach (string p in printers)
+                cmbPrinterName.Items.Add(new ComboBoxItem { Content = p });
+
+            if (cmbPrinterName.Items.Count == 0)
+                cmbPrinterName.Items.Add(new ComboBoxItem { Content = "No printers found" });
+
+            // Pre-select from saved local config
+            PrinterConfig cfg = PrinterManager.LoadPrinterConfig();
+            if (!string.IsNullOrEmpty(cfg.PrinterName))
+            {
+                foreach (ComboBoxItem item in cmbPrinterName.Items)
+                {
+                    if (item.Content?.ToString() == cfg.PrinterName)
+                    { cmbPrinterName.SelectedItem = item; break; }
+                }
+            }
+
+            if (cmbPrinterName.SelectedIndex < 0 && cmbPrinterName.Items.Count > 0)
+                cmbPrinterName.SelectedIndex = 0;
+        }
+
+        // ════════════════════════════════════════════════════════════════════════
+        //  GET SETTINGS FROM API
+        // ════════════════════════════════════════════════════════════════════════
+
+        private async Task LoadSettingsFromApiAsync()
+        {
+            string domain = GetDomainName();
+            if (string.IsNullOrEmpty(domain)) return;
+
+            try
+            {
+                using (var client = CreateHttpClient())
+                {
+                    var content = new FormUrlEncodedContent(new Dictionary<string, string>
+                    {
+                        { "action", "getSettings" },
+                        { "userId", SessionManager.UserId.ToString() },
+                        { "token",  SessionManager.Token }
+                    });
+
+                    var httpResp = await client.PostAsync($"https://{domain}/index.php", content);
+                    string json = await httpResp.Content.ReadAsStringAsync();
+
+                    if (!httpResp.IsSuccessStatusCode)
+                    {
+                        // Don't block the UI for a load failure — just log to debug output
+                        System.Diagnostics.Debug.WriteLine(
+                            $"[Settings] getSettings failed {(int)httpResp.StatusCode}: {json}");
+                        return;
+                    }
+
+                    var resp = JsonConvert.DeserializeObject<SettingsApiResponse>(json);
+                    if (resp?.Status == "success" && resp.Data != null)
+                        Dispatcher.Invoke(() => PopulateSettingsForm(resp.Data));
+                    else
+                        System.Diagnostics.Debug.WriteLine(
+                            $"[Settings] getSettings API error: {resp?.Message}");
+                }
+            }
+            catch (Exception ex)
+            {
+                System.Diagnostics.Debug.WriteLine($"[Settings] getSettings exception: {ex.Message}");
+            }
+        }
+
+        private void PopulateSettingsForm(SettingsData d)
+        {
+            txtBusinessName.Text = d.BusinessName ?? "";
+            txtPhone.Text = d.Phone ?? "";
+            txtEmail.Text = d.Email ?? "";
+            txtAddress.Text = d.Address ?? "";
+            txtGst.Text = d.GstNo ?? "";
+            txtCurrency.Text = string.IsNullOrEmpty(d.Currency) ? "₹" : d.Currency;
+            txtReceiptFooter.Text = d.ReceiptFooter ?? "";
+            chkAllowCash.IsChecked = d.AllowCash == 1;
+            chkAllowOnline.IsChecked = d.AllowOnline == 1;
+
+            // Printer type
+            foreach (ComboBoxItem item in cmbPrinterType.Items)
+            {
+                if (string.Equals(item.Content?.ToString(), d.PrinterType,
+                                  StringComparison.OrdinalIgnoreCase))
+                { cmbPrinterType.SelectedItem = item; break; }
+            }
+
+            // Paper size
+            foreach (ComboBoxItem item in cmbPaperSize.Items)
+            {
+                if (string.Equals(item.Content?.ToString(), d.PaperSize,
+                                  StringComparison.OrdinalIgnoreCase))
+                { cmbPaperSize.SelectedItem = item; break; }
+            }
+
+            // Printer name — match by saved local config first, then API printer_type hint
+            PrinterConfig localCfg = PrinterManager.LoadPrinterConfig();
+            bool nameMatched = false;
+            if (!string.IsNullOrEmpty(localCfg.PrinterName))
+            {
+                foreach (ComboBoxItem item in cmbPrinterName.Items)
+                {
+                    if (string.Equals(item.Content?.ToString(), localCfg.PrinterName,
+                                      StringComparison.OrdinalIgnoreCase))
+                    { cmbPrinterName.SelectedItem = item; nameMatched = true; break; }
+                }
+            }
+            // Fallback: match printer name that contains the API printer_type string
+            if (!nameMatched && !string.IsNullOrEmpty(d.PrinterType))
+            {
+                foreach (ComboBoxItem item in cmbPrinterName.Items)
+                {
+                    if (item.Content?.ToString()
+                            ?.IndexOf(d.PrinterType, StringComparison.OrdinalIgnoreCase) >= 0)
+                    { cmbPrinterName.SelectedItem = item; break; }
+                }
+            }
+        }
+
+        // ════════════════════════════════════════════════════════════════════════
+        //  SAVE BUTTONS
+        // ════════════════════════════════════════════════════════════════════════
+
+        private async void SaveBusinessInfo_Click(object sender, RoutedEventArgs e)
+            => await UpdateSettingsAsync(savingPrinter: false);
+
+        private async void SavePrinterSettings_Click(object sender, RoutedEventArgs e)
+        {
+            string printerName = (cmbPrinterName.SelectedItem as ComboBoxItem)?.Content?.ToString() ?? "";
+            string printerType = (cmbPrinterType.SelectedItem as ComboBoxItem)?.Content?.ToString() ?? "thermal";
+            string paperSize = (cmbPaperSize.SelectedItem as ComboBoxItem)?.Content?.ToString() ?? "80mm";
+
+            PrinterManager.SavePrinterConfig(printerName, printerType, paperSize);
+            await UpdateSettingsAsync(savingPrinter: true);
+        }
+
+        // ════════════════════════════════════════════════════════════════════════
+        //  UPDATE SETTINGS API
+        // ════════════════════════════════════════════════════════════════════════
+
+        private async Task UpdateSettingsAsync(bool savingPrinter)
+        {
+            string domain = GetDomainName();
+            if (string.IsNullOrEmpty(domain))
+            {
+                MessageBox.Show("Domain name is missing. Please save it first.", "Error",
+                    MessageBoxButton.OK, MessageBoxImage.Error);
+                return;
+            }
+
+            string printerName = (cmbPrinterName.SelectedItem as ComboBoxItem)?.Content?.ToString() ?? "";
+            string printerType = (cmbPrinterType.SelectedItem as ComboBoxItem)?.Content?.ToString() ?? "thermal";
+            string paperSize = (cmbPaperSize.SelectedItem as ComboBoxItem)?.Content?.ToString() ?? "80mm";
+
+            var parameters = new Dictionary<string, string>
+            {
+                { "action",         "updateSettings" },
+                { "userId",          SessionManager.UserId.ToString() },
+                { "token",          SessionManager.Token },
+                { "business_name",  txtBusinessName.Text.Trim() },
+                { "address",        txtAddress.Text.Trim() },
+                { "phone",          txtPhone.Text.Trim() },
+                { "email",          txtEmail.Text.Trim() },
+                { "gst_no",         txtGst.Text.Trim() },
+                { "receipt_footer", txtReceiptFooter.Text.Trim() },
+                { "currency",       string.IsNullOrWhiteSpace(txtCurrency.Text) ? "₹" : txtCurrency.Text.Trim() },
+                { "printer_name",   printerName },   // ← was missing
+                { "printer_type",   printerType },
+                { "paper_size",     paperSize },
+                { "allow_cash",     chkAllowCash.IsChecked   == true ? "1" : "0" },
+                { "allow_online",   chkAllowOnline.IsChecked == true ? "1" : "0" }
+            };
+
+            try
+            {
+                using (var client = CreateHttpClient())
+                {
+                    var httpResp = await client.PostAsync(
+                        $"https://{domain}/index.php",
+                        new FormUrlEncodedContent(parameters));
+
+                    string json = await httpResp.Content.ReadAsStringAsync();
+
+                    if (!httpResp.IsSuccessStatusCode)
+                    {
+                        // Show the actual HTTP status + any body returned by the server
+                        MessageBox.Show(
+                            $"Server returned HTTP {(int)httpResp.StatusCode} " +
+                            $"({httpResp.StatusCode}).\n\nServer response:\n{json}",
+                            "Save Failed", MessageBoxButton.OK, MessageBoxImage.Error);
+                        return;
+                    }
+
+                    var resp = JsonConvert.DeserializeObject<ApiResponse>(json);
+                    if (resp?.Status == "success")
+                        MessageBox.Show(savingPrinter ? "Printer settings saved!" : "Business info saved!",
+                            "Success", MessageBoxButton.OK, MessageBoxImage.Information);
+                    else
+                        MessageBox.Show(
+                            $"API error: {resp?.Message ?? "Unknown error."}\n\nRaw response:\n{json}",
+                            "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"An error occurred:\n{ex.Message}", "Error",
+                    MessageBoxButton.OK, MessageBoxImage.Error);
+            }
+        }
+
+        // ════════════════════════════════════════════════════════════════════════
+        //  CHANGE PASSWORD MODAL
+        // ════════════════════════════════════════════════════════════════════════
+
+        private void OpenChangePasswordModal(object sender, MouseButtonEventArgs e)
+        {
+            txtUsername.Text = Username;
+            txtNewPassword.Clear();
+            txtConfirmPassword.Clear();
+            ChangePasswordOverlay.Visibility = Visibility.Visible;
+        }
+
+        private void CloseChangePasswordModal(object sender, RoutedEventArgs e)
+            => ChangePasswordOverlay.Visibility = Visibility.Collapsed;
+
+        private async void UpdatePassword_Click(object sender, RoutedEventArgs e)
+        {
+            string email = txtUsername.Text.Trim();
+            string newPass = txtNewPassword.Password;
+            string confPass = txtConfirmPassword.Password;
+
+            if (string.IsNullOrEmpty(email))
+            { MessageBox.Show("Username is required.", "Validation", MessageBoxButton.OK, MessageBoxImage.Warning); return; }
+
+            if (string.IsNullOrEmpty(newPass) || string.IsNullOrEmpty(confPass))
+            { MessageBox.Show("Password fields cannot be empty.", "Validation", MessageBoxButton.OK, MessageBoxImage.Warning); return; }
+
+            if (newPass != confPass)
+            { MessageBox.Show("Passwords do not match.", "Validation", MessageBoxButton.OK, MessageBoxImage.Warning); return; }
+
+            await ChangePasswordApiAsync(email, newPass);
+        }
+
+        private async Task ChangePasswordApiAsync(string email, string newPassword)
+        {
+            string domain = GetDomainName();
+            if (string.IsNullOrEmpty(domain))
+            { MessageBox.Show("Domain name is missing.", "Error", MessageBoxButton.OK, MessageBoxImage.Error); return; }
+
+            try
+            {
+                using (var client = CreateHttpClient())
+                {
+                    var content = new FormUrlEncodedContent(new Dictionary<string, string>
+                    {
+                        { "action",      "changePassword" },
+                        { "userId",      SessionManager.UserId.ToString() },
+                        { "token",       SessionManager.Token },
+                        { "email",       email },
+                        { "newPassword", newPassword }
+                    });
+
+                    var httpResp = await client.PostAsync($"https://{domain}/index.php", content);
+                    string json = await httpResp.Content.ReadAsStringAsync();
+
+                    if (!httpResp.IsSuccessStatusCode)
+                    {
+                        MessageBox.Show(
+                            $"Server returned HTTP {(int)httpResp.StatusCode}.\n\n{json}",
+                            "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+                        return;
+                    }
+
+                    var resp = JsonConvert.DeserializeObject<ApiResponse>(json);
+                    if (resp?.Status == "success")
+                    {
+                        MessageBox.Show(resp.Message ?? "Password changed successfully!", "Success",
+                            MessageBoxButton.OK, MessageBoxImage.Information);
+                        ChangePasswordOverlay.Visibility = Visibility.Collapsed;
+                    }
+                    else
+                        MessageBox.Show(resp?.Message ?? "Failed to change password.", "Error",
+                            MessageBoxButton.OK, MessageBoxImage.Error);
+                }
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show($"An error occurred:\n{ex.Message}", "Error",
+                    MessageBoxButton.OK, MessageBoxImage.Error);
+            }
+        }
+
+        // ════════════════════════════════════════════════════════════════════════
+        //  WINDOW DRAG
+        // ════════════════════════════════════════════════════════════════════════
+
+        private void Border_MouseDown(object sender, MouseButtonEventArgs e)
+        {
+            if (e.ChangedButton == MouseButton.Left) DragMove();
+        }
+
+        // ════════════════════════════════════════════════════════════════════════
+        //  NAVIGATION
+        // ════════════════════════════════════════════════════════════════════════
+
+        private void Route<T>(Func<T> factory) where T : Window
+        {
+            try { var w = factory(); this.Close(); w.Show(); }
+            catch (Exception ex) { MessageBox.Show(ex.Message); }
+        }
+
+        private void RouteToDashboard(object s, RoutedEventArgs e) => Route(() => new MainWindow(Username, Role));
+        private void RouteToCardDetails(object s, RoutedEventArgs e) => Route(() => new CardDetails(Username, Role));
+        private void RouteToNewCard(object s, RoutedEventArgs e) => Route(() => new NewCard(Username, Role));
+        private void RouteToCardReplacement(object s, RoutedEventArgs e) => Route(() => new CardReplacement(Username, Role));
+        private void RouteToRechargePlans(object s, RoutedEventArgs e) => Route(() => new RechargePlans(Username, Role));
+        private void RouteToRecharge(object s, RoutedEventArgs e) => Route(() => new Recharge(Username, Role));
+        private void RouteToGameInfo(object s, RoutedEventArgs e) => Route(() => new GameInfo(Username, Role));
+        private void RouteToGameRefund(object s, RoutedEventArgs e) => Route(() => new GameRefund(Username, Role));
+        private void RouteToPaymentDetails(object s, RoutedEventArgs e) => Route(() => new PaymentDetails(Username, Role));
+        private void RouteToPremiumCustomers(object s, RoutedEventArgs e) => Route(() => new PremiumCustomers(Username, Role));
+        private void RouteToManageUsers(object s, RoutedEventArgs e) => Route(() => new ManageUsers(Username, Role));
+        private void LogoutButton_Click(object s, RoutedEventArgs e) => Route(() => new Login());
+        private void backToDashbaord_Click(object s, RoutedEventArgs e) => Route(() => new MainWindow(Username, Role));
+
+        // ════════════════════════════════════════════════════════════════════════
+        //  API MODELS
+        // ════════════════════════════════════════════════════════════════════════
 
         public class ApiResponse
         {
-            public string Status { get; set; }
-            public string Message { get; set; }
+            [JsonProperty("status")] public string Status { get; set; }
+            [JsonProperty("message")] public string Message { get; set; }
         }
 
+        public class SettingsApiResponse
+        {
+            [JsonProperty("status")] public string Status { get; set; }
+            [JsonProperty("message")] public string Message { get; set; }
+            [JsonProperty("data")] public SettingsData Data { get; set; }
+        }
 
-
+        public class SettingsData
+        {
+            [JsonProperty("id")] public int Id { get; set; }
+            [JsonProperty("business_name")] public string BusinessName { get; set; }
+            [JsonProperty("address")] public string Address { get; set; }
+            [JsonProperty("phone")] public string Phone { get; set; }
+            [JsonProperty("email")] public string Email { get; set; }
+            [JsonProperty("gst_no")] public string GstNo { get; set; }
+            [JsonProperty("receipt_footer")] public string ReceiptFooter { get; set; }
+            [JsonProperty("currency")] public string Currency { get; set; }
+            [JsonProperty("printer_type")] public string PrinterType { get; set; }
+            [JsonProperty("paper_size")] public string PaperSize { get; set; }
+            [JsonProperty("allow_cash")] public int AllowCash { get; set; }
+            [JsonProperty("allow_online")] public int AllowOnline { get; set; }
+        }
     }
 }

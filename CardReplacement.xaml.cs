@@ -1,4 +1,4 @@
-﻿using System;
+﻿   using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.IO;
@@ -573,6 +573,17 @@ namespace arcadeAdminPanel
             try
             {
                 MainWindow w = new MainWindow(Username, Role);
+                this.Close();
+                w.Show();
+            }
+            catch (Exception ex) { MessageBox.Show(ex.Message); }
+        }
+        private void RouteToGameRefund(object sender, RoutedEventArgs e)
+        {
+            ClosePort();
+            try
+            {
+                GameRefund w = new GameRefund(Username, Role);
                 this.Close();
                 w.Show();
             }

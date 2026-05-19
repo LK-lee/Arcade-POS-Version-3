@@ -7,12 +7,14 @@
         xmlns:local="clr-namespace:arcadeAdminPanel"
         mc:Ignorable="d"
         Title="NewCard" Height="750" Width="1200" WindowState="Maximized" WindowStyle="None">
+
     <Grid>
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="250"/>
             <ColumnDefinition Width="*"/>
         </Grid.ColumnDefinitions>
-        <!--Left Menu -->
+
+        <!--Left Menu Background -->
         <Border CornerRadius="0 0 0 0">
             <Border.Background>
                 <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
@@ -22,27 +24,15 @@
             </Border.Background>
         </Border>
 
-
-
-
-
-        <!--Username with menu Items-->
-
+        <!--Side Menu -->
         <StackPanel>
 
             <!--Logo-->
-            <StackPanel Orientation="Horizontal"  HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0 20 0 0">
-                <Image x:Name="LogoImage" Width="170"  />
-
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0 20 0 0">
+                <Image x:Name="LogoImage" Width="170"/>
             </StackPanel>
 
-            <!--Line seperator-->
             <Separator Height="2" Margin="10 20" Background="White"/>
-
-            <!--Menu Buttons Dashboard Active-->
-
-
-
 
             <Button Style="{StaticResource menuButton}" Click="RouteToDashboard">
                 <StackPanel Orientation="Horizontal">
@@ -57,10 +47,8 @@
                     <TextBlock Text="Card Details" Style="{StaticResource menuButtonText}"/>
                 </StackPanel>
             </Button>
-            
 
-            
-            <!--Menu Buttons Dashboard Active-->
+            <!-- Active -->
             <Button Style="{StaticResource menuButtonActive}">
                 <StackPanel Orientation="Horizontal">
                     <fa:IconImage Icon="AddressCard" Style="{StaticResource ActiveMenuButtonIcon}"/>
@@ -68,28 +56,26 @@
                 </StackPanel>
             </Button>
 
-            <Button Style="{StaticResource menuButton}"  Visibility="Visible" Click="RouteToCardReplacement">
+            <Button Style="{StaticResource menuButton}" Visibility="Visible" Click="RouteToCardReplacement">
                 <StackPanel Orientation="Horizontal">
                     <fa:IconImage Icon="ExchangeAlt" Style="{StaticResource menuButtonIcon}"/>
                     <TextBlock Text="Card Replacement" Style="{StaticResource menuButtonText}"/>
                 </StackPanel>
             </Button>
 
-
-            <Button Style="{StaticResource menuButton}" Click="RouteToRechargePlans"  x:Name="MenuRechargePlans" Visibility="Visible">
+            <Button Style="{StaticResource menuButton}" Click="RouteToRechargePlans" x:Name="MenuRechargePlans" Visibility="Visible">
                 <StackPanel Orientation="Horizontal">
                     <fa:IconImage Icon="Superpowers" Style="{StaticResource menuButtonIcon}"/>
                     <TextBlock Text="Recharge Plans" Style="{StaticResource menuButtonText}"/>
                 </StackPanel>
             </Button>
-            
+
             <Button Style="{StaticResource menuButton}" Click="RouteToRecharge">
                 <StackPanel Orientation="Horizontal">
                     <fa:IconImage Icon="ChargingStation" Style="{StaticResource menuButtonIcon}"/>
                     <TextBlock Text="Recharge" Style="{StaticResource menuButtonText}"/>
                 </StackPanel>
             </Button>
-
 
             <Button Style="{StaticResource menuButton}" Click="RouteToGameInfo" x:Name="MenuGameInfo" Visibility="Visible">
                 <StackPanel Orientation="Horizontal">
@@ -98,29 +84,35 @@
                 </StackPanel>
             </Button>
 
-            <Button Style="{StaticResource menuButton}"  x:Name="MenuPaymentDetails" Visibility="Visible" Click="RouteToPaymentDetails">
+            <Button x:Name="MenuGameRefund" Style="{StaticResource menuButton}" Click="RouteToGameRefund" Visibility="Visible">
+                <StackPanel Orientation="Horizontal">
+                    <fa:IconImage Icon="Undo"   Style="{StaticResource menuButtonIcon}"/>
+                    <TextBlock   Text="Game Refund" Style="{StaticResource menuButtonText}"/>
+                </StackPanel>
+            </Button>
+
+            <Button Style="{StaticResource menuButton}" x:Name="MenuPaymentDetails" Visibility="Visible" Click="RouteToPaymentDetails">
                 <StackPanel Orientation="Horizontal">
                     <fa:IconImage Icon="SyncAlt" Style="{StaticResource menuButtonIcon}"/>
                     <TextBlock Text="Payment Details" Style="{StaticResource menuButtonText}"/>
                 </StackPanel>
             </Button>
 
-
-            <Button Style="{StaticResource menuButton}"  x:Name="MenuPremiumCustomers" Visibility="Visible" Click="RouteToPremiumCustomers">
+            <Button Style="{StaticResource menuButton}" x:Name="MenuPremiumCustomers" Visibility="Visible" Click="RouteToPremiumCustomers">
                 <StackPanel Orientation="Horizontal">
                     <fa:IconImage Icon="Accusoft" Style="{StaticResource menuButtonIcon}"/>
                     <TextBlock Text="Premium Customers" Style="{StaticResource menuButtonText}"/>
                 </StackPanel>
             </Button>
 
-            <Button Style="{StaticResource menuButton}"   x:Name="MenuManageUsersItem"  Visibility="Visible" Click="RouteToManageUsers">
+            <Button Style="{StaticResource menuButton}" x:Name="MenuManageUsersItem" Visibility="Visible" Click="RouteToManageUsers">
                 <StackPanel Orientation="Horizontal">
                     <fa:IconImage Icon="UserFriends" Style="{StaticResource menuButtonIcon}"/>
                     <TextBlock Text="Manage Users" Style="{StaticResource menuButtonText}"/>
                 </StackPanel>
             </Button>
 
-            <Button Style="{StaticResource menuButton}" Click="RouteToSettings"  x:Name="MenuSettingsItem"  Visibility="Visible" >
+            <Button Style="{StaticResource menuButton}" Click="RouteToSettings" x:Name="MenuSettingsItem" Visibility="Visible">
                 <StackPanel Orientation="Horizontal">
                     <fa:IconImage Icon="Cog" Style="{StaticResource menuButtonIcon}"/>
                     <TextBlock Text="Settings" Style="{StaticResource menuButtonText}"/>
@@ -134,12 +126,9 @@
                 </StackPanel>
             </Button>
 
-
-
-
         </StackPanel>
-        <!--Main Section -->
 
+        <!--Main Section -->
         <Border Grid.Column="1" CornerRadius="0 0 0 0" MouseDown="Border_MouseDown">
             <Border.Background>
                 <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,2">
@@ -154,264 +143,303 @@
                     <RowDefinition Height="Auto"/>
                     <RowDefinition/>
                 </Grid.RowDefinitions>
-                <!--Top Menu-->
-                <StackPanel Orientation="Horizontal" VerticalAlignment="Bottom" HorizontalAlignment="Right" Margin="0 0 30 20" Visibility="Hidden">
-                    <Button Content="Today" Style="{StaticResource topMenuButton}"/>
-                    <Button Content="Week" Style="{StaticResource topMenuButton}" Background="#5b60c4" Foreground="#ffffff"/>
-                    <Button Content="Month" Style="{StaticResource topMenuButton}"/>
-                    <Button Content="Year" Style="{StaticResource topMenuButton}"/>
+
+                <!--Top Menu (hidden) -->
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Bottom" HorizontalAlignment="Right"
+                            Margin="0 0 30 20" Visibility="Hidden">
+                    <Button Content="Today"  Style="{StaticResource topMenuButton}"/>
+                    <Button Content="Week"   Style="{StaticResource topMenuButton}" Background="#5b60c4" Foreground="#ffffff"/>
+                    <Button Content="Month"  Style="{StaticResource topMenuButton}"/>
+                    <Button Content="Year"   Style="{StaticResource topMenuButton}"/>
                 </StackPanel>
-                <!--Title-->
-                <TextBlock Text="Good Afternoon, Funtime" x:Name="Login_userText" FontSize="26" Foreground="#ccd7ff" HorizontalAlignment="Left" Margin="50 35 0 20"/>
-                
-                <!-- Element to be hidden when UID is found -->
-                <Border x:Name="rrdevice" Grid.Row="1" Margin="100 0 100 100" Height="300" CornerRadius="15" BorderBrush="Black" BorderThickness="2.5" Visibility="Visible">
-                    <!-- Background Gradient -->
+
+                <!--Page Title -->
+                <TextBlock x:Name="Login_userText" Text="Good Afternoon, Funtime"
+                           FontSize="26" Foreground="#ccd7ff"
+                           HorizontalAlignment="Left" Margin="50 35 0 20"/>
+
+                <!-- Scan Panel — shown until a new card is detected -->
+                <Border x:Name="rrdevice" Grid.Row="1"
+                        Margin="100 0 100 100" Height="300"
+                        CornerRadius="15" BorderBrush="Black" BorderThickness="2.5"
+                        Visibility="Visible">
                     <Border.Background>
                         <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1.5">
                             <GradientStop Color="#09203F" Offset="0"/>
-                            <GradientStop Color="#000" Offset="1"/>
+                            <GradientStop Color="#000"    Offset="1"/>
                         </LinearGradientBrush>
                     </Border.Background>
                     <Grid>
-                        <Grid.RowDefinitions>
-                            <RowDefinition Height="Auto" />
-                        </Grid.RowDefinitions>
-
                         <Grid.ColumnDefinitions>
-                            <ColumnDefinition Width="*" />
-                            <ColumnDefinition Width="1.8*" />
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="1.8*"/>
                         </Grid.ColumnDefinitions>
 
-                        <Canvas Grid.Row="0" Grid.Column="0" HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
-                            <Image x:Name="Swipe"  Width="150" Height="240" Canvas.Left="80" Canvas.Top="30" />
-                       
+                        <Canvas Grid.Column="0" HorizontalAlignment="Stretch" VerticalAlignment="Stretch">
+                            <Image x:Name="Swipe" Width="150" Height="240" Canvas.Left="80" Canvas.Top="30"/>
                         </Canvas>
 
-                        <Border Grid.Row="0" Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="0 60 0 0">
+                        <Border Grid.Column="1" HorizontalAlignment="Center" VerticalAlignment="Stretch" Margin="0 60 0 0">
                             <Grid>
                                 <Grid.RowDefinitions>
-                                    <RowDefinition Height="Auto" />
-                                    <RowDefinition Height="Auto" />
-                                    <RowDefinition Height="Auto" />
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="Auto"/>
+                                    <RowDefinition Height="Auto"/>
                                 </Grid.RowDefinitions>
-                                <Label x:Name="lblStatus" Grid.Row="0"  Content="Waiting for Scan" FontSize="35" FontWeight="Bold" Margin="0 0 0 12"  Foreground="White"/>
-                                <Label Grid.Row="1" Content="Tap your New Card on the scanner" FontSize="25" FontWeight="SemiBold" Foreground="LightSkyBlue" />
-                                <Button Grid.Row="2"  x:Name="portstatus" Content="" Width="15" HorizontalAlignment="Right" Visibility="Hidden"/>
+                                <Label x:Name="lblStatus" Grid.Row="0"
+                                       Content="Waiting for Scan" FontSize="35" FontWeight="Bold"
+                                       Margin="0 0 0 12" Foreground="White"/>
+                                <Label Grid.Row="1"
+                                       Content="Tap your New Card on the scanner"
+                                       FontSize="25" FontWeight="SemiBold" Foreground="LightSkyBlue"/>
+                                <Button Grid.Row="2" x:Name="portstatus"
+                                        Content="" Width="15" HorizontalAlignment="Right" Visibility="Hidden"/>
                             </Grid>
                         </Border>
                     </Grid>
                 </Border>
 
-                <!-- Element to show new card details when UID is not found --> 
-                <Border Name="newcardDetails" Grid.Row="1" Margin="100 35 100 100" Height="600" CornerRadius="15" BorderBrush="Black" BorderThickness="2.5" Visibility="Hidden">
-                    <!-- Background Gradient -->
+                <!-- New Card Details Panel — shown once a new (unregistered) card is scanned -->
+                <Border Name="newcardDetails" Grid.Row="1"
+                        Margin="100 35 100 100" Height="640"
+                        CornerRadius="15" BorderBrush="Black" BorderThickness="2.5"
+                        Visibility="Hidden">
                     <Border.Background>
                         <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1.5">
                             <GradientStop Color="#09203F" Offset="0"/>
-                            <GradientStop Color="#000" Offset="1"/>
+                            <GradientStop Color="#000"    Offset="1"/>
                             <GradientStop Color="#76D7C4" Offset="2"/>
                         </LinearGradientBrush>
                     </Border.Background>
+
                     <Grid>
-
-
-
-
                         <Grid.RowDefinitions>
-                            <RowDefinition Height="Auto" />
-                            <RowDefinition Height="Auto" />
-                            <RowDefinition Height="Auto" />
-                            <RowDefinition Height="Auto" />
-                            <RowDefinition Height="Auto" />
-                            <RowDefinition Height="Auto" />
-                            <RowDefinition Height="Auto" />
-                            <RowDefinition Height="Auto" />
-                            <RowDefinition Height="Auto" />
-                            <RowDefinition Height="Auto" />
-                            <RowDefinition Height="Auto" />
-                            <RowDefinition Height="Auto" />
-                            <RowDefinition Height="Auto" />
-                            <RowDefinition Height="Auto" />
+                            <RowDefinition Height="Auto"/>
+                            <!-- 0: Header + Back btn -->
+                            <RowDefinition Height="Auto"/>
+                            <!-- 1: Plan label        -->
+                            <RowDefinition Height="Auto"/>
+                            <!-- 2: Plan buttons      -->
+                            <RowDefinition Height="Auto"/>
+                            <!-- 3: Bill No label     -->
+                            <RowDefinition Height="Auto"/>
+                            <!-- 4: Bill No value     -->
+                            <RowDefinition Height="Auto"/>
+                            <!-- 5: UID label         -->
+                            <RowDefinition Height="Auto"/>
+                            <!-- 6: UID input         -->
+                            <RowDefinition Height="Auto"/>
+                            <!-- 7: Name label        -->
+                            <RowDefinition Height="Auto"/>
+                            <!-- 8: Name input        -->
+                            <RowDefinition Height="Auto"/>
+                            <!-- 9: Contact label     -->
+                            <RowDefinition Height="Auto"/>
+                            <!-- 10: Contact input    -->
+                            <RowDefinition Height="Auto"/>
+                            <!-- 11: Email label      -->
+                            <RowDefinition Height="Auto"/>
+                            <!-- 12: Email input      -->
+                            <RowDefinition Height="Auto"/>
+                            <!-- 13: Payment label    -->
+                            <RowDefinition Height="Auto"/>
+                            <!-- 14: Payment combo    -->
+                            <RowDefinition Height="Auto"/>
+                            <!-- 15: Buttons          -->
                         </Grid.RowDefinitions>
 
                         <Grid.ColumnDefinitions>
-                            <ColumnDefinition Width="*" />
+                            <ColumnDefinition Width="*"/>
                         </Grid.ColumnDefinitions>
 
-                        <!-- Row 0 New Card Header Start -->
-                        <Grid Grid.Row="0" Margin="15,10,15,0">
-
+                        <!-- Row 0: Header + Back Button -->
+                        <Grid Grid.Row="0" Margin="15 10 15 0">
                             <Grid.ColumnDefinitions>
                                 <ColumnDefinition Width="*"/>
                                 <ColumnDefinition Width="Auto"/>
                             </Grid.ColumnDefinitions>
-
-                            <!-- Title -->
                             <Label Grid.Column="0"
-           Content="New Card Details"
-           Foreground="White"
-           FontSize="22"
-           FontWeight="SemiBold"
-           VerticalAlignment="Center"/>
-
-                            <!-- Back Button -->
-                            <Button Grid.Column="1" Content="← Back" Width="100" Height="36" Cursor="Hand" FontWeight="SemiBold" FontSize="14" Foreground="White" Background="#1a4a80" BorderThickness="0" Click="BackToScanner_Click">
-
+                                   Content="New Card Details"
+                                   Foreground="White" FontSize="22" FontWeight="SemiBold"
+                                   VerticalAlignment="Center"/>
+                            <Button Grid.Column="1" Content="← Back" Width="100" Height="36"
+                                    Cursor="Hand" FontWeight="SemiBold" FontSize="14"
+                                    Foreground="White" Background="#1a4a80" BorderThickness="0"
+                                    Click="BackToScanner_Click">
                                 <Button.Template>
                                     <ControlTemplate TargetType="Button">
                                         <Border Background="{TemplateBinding Background}" CornerRadius="8" Padding="10,0">
-
-                                            <ContentPresenter HorizontalAlignment="Center"
-                                      VerticalAlignment="Center"/>
+                                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
                                         </Border>
-
                                         <ControlTemplate.Triggers>
-
                                             <Trigger Property="IsMouseOver" Value="True">
                                                 <Setter Property="Background" Value="#265c9e"/>
                                             </Trigger>
-
                                         </ControlTemplate.Triggers>
-
                                     </ControlTemplate>
                                 </Button.Template>
-
                             </Button>
-
                         </Grid>
-                        <!-- New Card Header End -->
 
-                        <!-- Row 1  Label -> Choose Recharge Plan -->
-                        <Border Grid.Row="1" Grid.Column="0" Padding="20 15 0 2" BorderBrush="LightSkyBlue" BorderThickness="0">
-                            <Label Content="Choose Recharge Plan" Foreground="White" FontSize="14" FontWeight="SemiBold" HorizontalAlignment="Left"/>
+                        <!-- Row 1: Plan label -->
+                        <Border Grid.Row="1" Padding="20 15 0 2">
+                            <Label Content="Choose Recharge Plan"
+                                   Foreground="White" FontSize="14" FontWeight="SemiBold"
+                                   HorizontalAlignment="Left"/>
                         </Border>
-                        <!-- Row 2  Input -> Choose Recharge Plan -->
 
-                        <Border Grid.Row="2" Grid.Column="1" Padding="20 0 0 0" BorderBrush="LightSkyBlue" BorderThickness="0">
+                        <!-- Row 2: Plan ToggleButtons + custom amount -->
+                        <Border Grid.Row="2" Padding="20 0 0 0">
                             <Grid HorizontalAlignment="Left" VerticalAlignment="Center">
                                 <Grid.ColumnDefinitions>
-                                    <ColumnDefinition Width="Auto" />
-                                    <ColumnDefinition Width="Auto" />
-                                    <ColumnDefinition Width="Auto" />
-                                    <ColumnDefinition Width="Auto" />
-                                    <ColumnDefinition Width="Auto" />
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="Auto"/>
+                                    <ColumnDefinition Width="Auto"/>
                                 </Grid.ColumnDefinitions>
-
-                                <!-- ToggleButtons with Applied Style -->
-                                <ToggleButton Grid.Column="0" x:Name="Toggle500" Content="Loading..." Style="{StaticResource RoundedToggleButtonStyle}" Checked="ToggleButton_Checked" />
-                                <ToggleButton Grid.Column="1" x:Name="Toggle1000" Content="Loading..." Style="{StaticResource RoundedToggleButtonStyle}" Checked="ToggleButton_Checked" />
-                                <ToggleButton Grid.Column="2" x:Name="Toggle1500" Content="Loading..." Style="{StaticResource RoundedToggleButtonStyle}" Checked="ToggleButton_Checked" />
-                                <ToggleButton Grid.Column="3" x:Name="Toggle2000" Content="Loading..." Style="{StaticResource RoundedToggleButtonStyle}" Checked="ToggleButton_Checked" />
-                                <Border Grid.Column="4" Width="100" Height="40" CornerRadius="12" Background="White" BorderBrush="SkyBlue" BorderThickness="3">
-                                    <TextBox PreviewTextInput="DigitsOnly_PreviewTextInput" 
-                                             DataObject.Pasting="DigitsOnly_Pasting" 
-                                             MaxLength="6"  VerticalContentAlignment="Center" HorizontalContentAlignment="Center"  
-                                             Background="Transparent" 
-                                             FontWeight="Bold" 
-                                             x:Name="txtCustomRecharge" />
+                                <ToggleButton Grid.Column="0" x:Name="Toggle500"  Content="Loading..." Style="{StaticResource RoundedToggleButtonStyle}" Checked="ToggleButton_Checked"/>
+                                <ToggleButton Grid.Column="1" x:Name="Toggle1000" Content="Loading..." Style="{StaticResource RoundedToggleButtonStyle}" Checked="ToggleButton_Checked"/>
+                                <ToggleButton Grid.Column="2" x:Name="Toggle1500" Content="Loading..." Style="{StaticResource RoundedToggleButtonStyle}" Checked="ToggleButton_Checked"/>
+                                <ToggleButton Grid.Column="3" x:Name="Toggle2000" Content="Loading..." Style="{StaticResource RoundedToggleButtonStyle}" Checked="ToggleButton_Checked"/>
+                                <Border Grid.Column="4" Width="100" Height="40" CornerRadius="12"
+                                        Background="White" BorderBrush="SkyBlue" BorderThickness="3">
+                                    <TextBox x:Name="txtCustomRecharge"
+                                             PreviewTextInput="DigitsOnly_PreviewTextInput"
+                                             DataObject.Pasting="DigitsOnly_Pasting"
+                                             MaxLength="6"
+                                             VerticalContentAlignment="Center"
+                                             HorizontalContentAlignment="Center"
+                                             Background="Transparent"
+                                             FontWeight="Bold"
+                                             TextChanged="CustomRecharge_TextChanged"/>
                                 </Border>
                             </Grid>
                         </Border>
 
-
-
-
-
-
-
-
-
-
-                        <!-- Row 3  Label -> Card UID -->
-                        <Border Grid.Row="3" Grid.Column="0" Padding="20 5 0 0" BorderBrush="LightSkyBlue" BorderThickness="0">
-                            <Label Content="Card UID" Foreground="White" FontSize="14" FontWeight="SemiBold" HorizontalAlignment="Left" />
-                        </Border>
-                        
-                        <!-- Row 4  Input -> Card UID -->
-                        <Border Grid.Row="4" Grid.Column="1" Padding="20 7 0 0">
-                            <TextBox Name="card_uid"  Margin="10 0 20 0" Height="30" FontSize="16" VerticalContentAlignment="Center" BorderBrush="LightSkyBlue" BorderThickness="2" IsReadOnly="True"/>
+                        <!-- Row 3: Bill No label — NEW -->
+                        <Border Grid.Row="3" Padding="20 8 0 0">
+                            <Label Content="Bill No"
+                                   Foreground="#76D7C4" FontSize="14" FontWeight="SemiBold"
+                                   HorizontalAlignment="Left"/>
                         </Border>
 
-                        <!-- Row 5  Label -> Card Owner Name -->
-                        <Border Grid.Row="5" Grid.Column="0" Padding="20 5 0 0">
-                            <Label Content="Card Owner Name" Foreground="White" FontSize="14" FontWeight="SemiBold" HorizontalAlignment="Left" />
-                        </Border>
-                        <!-- Row 6  Input -> Card Owner Name -->
-                        <Border Grid.Row="6" Grid.Column="1" Padding="20 7 0 0" >
-                            <TextBox Name="card_owner_name"  Margin="10 0 20 0" Height="30" FontSize="16" VerticalContentAlignment="Center" BorderBrush="LightSkyBlue" BorderThickness="2"/>
+                        <!-- Row 4: Bill No read-only TextBox — NEW -->
+                        <Border Grid.Row="4" Padding="20 4 0 0">
+                            <TextBox x:Name="newcard_billno"
+                                     Margin="10 0 20 0" Height="30" FontSize="16"
+                                     VerticalContentAlignment="Center"
+                                     BorderBrush="#76D7C4" BorderThickness="2"
+                                     IsReadOnly="True"
+                                     Background="Transparent"
+                                     Foreground="White"
+                                     FontWeight="SemiBold"/>
                         </Border>
 
-                        <!-- Row 7  Label -> Contact -->
-                        <Border Grid.Row="7" Grid.Column="0" Padding="20 5 0 0">
-                            <Label Content="Contact" Foreground="White" FontSize="14" FontWeight="SemiBold" HorizontalAlignment="Left" VerticalAlignment="Center"/>
+                        <!-- Row 5: Card UID label -->
+                        <Border Grid.Row="5" Padding="20 8 0 0">
+                            <Label Content="Card UID"
+                                   Foreground="White" FontSize="14" FontWeight="SemiBold"
+                                   HorizontalAlignment="Left"/>
                         </Border>
-                        <!-- Row 8  Input -> Contact -->
-                        <Border Grid.Row="8" Grid.Column="1" Padding="20 7 0 0">
+
+                        <!-- Row 6: Card UID read-only input -->
+                        <Border Grid.Row="6" Padding="20 4 0 0">
+                            <TextBox Name="card_uid"
+                                     Margin="10 0 20 0" Height="30" FontSize="16"
+                                     VerticalContentAlignment="Center"
+                                     BorderBrush="LightSkyBlue" BorderThickness="2"
+                                     IsReadOnly="True"/>
+                        </Border>
+
+                        <!-- Row 7: Card Owner Name label -->
+                        <Border Grid.Row="7" Padding="20 8 0 0">
+                            <Label Content="Card Owner Name"
+                                   Foreground="White" FontSize="14" FontWeight="SemiBold"
+                                   HorizontalAlignment="Left"/>
+                        </Border>
+
+                        <!-- Row 8: Card Owner Name input -->
+                        <Border Grid.Row="8" Padding="20 4 0 0">
+                            <TextBox Name="card_owner_name"
+                                     Margin="10 0 20 0" Height="30" FontSize="16"
+                                     VerticalContentAlignment="Center"
+                                     BorderBrush="LightSkyBlue" BorderThickness="2"/>
+                        </Border>
+
+                        <!-- Row 9: Contact label -->
+                        <Border Grid.Row="9" Padding="20 8 0 0">
+                            <Label Content="Contact"
+                                   Foreground="White" FontSize="14" FontWeight="SemiBold"
+                                   HorizontalAlignment="Left" VerticalAlignment="Center"/>
+                        </Border>
+
+                        <!-- Row 10: Contact input -->
+                        <Border Grid.Row="10" Padding="20 4 0 0">
                             <TextBox Name="contact"
-                                 Margin="10 0 20 0"
-                                 Height="30"
-                                 FontSize="16"
-                                 VerticalContentAlignment="Center"
-                                 BorderBrush="LightSkyBlue"
-                                 BorderThickness="2"
-                                 MaxLength="10"
-                                 PreviewTextInput="Contact_PreviewTextInput"
-                                 PreviewKeyDown="Contact_PreviewKeyDown"
-                                 LostFocus="Contact_LostFocus"/>
-
+                                     Margin="10 0 20 0" Height="30" FontSize="16"
+                                     VerticalContentAlignment="Center"
+                                     BorderBrush="LightSkyBlue" BorderThickness="2"
+                                     MaxLength="10"
+                                     PreviewTextInput="Contact_PreviewTextInput"
+                                     PreviewKeyDown="Contact_PreviewKeyDown"
+                                     LostFocus="Contact_LostFocus"/>
                         </Border>
 
-
-                        <!-- Row 9  Label -> Email -->
-                        <Border Grid.Row="9" Grid.Column="0" Padding="20 5 0 0" BorderBrush="LightSkyBlue" BorderThickness="0">
-                            <Label Content="Email" Foreground="White" FontSize="14" FontWeight="SemiBold" HorizontalAlignment="Left"/>
+                        <!-- Row 11: Email label -->
+                        <Border Grid.Row="11" Padding="20 8 0 0">
+                            <Label Content="Email"
+                                   Foreground="White" FontSize="14" FontWeight="SemiBold"
+                                   HorizontalAlignment="Left"/>
                         </Border>
 
-
-                        <!-- Row 10  Input -> Email -->
-                        <Border Grid.Row="10" Grid.Column="1" Padding="20 7 0 0">
-                            <TextBox Name="email"  Margin="10 0 20 0" Height="30" FontSize="16" VerticalContentAlignment="Center" BorderBrush="LightSkyBlue" BorderThickness="2"/>
+                        <!-- Row 12: Email input -->
+                        <Border Grid.Row="12" Padding="20 4 0 0">
+                            <TextBox Name="email"
+                                     Margin="10 0 20 0" Height="30" FontSize="16"
+                                     VerticalContentAlignment="Center"
+                                     BorderBrush="LightSkyBlue" BorderThickness="2"/>
                         </Border>
 
-                        <!-- Row 11 Label -> Payment Mode -->
-                        <Border Grid.Row="11" Grid.Column="0" Padding="20 5 0 0">
-                            <Label Content="Payment Mode" Foreground="White" FontSize="14" FontWeight="SemiBold"/>
+                        <!-- Row 13: Payment Mode label -->
+                        <Border Grid.Row="13" Padding="20 8 0 0">
+                            <Label Content="Payment Mode"
+                                   Foreground="White" FontSize="14" FontWeight="SemiBold"/>
                         </Border>
 
-                        <!-- Row 12 Input -> Payment Mode -->
-                        <Border Grid.Row="12" Grid.Column="1" Padding="20 7 0 0">
+                        <!-- Row 14: Payment Mode ComboBox -->
+                        <Border Grid.Row="14" Padding="20 4 0 0">
                             <ComboBox x:Name="paymentModeCombo"
-                                      Margin="10 0 20 0"
-                                      Height="30"
-                                      FontSize="14"
-                                      BorderBrush="LightSkyBlue"
-                                      BorderThickness="2"
+                                      Margin="10 0 20 0" Height="30" FontSize="14"
+                                      BorderBrush="LightSkyBlue" BorderThickness="2"
                                       SelectedIndex="0">
                                 <ComboBoxItem Content="Cash"/>
                                 <ComboBoxItem Content="Online"/>
-                                
                             </ComboBox>
                         </Border>
-                        <!-- Row 12  Buttons-->
-                        <Border Grid.Row="13" Grid.Column="0" Padding="0 0 0 0" Margin="0 10 0 0">
+
+                        <!-- Row 15: Reset / Submit buttons -->
+                        <Border Grid.Row="15" Padding="0 10 0 0" Margin="0 10 0 0">
                             <Grid VerticalAlignment="Center">
                                 <Grid.ColumnDefinitions>
-                                    <ColumnDefinition Width="*" />
-                                    <ColumnDefinition Width="*" />
-                                    <ColumnDefinition Width="*" />
+                                    <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="*"/>
                                 </Grid.ColumnDefinitions>
-
-                                <!-- Reset Button with Red Style -->
-                                <Button Grid.Column="0" Content="Reset" Style="{StaticResource ResetButtonStyle}" Width="120" Height="40" Margin="5 0 0 0" Click="ResetForm"/>
-                                <!-- Submit Button with Bootstrap Primary or Success Style -->
-                                <Button Grid.Column="2" x:Name="btnSubmit" Content="Submit" Style="{StaticResource BootstrapSuccessButtonStyle}" Width="120" Height="40" Margin="5" Click="SubmitForm"/>
+                                <Button Grid.Column="0" Content="Reset"
+                                        Style="{StaticResource ResetButtonStyle}"
+                                        Width="120" Height="40" Margin="5 0 0 0"
+                                        Click="ResetForm"/>
+                                <Button Grid.Column="2" x:Name="btnSubmit" Content="Submit"
+                                        Style="{StaticResource BootstrapSuccessButtonStyle}"
+                                        Width="120" Height="40" Margin="5"
+                                        Click="SubmitForm"/>
                             </Grid>
                         </Border>
 
                     </Grid>
                 </Border>
-                <!--New Card Body End -->
+
             </Grid>
         </Border>
     </Grid>

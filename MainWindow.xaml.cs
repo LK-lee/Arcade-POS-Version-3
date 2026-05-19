@@ -324,12 +324,14 @@ namespace arcadeAdminPanel
         private void RouteToRechargePlans(object s, RoutedEventArgs e) => Route(new RechargePlans(Username, Role));
         private void RouteToRecharge(object s, RoutedEventArgs e) => Route(new Recharge(Username, Role));
         private void RouteToGameInfo(object s, RoutedEventArgs e) => Route(new GameInfo(Username, Role));
+        private void RouteToGameRefund(object s, RoutedEventArgs e) => Route(new GameRefund(Username, Role));
         private void RouteToOverallCustomers(object s, RoutedEventArgs e) => Route(new CardDetails(Username, Role));
         private void RouteToPaymentDetails(object s, RoutedEventArgs e) => Route(new PaymentDetails(Username, Role));
         private void RouteToPremiumCustomers(object s, RoutedEventArgs e) => Route(new PremiumCustomers(Username, Role));
         private void RouteToManageUsers(object s, RoutedEventArgs e) => Route(new ManageUsers(Username, Role));
         private void RouteToSettings(object s, RoutedEventArgs e) => Route(new Settings(Username, Role));
         private void InfoGameCard_MouseDown(object s, RoutedEventArgs e) => Route(new GameHistory(Username, Role));
+        private void BillRoute_MouseDown(object sender, MouseButtonEventArgs e){ Route(new Bills(Username, Role));}
         private void LogoutButton_Click(object s, RoutedEventArgs e) => Route(new Login());
     }
 }

@@ -3,6 +3,7 @@
 
 using System;
 using System.Collections.Generic;
+using System.Data;
 using System.IO;
 using System.IO.Ports;
 using System.Linq;
@@ -16,6 +17,7 @@ using System.Windows.Controls;
 using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement.StartPanel;
 
 namespace arcadeAdminPanel
 {
@@ -760,6 +762,7 @@ namespace arcadeAdminPanel
 
         private void RouteToGameInfo(object sender, RoutedEventArgs e)
             => Navigate(() => new GameInfo(_username, _role));
+        private void RouteToGameRefund(object s, RoutedEventArgs e) => Navigate(() => new GameRefund(_username, _role));
 
         private void RouteToPaymentDetails(object sender, RoutedEventArgs e)
             => Navigate(() => new PaymentDetails(_username, _role));

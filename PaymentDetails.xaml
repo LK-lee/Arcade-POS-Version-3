@@ -81,6 +81,13 @@
                 </StackPanel>
             </Button>
 
+            <Button x:Name="MenuGameRefund" Style="{StaticResource menuButton}" Click="RouteToGameRefund" Visibility="Visible">
+                <StackPanel Orientation="Horizontal">
+                    <fa:IconImage Icon="Undo"   Style="{StaticResource menuButtonIcon}"/>
+                    <TextBlock   Text="Game Refund" Style="{StaticResource menuButtonText}"/>
+                </StackPanel>
+            </Button>
+
             <!-- Active Page -->
             <Button Style="{StaticResource menuButtonActive}">
                 <StackPanel Orientation="Horizontal">

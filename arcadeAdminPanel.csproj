@@ -106,6 +106,7 @@
     <Reference Include="System.Data.SQLite.Linq, Version=1.0.119.0, Culture=neutral, PublicKeyToken=db937bc2d44ff139, processorArchitecture=MSIL">
       <HintPath>packages\System.Data.SQLite.Linq.1.0.119.0\lib\net46\System.Data.SQLite.Linq.dll</HintPath>
     </Reference>
+    <Reference Include="System.Drawing" />
     <Reference Include="System.IO, Version=4.1.1.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
       <HintPath>packages\System.IO.4.3.0\lib\net462\System.IO.dll</HintPath>
       <Private>True</Private>
@@ -182,6 +183,9 @@
       <Generator>MSBuild:Compile</Generator>
       <SubType>Designer</SubType>
     </ApplicationDefinition>
+    <Compile Include="Bills.xaml.cs">
+      <DependentUpon>Bills.xaml</DependentUpon>
+    </Compile>
     <Compile Include="CardDetails.xaml.cs">
       <DependentUpon>CardDetails.xaml</DependentUpon>
     </Compile>
@@ -196,6 +200,9 @@
     </Compile>
     <Compile Include="GameInfo.xaml.cs">
       <DependentUpon>GameInfo.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="GameRefund.xaml.cs">
+      <DependentUpon>GameRefund.xaml</DependentUpon>
     </Compile>
     <Compile Include="LicenseManager.cs" />
     <Compile Include="Login.xaml.cs">
@@ -213,6 +220,7 @@
     <Compile Include="PremiumCustomers.xaml.cs">
       <DependentUpon>PremiumCustomers.xaml</DependentUpon>
     </Compile>
+    <Compile Include="PrinterManager.cs" />
     <Compile Include="Recharge.xaml.cs">
       <DependentUpon>Recharge.xaml</DependentUpon>
     </Compile>
@@ -238,6 +246,10 @@
     <Compile Include="VerifyKey.xaml.cs">
       <DependentUpon>VerifyKey.xaml</DependentUpon>
     </Compile>
+    <Page Include="Bills.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
     <Page Include="CardDetails.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
@@ -255,6 +267,10 @@
       <Generator>MSBuild:Compile</Generator>
     </Page>
     <Page Include="GameInfo.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="GameRefund.xaml">
       <SubType>Designer</SubType>
       <Generator>MSBuild:Compile</Generator>
     </Page>

@@ -445,3 +445,7 @@ C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\CardReplacement
 C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\CardReplacement.baml
 C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\arcadeAdminPanel.exe.manifest
 C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\arcadeAdminPanel.application
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\GameRefund.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\GameRefund.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\Bills.baml
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Release\Bills.g.cs

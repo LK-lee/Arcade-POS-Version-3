@@ -1093,3 +1093,5 @@ C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\CardReplacement.g
 C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\CardReplacement.baml
 C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.exe.manifest
 C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\arcadeAdminPanel.application
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\GameRefund.g.cs
+C:\Users\kleel\OneDrive\Desktop\Arcade POS Dashboard\obj\Debug\GameRefund.baml

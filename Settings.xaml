@@ -5,350 +5,791 @@
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:fa="http://schemas.awesome.incremented/wpf/xaml/fontawesome.sharp"
         mc:Ignorable="d"
-        Title="Settings" Background="Black" Height="750" Width="1200" WindowState="Maximized" WindowStyle="None">
+        Title="Settings" Background="Black" Height="750" Width="1200"
+        WindowState="Maximized" WindowStyle="None">
 
+    <Window.Resources>
+
+        <!-- ══════════════════════════════════════════════════════════
+             Dark ComboBoxItem — applied via ItemContainerStyle
+        ══════════════════════════════════════════════════════════ -->
+        <Style x:Key="DarkComboItem" TargetType="ComboBoxItem">
+            <Setter Property="Background"  Value="#0B1829"/>
+            <Setter Property="Foreground"  Value="#D0DFF5"/>
+            <Setter Property="FontSize"    Value="14"/>
+            <Setter Property="Padding"     Value="10 8"/>
+            <Setter Property="Cursor"      Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ComboBoxItem">
+                        <Border x:Name="Bd"
+                                Background="{TemplateBinding Background}"
+                                Padding="{TemplateBinding Padding}">
+                            <ContentPresenter VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="Bd" Property="Background" Value="#0F2040"/>
+                            </Trigger>
+                            <Trigger Property="IsSelected" Value="True">
+                                <Setter TargetName="Bd" Property="Background" Value="#1A5FD4"/>
+                                <Setter Property="Foreground" Value="White"/>
+                            </Trigger>
+                            <MultiTrigger>
+                                <MultiTrigger.Conditions>
+                                    <Condition Property="IsSelected"  Value="True"/>
+                                    <Condition Property="IsMouseOver" Value="True"/>
+                                </MultiTrigger.Conditions>
+                                <Setter TargetName="Bd" Property="Background" Value="#2370E8"/>
+                            </MultiTrigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Card Panel -->
+        <Style x:Key="CardBorder" TargetType="Border">
+            <Setter Property="CornerRadius"     Value="14"/>
+            <Setter Property="BorderBrush"      Value="#1A2E50"/>
+            <Setter Property="BorderThickness"  Value="1"/>
+            <Setter Property="Padding"          Value="24 18"/>
+        </Style>
+
+        <!-- Section Label -->
+        <Style x:Key="SectionLabel" TargetType="TextBlock">
+            <Setter Property="FontSize"    Value="12"/>
+            <Setter Property="Foreground"  Value="#5A7CA0"/>
+            <Setter Property="FontWeight"  Value="SemiBold"/>
+            <Setter Property="Margin"      Value="0 0 0 5"/>
+        </Style>
+
+        <!-- Input TextBox -->
+        <Style x:Key="InputBox" TargetType="TextBox">
+            <Setter Property="Height"                  Value="38"/>
+            <Setter Property="FontSize"                Value="14"/>
+            <Setter Property="Padding"                 Value="10 0"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+            <Setter Property="Background"              Value="#0B1829"/>
+            <Setter Property="Foreground"              Value="#D0DFF5"/>
+            <Setter Property="BorderBrush"             Value="#1E3456"/>
+            <Setter Property="BorderThickness"         Value="1"/>
+            <Setter Property="CaretBrush"              Value="#4F8EF7"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="TextBox">
+                        <Border Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="7">
+                            <ScrollViewer x:Name="PART_ContentHost"
+                                          VerticalAlignment="Center"
+                                          Margin="{TemplateBinding Padding}"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- PasswordBox -->
+        <Style x:Key="InputPasswordBox" TargetType="PasswordBox">
+            <Setter Property="Height"                  Value="38"/>
+            <Setter Property="FontSize"                Value="14"/>
+            <Setter Property="Padding"                 Value="10 0"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+            <Setter Property="Background"              Value="#0B1829"/>
+            <Setter Property="Foreground"              Value="#D0DFF5"/>
+            <Setter Property="BorderBrush"             Value="#1E3456"/>
+            <Setter Property="BorderThickness"         Value="1"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="PasswordBox">
+                        <Border Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="7">
+                            <ScrollViewer x:Name="PART_ContentHost"
+                                          VerticalAlignment="Center"
+                                          Margin="{TemplateBinding Padding}"/>
+                        </Border>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- ══════════════════════════════════════════════════════════
+             ComboBox — full dark ControlTemplate + dark popup
+        ══════════════════════════════════════════════════════════ -->
+        <Style x:Key="InputCombo" TargetType="ComboBox">
+            <Setter Property="Height"                    Value="38"/>
+            <Setter Property="FontSize"                  Value="14"/>
+            <Setter Property="Background"                Value="#0B1829"/>
+            <Setter Property="Foreground"                Value="#D0DFF5"/>
+            <Setter Property="BorderBrush"               Value="#1E3456"/>
+            <Setter Property="BorderThickness"           Value="1"/>
+            <Setter Property="VerticalContentAlignment"  Value="Center"/>
+            <Setter Property="ItemContainerStyle"        Value="{StaticResource DarkComboItem}"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="ComboBox">
+                        <Grid>
+                            <Border x:Name="MainBorder"
+                                    Background="{TemplateBinding Background}"
+                                    BorderBrush="{TemplateBinding BorderBrush}"
+                                    BorderThickness="{TemplateBinding BorderThickness}"
+                                    CornerRadius="7">
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="28"/>
+                                    </Grid.ColumnDefinitions>
+                                    <ContentPresenter x:Name="ContentSite"
+                                                      Grid.Column="0"
+                                                      IsHitTestVisible="False"
+                                                      Content="{TemplateBinding SelectionBoxItem}"
+                                                      ContentTemplate="{TemplateBinding SelectionBoxItemTemplate}"
+                                                      Margin="10 0 0 0"
+                                                      VerticalAlignment="Center"/>
+                                    <ToggleButton Grid.ColumnSpan="2"
+                                                  Focusable="False"
+                                                  IsChecked="{Binding IsDropDownOpen, Mode=TwoWay,
+                                                      RelativeSource={RelativeSource TemplatedParent}}"
+                                                  ClickMode="Press"
+                                                  Background="Transparent"
+                                                  BorderThickness="0">
+                                        <ToggleButton.Template>
+                                            <ControlTemplate TargetType="ToggleButton">
+                                                <Border Background="Transparent"/>
+                                            </ControlTemplate>
+                                        </ToggleButton.Template>
+                                    </ToggleButton>
+                                    <Path Grid.Column="1"
+                                          IsHitTestVisible="False"
+                                          HorizontalAlignment="Center"
+                                          VerticalAlignment="Center"
+                                          Data="M 0 0 L 5 5 L 10 0 Z"
+                                          Fill="#5A7CA0"/>
+                                </Grid>
+                            </Border>
+                            <Popup x:Name="PART_Popup"
+                                   Placement="Bottom"
+                                   IsOpen="{TemplateBinding IsDropDownOpen}"
+                                   AllowsTransparency="True"
+                                   Focusable="False"
+                                   PopupAnimation="Fade">
+                                <Border MinWidth="{Binding ActualWidth,
+                                            RelativeSource={RelativeSource TemplatedParent}}"
+                                        MaxHeight="200"
+                                        Background="#0B1829"
+                                        BorderBrush="#1E3456"
+                                        BorderThickness="1"
+                                        CornerRadius="7"
+                                        Margin="0 2 0 0">
+                                    <Border.Effect>
+                                        <DropShadowEffect Color="#000000" BlurRadius="16"
+                                                          ShadowDepth="4" Opacity="0.6"/>
+                                    </Border.Effect>
+                                    <ScrollViewer SnapsToDevicePixels="True"
+                                                  VerticalScrollBarVisibility="Auto">
+                                        <ItemsPresenter KeyboardNavigation.DirectionalNavigation="Contained"/>
+                                    </ScrollViewer>
+                                </Border>
+                            </Popup>
+                        </Grid>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver"    Value="True">
+                                <Setter TargetName="MainBorder" Property="BorderBrush" Value="#4F8EF7"/>
+                            </Trigger>
+                            <Trigger Property="IsDropDownOpen" Value="True">
+                                <Setter TargetName="MainBorder" Property="BorderBrush" Value="#4F8EF7"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Primary Blue Button -->
+        <Style x:Key="BtnPrimary" TargetType="Button">
+            <Setter Property="Background"    Value="#1A5FD4"/>
+            <Setter Property="Foreground"    Value="White"/>
+            <Setter Property="FontSize"      Value="14"/>
+            <Setter Property="FontWeight"    Value="SemiBold"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Height"        Value="38"/>
+            <Setter Property="Cursor"        Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="bg" Background="{TemplateBinding Background}" CornerRadius="8">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="bg" Property="Background" Value="#2370E8"/>
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter TargetName="bg" Property="Background" Value="#0F2040"/>
+                                <Setter Property="Foreground" Value="#3A5070"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Green Success Button -->
+        <Style x:Key="BtnSuccess" TargetType="Button">
+            <Setter Property="Background"    Value="#0E7C3A"/>
+            <Setter Property="Foreground"    Value="White"/>
+            <Setter Property="FontSize"      Value="14"/>
+            <Setter Property="FontWeight"    Value="SemiBold"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Height"        Value="38"/>
+            <Setter Property="Cursor"        Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="bg" Background="{TemplateBinding Background}" CornerRadius="8">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="bg" Property="Background" Value="#12A04C"/>
+                            </Trigger>
+                            <Trigger Property="IsEnabled" Value="False">
+                                <Setter TargetName="bg" Property="Background" Value="#0A3020"/>
+                                <Setter Property="Foreground" Value="#2A5040"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Ghost Button -->
+        <Style x:Key="BtnGhost" TargetType="Button">
+            <Setter Property="Background"    Value="#0F1E35"/>
+            <Setter Property="Foreground"    Value="#8BA0C0"/>
+            <Setter Property="FontSize"      Value="14"/>
+            <Setter Property="BorderBrush"   Value="#1E3456"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Height"        Value="38"/>
+            <Setter Property="Cursor"        Value="Hand"/>
+            <Setter Property="Template">
+                <Setter.Value>
+                    <ControlTemplate TargetType="Button">
+                        <Border x:Name="bg"
+                                Background="{TemplateBinding Background}"
+                                BorderBrush="{TemplateBinding BorderBrush}"
+                                BorderThickness="{TemplateBinding BorderThickness}"
+                                CornerRadius="8">
+                            <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                        </Border>
+                        <ControlTemplate.Triggers>
+                            <Trigger Property="IsMouseOver" Value="True">
+                                <Setter TargetName="bg" Property="Background" Value="#152840"/>
+                                <Setter Property="Foreground" Value="#CDD9F0"/>
+                            </Trigger>
+                        </ControlTemplate.Triggers>
+                    </ControlTemplate>
+                </Setter.Value>
+            </Setter>
+        </Style>
+
+        <!-- Toggle CheckBox -->
+        <Style x:Key="ToggleBtn" TargetType="CheckBox">
+            <Setter Property="Foreground"             Value="#8BA0C0"/>
+            <Setter Property="FontSize"               Value="13"/>
+            <Setter Property="Cursor"                 Value="Hand"/>
+            <Setter Property="VerticalContentAlignment" Value="Center"/>
+        </Style>
+
+    </Window.Resources>
 
     <Grid>
         <Grid.ColumnDefinitions>
             <ColumnDefinition Width="250"/>
             <ColumnDefinition Width="*"/>
         </Grid.ColumnDefinitions>
-        <!--Left Menu -->
-        <Border CornerRadius="0 0 0 0">
+
+        <!-- =================== SIDEBAR (ORIGINAL — UNCHANGED) =================== -->
+        <Border CornerRadius="0">
             <Border.Background>
                 <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
                     <GradientStop Color="#09203F" Offset="0"/>
-                    <GradientStop Color="#000" Offset="1"/>
+                    <GradientStop Color="#000"    Offset="1"/>
                 </LinearGradientBrush>
             </Border.Background>
         </Border>
 
-
-
-
-
-        <!--Username with menu Items-->
-
         <StackPanel>
-
-            <!--Logo-->
-            <StackPanel Orientation="Horizontal"  HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0 20 0 0">
-                <Image x:Name="LogoImage" Width="170"  />
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center"
+                        VerticalAlignment="Top" Margin="0 20 0 0">
+                <Image x:Name="LogoImage" Width="170"/>
             </StackPanel>
 
-            <!--Line seperator-->
             <Separator Height="2" Margin="10 20" Background="White"/>
-
-            <!--Menu Buttons Dashboard Active-->
-
-
-
 
             <Button Style="{StaticResource menuButton}" Click="RouteToDashboard">
                 <StackPanel Orientation="Horizontal">
-                    <fa:IconImage Icon="Home" Style="{StaticResource menuButtonIcon}"/>
-                    <TextBlock Text="Dashboard" Style="{StaticResource menuButtonText}"/>
+                    <fa:IconImage Icon="Home"         Style="{StaticResource menuButtonIcon}"/>
+                    <TextBlock   Text="Dashboard"     Style="{StaticResource menuButtonText}"/>
                 </StackPanel>
             </Button>
 
             <Button Style="{StaticResource menuButton}" Click="RouteToCardDetails">
                 <StackPanel Orientation="Horizontal">
-                    <fa:IconImage Icon="AddressCard" Style="{StaticResource menuButtonIcon}"/>
-                    <TextBlock Text="Card Details" Style="{StaticResource menuButtonText}"/>
+                    <fa:IconImage Icon="AddressCard"  Style="{StaticResource menuButtonIcon}"/>
+                    <TextBlock   Text="Card Details"  Style="{StaticResource menuButtonText}"/>
                 </StackPanel>
             </Button>
 
-            <!--Menu Buttons Dashboard Active-->
             <Button Style="{StaticResource menuButton}" Click="RouteToNewCard">
                 <StackPanel Orientation="Horizontal">
-                    <fa:IconImage Icon="AddressCard" Style="{StaticResource menuButtonIcon}"/>
-                    <TextBlock Text="New Card" Style="{StaticResource menuButtonText}"/>
+                    <fa:IconImage Icon="AddressCard"  Style="{StaticResource menuButtonIcon}"/>
+                    <TextBlock   Text="New Card"      Style="{StaticResource menuButtonText}"/>
                 </StackPanel>
             </Button>
 
-            <Button Style="{StaticResource menuButton}"  Visibility="Visible" Click="RouteToCardReplacement">
+            <Button Style="{StaticResource menuButton}" Visibility="Visible" Click="RouteToCardReplacement">
                 <StackPanel Orientation="Horizontal">
-                    <fa:IconImage Icon="ExchangeAlt" Style="{StaticResource menuButtonIcon}"/>
-                    <TextBlock Text="Card Replacement" Style="{StaticResource menuButtonText}"/>
+                    <fa:IconImage Icon="ExchangeAlt"      Style="{StaticResource menuButtonIcon}"/>
+                    <TextBlock   Text="Card Replacement"  Style="{StaticResource menuButtonText}"/>
                 </StackPanel>
             </Button>
-            
 
             <Button Style="{StaticResource menuButton}" Click="RouteToRechargePlans">
                 <StackPanel Orientation="Horizontal">
-                    <fa:IconImage Icon="Superpowers" Style="{StaticResource menuButtonIcon}"/>
-                    <TextBlock Text="Recharge Plans" Style="{StaticResource menuButtonText}"/>
+                    <fa:IconImage Icon="Superpowers"   Style="{StaticResource menuButtonIcon}"/>
+                    <TextBlock   Text="Recharge Plans" Style="{StaticResource menuButtonText}"/>
                 </StackPanel>
             </Button>
 
             <Button Style="{StaticResource menuButton}" Click="RouteToRecharge">
                 <StackPanel Orientation="Horizontal">
                     <fa:IconImage Icon="ChargingStation" Style="{StaticResource menuButtonIcon}"/>
-                    <TextBlock Text="Recharge" Style="{StaticResource menuButtonText}"/>
+                    <TextBlock   Text="Recharge"         Style="{StaticResource menuButtonText}"/>
                 </StackPanel>
             </Button>
-
-
-
-
-
 
             <Button Style="{StaticResource menuButton}" Click="RouteToGameInfo">
                 <StackPanel Orientation="Horizontal">
-                    <fa:IconImage Icon="Gamepad" Style="{StaticResource menuButtonIcon}"/>
-                    <TextBlock Text="Game Info" Style="{StaticResource menuButtonText}"/>
+                    <fa:IconImage Icon="Gamepad"   Style="{StaticResource menuButtonIcon}"/>
+                    <TextBlock   Text="Game Info"  Style="{StaticResource menuButtonText}"/>
                 </StackPanel>
             </Button>
+
+            <Button x:Name="MenuGameRefund" Style="{StaticResource menuButton}" Click="RouteToGameRefund" Visibility="Visible">
+                <StackPanel Orientation="Horizontal">
+                    <fa:IconImage Icon="Undo"   Style="{StaticResource menuButtonIcon}"/>
+                    <TextBlock   Text="Game Refund" Style="{StaticResource menuButtonText}"/>
+                </StackPanel>
+            </Button>
+
 
             <Button Style="{StaticResource menuButton}" Click="RouteToPaymentDetails">
                 <StackPanel Orientation="Horizontal">
-                    <fa:IconImage Icon="SyncAlt" Style="{StaticResource menuButtonIcon}"/>
-                    <TextBlock Text="Payment Details" Style="{StaticResource menuButtonText}"/>
+                    <fa:IconImage Icon="SyncAlt"          Style="{StaticResource menuButtonIcon}"/>
+                    <TextBlock   Text="Payment Details"   Style="{StaticResource menuButtonText}"/>
                 </StackPanel>
             </Button>
 
-            <Button Style="{StaticResource menuButton}"  x:Name="MenuPremiumCustomers" Visibility="Visible" Click="RouteToPremiumCustomers">
+            <Button Style="{StaticResource menuButton}" x:Name="MenuPremiumCustomers"
+                    Visibility="Visible" Click="RouteToPremiumCustomers">
                 <StackPanel Orientation="Horizontal">
-                    <fa:IconImage Icon="Accusoft" Style="{StaticResource menuButtonIcon}"/>
-                    <TextBlock Text="Premium Customers" Style="{StaticResource menuButtonText}"/>
+                    <fa:IconImage Icon="Accusoft"           Style="{StaticResource menuButtonIcon}"/>
+                    <TextBlock   Text="Premium Customers"   Style="{StaticResource menuButtonText}"/>
                 </StackPanel>
             </Button>
 
-            <Button Style="{StaticResource menuButton}" Click="RouteToManageUsers" >
+            <Button Style="{StaticResource menuButton}" Click="RouteToManageUsers">
                 <StackPanel Orientation="Horizontal">
-                    <fa:IconImage Icon="UserFriends" Style="{StaticResource menuButtonIcon}"/>
-                    <TextBlock Text="Manage Users" Style="{StaticResource menuButtonText}"/>
+                    <fa:IconImage Icon="UserFriends"  Style="{StaticResource menuButtonIcon}"/>
+                    <TextBlock   Text="Manage Users"  Style="{StaticResource menuButtonText}"/>
                 </StackPanel>
             </Button>
 
+            <!-- ACTIVE -->
             <Button Style="{StaticResource menuButtonActive}">
                 <StackPanel Orientation="Horizontal">
-                    <fa:IconImage Icon="Cog" Style="{StaticResource ActiveMenuButtonIcon}"/>
-                    <TextBlock Text="Settings" Style="{StaticResource ActiveMenuButtonText}"/>
+                    <fa:IconImage Icon="Cog"      Style="{StaticResource ActiveMenuButtonIcon}"/>
+                    <TextBlock   Text="Settings"  Style="{StaticResource ActiveMenuButtonText}"/>
                 </StackPanel>
             </Button>
 
             <Button Style="{StaticResource menuButton}" Click="LogoutButton_Click">
                 <StackPanel Orientation="Horizontal">
                     <fa:IconImage Icon="WindowClose" Style="{StaticResource menuButtonIcon}"/>
-                    <TextBlock Text="Logout" Style="{StaticResource menuButtonText}"/>
+                    <TextBlock   Text="Logout"       Style="{StaticResource menuButtonText}"/>
                 </StackPanel>
             </Button>
-
         </StackPanel>
-        <!--Main Section -->
 
+        <!-- =================== MAIN CONTENT =================== -->
         <Border Grid.Column="1" CornerRadius="0 10 10 0" MouseDown="Border_MouseDown">
             <Border.Background>
-                <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,3">
-                    <GradientStop Color="#09203F" Offset="0"/>
-                    <GradientStop Color="#ffffff" Offset="1"/>
+                <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                    <GradientStop Color="#09182E" Offset="0"/>
+                    <GradientStop Color="#060E1C" Offset="1"/>
                 </LinearGradientBrush>
             </Border.Background>
 
-            <Grid>
-                <Grid.RowDefinitions>
-                    <RowDefinition Height="auto"/>
-                    <RowDefinition Height="Auto"/>
-                    <RowDefinition Height="Auto"/>
+            <ScrollViewer VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Disabled">
+                <Grid Margin="40 30 40 40">
+                    <Grid.RowDefinitions>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                        <RowDefinition Height="Auto"/>
+                    </Grid.RowDefinitions>
 
-                    <RowDefinition/>
-                </Grid.RowDefinitions>
-                <!--Top Menu-->
-                <StackPanel Orientation="Horizontal" VerticalAlignment="Bottom" HorizontalAlignment="Right" Margin="0 0 30 20" Visibility="Hidden">
-                    <Button Content="Today" Style="{StaticResource topMenuButton}"/>
-                    <Button Content="Week" Style="{StaticResource topMenuButton}" Background="#5b60c4" Foreground="#ffffff"/>
-                    <Button Content="Month" Style="{StaticResource topMenuButton}"/>
-                    <Button Content="Year" Style="{StaticResource topMenuButton}"/>
-                </StackPanel>
-                <!--Title-->
-                <TextBlock Text="Good Afternoon, Funtime" x:Name="Login_userText" FontSize="26" Foreground="#ccd7ff" HorizontalAlignment="Left" Margin="50 35 0 20"/>
-                <!--Info Card -->
-
-                <Border Grid.Row="1" Margin="50 30 100 0" Height="220" Width="700"  CornerRadius="15" BorderBrush="Black" BorderThickness="2.5" Visibility="Visible">
-                    <!-- Background Gradient -->
-                    <Border.Background>
-                        <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1.5">
-                            <GradientStop Color="#09203F" Offset="0" />
-                            <GradientStop Color="#000" Offset="1" />
-                        </LinearGradientBrush>
-                    </Border.Background>
-
-                    <Grid>
-                        <Grid.RowDefinitions>
-                            <RowDefinition Height="auto"/>
-                            <RowDefinition Height="auto"/>
-                            <RowDefinition Height="auto"/>
-                            <RowDefinition Height="auto"/>
-
-
-                        </Grid.RowDefinitions>
-
-                        <StackPanel Grid.Row="0">
-                            <Grid>
-                                <Grid.ColumnDefinitions>
-                                    <ColumnDefinition Width="*"/>
-                                    <ColumnDefinition Width="*"/>
-                                </Grid.ColumnDefinitions>
-                                <Label Grid.Column="0"  Content=" Application Settings" Style="{StaticResource titleHead}"/>
-                                <Border Grid.Column="1" Width="36" Height="36" CornerRadius="18" Background="#1E3A5F" Cursor="Hand" VerticalAlignment="Center" HorizontalAlignment="Right" Margin="0,0,12,0"   MouseLeftButtonUp="OpenChangePasswordModal">
-                                    <Border.Style>
-                                        <Style TargetType="Border">
-                                            <Setter Property="Background" Value="#1E3A5F"/>
-                                            <Setter Property="BorderThickness" Value="0"/>
-                                            <Style.Triggers>
-
-                                                <!-- Hover -->
-                                                <Trigger Property="IsMouseOver" Value="True">
-                                                    <Setter Property="Background" Value="#2C528C"/>
-                                                </Trigger>
-
-                                                <!-- Pressed -->
-                                                <Trigger Property="IsMouseCaptured" Value="True">
-                                                    <Setter Property="Background" Value="#163355"/>
-                                                </Trigger>
-
-                                            </Style.Triggers>
-                                        </Style>
-                                    </Border.Style>
-
-                                    <fa:IconImage Icon="Key" Width="14" Height="14" Foreground="White" HorizontalAlignment="Center" VerticalAlignment="Center"/>
-                                </Border>
-
-                            </Grid>
+                    <!-- ── Header ── -->
+                    <StackPanel Grid.Row="0" Orientation="Horizontal"
+                                VerticalAlignment="Center" Margin="0 0 0 28">
+                        <fa:IconImage Icon="Cog" Width="26" Height="26"
+                                      Foreground="#4F8EF7" Margin="0 0 12 0" VerticalAlignment="Center"/>
+                        <StackPanel>
+                            <TextBlock x:Name="Login_userText" FontSize="22" FontWeight="Bold" Foreground="#D0DFF5"/>
+                            <TextBlock Text="Configure your arcade system" FontSize="13" Foreground="#3A5878"/>
                         </StackPanel>
 
+                        <!-- Change Password button -->
+                        <Border Width="150" Height="36" CornerRadius="8"
+                                BorderBrush="#1E3456" BorderThickness="1"
+                                Cursor="Hand" VerticalAlignment="Center"
+                                HorizontalAlignment="Right"
+                                MouseLeftButtonUp="OpenChangePasswordModal">
+                            <Border.Style>
+                                <Style TargetType="Border">
+                                    <Setter Property="Background" Value="#0F1E35"/>
+                                    <Style.Triggers>
+                                        <Trigger Property="IsMouseOver" Value="True">
+                                            <Setter Property="Background" Value="#152840"/>
+                                        </Trigger>
+                                    </Style.Triggers>
+                                </Style>
+                            </Border.Style>
+                            <StackPanel Orientation="Horizontal"
+                                        HorizontalAlignment="Center" VerticalAlignment="Center">
+                                <fa:IconImage Icon="Key" Width="13" Height="13"
+                                              Foreground="#4F8EF7" Margin="0 0 7 0"/>
+                                <TextBlock Text="Change Password" FontSize="12"
+                                           Foreground="#8BA0C0" VerticalAlignment="Center"/>
+                            </StackPanel>
+                        </Border>
+                    </StackPanel>
 
-                        <StackPanel Grid.Row="1">
-
-
-                            <!-- Use a Grid to place the TextBox and Button side by side -->
-                            <Grid Margin="10 0 0 0">
-                                <Grid.ColumnDefinitions>
-
-                                    <!-- TextBox takes available space -->
-                                    <ColumnDefinition Width="*" />
-                                    <!-- Button takes minimal space -->
-                                </Grid.ColumnDefinitions>
-
-
-
-                            </Grid>
-                        </StackPanel>
-
-
-                        <StackPanel Grid.Row="2">
-                            <Label Content="Domain Name" FontSize="20" Foreground="White" Margin="10 0 0 0" FontWeight="SemiBold"/>
-                            <TextBox Name="NameInput" Height="40" FontSize="20" Margin="10 0 0 0"/>
-                        </StackPanel>
-
-
-
-
-                        <StackPanel Grid.Row="3"  Margin="0 35 0 0">
-
-                            <Grid>
-                                <Grid.ColumnDefinitions>
-                                    <ColumnDefinition Width="*"/>
-                                    <ColumnDefinition Width="*"/>
-                                </Grid.ColumnDefinitions>
-                                <StackPanel Grid.Column="0" Margin="10 0 10 0">
-                                    <Button Content="Close" Style="{StaticResource ResetButtonStyle}" Height="40" Margin="5 0 0 0" Click="backToDashbaord_Click" />
-                                </StackPanel>
-                                <StackPanel Grid.Column="1" Margin="10 0 10 0">
-                                    <Button Name="SaveButton" Content="Submit" Style="{StaticResource BootstrapSuccessButtonStyle}" Height="40" Margin="5 0 0 0" Click="SaveButton_Click" />
-
-                                </StackPanel>
-                            </Grid>
-
-                        </StackPanel>
-
-                    </Grid>
-                </Border>
-                <Border Grid.Row="2" Margin="50,30,100,0" Width="700"  
-        CornerRadius="15" BorderBrush="Black" BorderThickness="2.5" Visibility="Visible">
-                    <!-- Background Gradient -->
-                    <Border.Background>
-                        <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1.5">
-                            <GradientStop Color="#09203F" Offset="0" />
-                            <GradientStop Color="#000" Offset="1" />
-                        </LinearGradientBrush>
-                    </Border.Background>
-
-                    <Grid Margin="20">
-                        <Grid.RowDefinitions>
-                            <RowDefinition Height="Auto"/>
-                            <RowDefinition Height="Auto"/>
-                        </Grid.RowDefinitions>
+                    <!-- ── ROW 1: Domain + Port ── -->
+                    <Grid Grid.Row="1" Margin="0 0 0 20">
                         <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="20"/>
                             <ColumnDefinition Width="*"/>
                         </Grid.ColumnDefinitions>
 
-                        <!-- Title -->
-                        <Label Grid.Row="0" Grid.Column="0" Content="Port Settings" 
-               Style="{StaticResource titleHead}" HorizontalAlignment="Left"
-               FontSize="22" FontWeight="Bold" Foreground="White" Margin="0,0,0,10"/>
+                        <!-- Domain Card -->
+                        <Border Grid.Column="0" Style="{StaticResource CardBorder}">
+                            <Border.Background>
+                                <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                                    <GradientStop Color="#0C1E38" Offset="0"/>
+                                    <GradientStop Color="#080F1E" Offset="1"/>
+                                </LinearGradientBrush>
+                            </Border.Background>
+                            <StackPanel>
+                                <StackPanel Orientation="Horizontal" Margin="0 0 0 16">
+                                    <Border Width="32" Height="32" CornerRadius="8"
+                                            Background="#0F2040" Margin="0 0 10 0">
+                                        <fa:IconImage Icon="Globe" Width="14" Height="14"
+                                                      Foreground="#4F8EF7"
+                                                      HorizontalAlignment="Center"
+                                                      VerticalAlignment="Center"/>
+                                    </Border>
+                                    <TextBlock Text="Application Settings" FontSize="16"
+                                               FontWeight="Bold" Foreground="#CDD9F0"
+                                               VerticalAlignment="Center"/>
+                                </StackPanel>
 
-                        <!-- Domain Name Input -->
-                        <Grid Grid.Row="1" Grid.Column="0">
-                            <Grid.RowDefinitions>
-                                <RowDefinition Height="Auto"/>
-                                <RowDefinition Height="Auto"/>
-                                <RowDefinition Height="Auto"/>
-                            </Grid.RowDefinitions>
-                            <Grid.ColumnDefinitions>
-                                <ColumnDefinition Width="*"/>
-                                <ColumnDefinition Width="*"/>
-                            </Grid.ColumnDefinitions>
+                                <TextBlock Text="DOMAIN NAME" Style="{StaticResource SectionLabel}"/>
+                                <TextBox x:Name="NameInput" Style="{StaticResource InputBox}" Margin="0 0 0 18"/>
 
-                            <Label Grid.Row="0" Grid.Column="0" Content="Baud Rate" FontSize="18" Foreground="White" FontWeight="SemiBold" VerticalAlignment="Center"/>
-                            <ComboBox x:Name="cmbBaudRate" Grid.Row="1" Grid.Column="0" Height="40" FontSize="18" HorizontalAlignment="Stretch" Margin="0,5,0,0" Padding="5">
-                                <ComboBoxItem Content="300"/>
-                                <ComboBoxItem Content="600"/>
-                                <ComboBoxItem Content="1200"/>
-                                <ComboBoxItem Content="2400"/>
-                                <ComboBoxItem Content="4800"/>
-                                <ComboBoxItem Content="9600"/>
-                                <ComboBoxItem Content="14400"/>
-                                <ComboBoxItem Content="19200"/>
-                                <ComboBoxItem Content="115200"/>
-
-                            </ComboBox>
-
-
-
-                            <Label Grid.Row="0" Grid.Column="1" Content="Port Name" FontSize="18" Foreground="White" FontWeight="SemiBold" VerticalAlignment="Center"/>
-
-                            <ComboBox Grid.Row="1" Grid.Column="1" x:Name="cmbPorts" Height="40" FontSize="18" HorizontalAlignment="Stretch" Margin="0,5,0,0" Padding="5" SelectionChanged="cmbPorts_SelectionChanged" />
-                            <!-- Buttons -->
-                            <StackPanel Grid.Row="2" Grid.Column="0" Margin="10 20 10 0">
-                                <Button Content="Refresh" Style="{StaticResource ResetButtonStyle}" Height="40" Margin="5 0 0 0" Click="BtnRefreshPorts_Click" />
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="10"/>
+                                        <ColumnDefinition Width="*"/>
+                                    </Grid.ColumnDefinitions>
+                                    <Button Grid.Column="0" Content="Cancel"
+                                            Style="{StaticResource BtnGhost}"
+                                            Click="backToDashbaord_Click"/>
+                                    <Button Grid.Column="2" x:Name="SaveButton"
+                                            Content="Save Domain"
+                                            Style="{StaticResource BtnPrimary}"
+                                            Click="SaveButton_Click"/>
+                                </Grid>
                             </StackPanel>
+                        </Border>
 
-                            <StackPanel Grid.Row="2" Grid.Column="1" Margin="10 20 10 0">
-                                <Button  Content="Submit" Name="btnConfirm" Style="{StaticResource BootstrapSuccessButtonStyle}" Height="40" Margin="5 0 0 0"  Click="BtnConfirm_Click"/>
+                        <!-- Port Settings Card -->
+                        <Border Grid.Column="2" Style="{StaticResource CardBorder}">
+                            <Border.Background>
+                                <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                                    <GradientStop Color="#0C1E38" Offset="0"/>
+                                    <GradientStop Color="#080F1E" Offset="1"/>
+                                </LinearGradientBrush>
+                            </Border.Background>
+                            <StackPanel>
+                                <StackPanel Orientation="Horizontal" Margin="0 0 0 16">
+                                    <Border Width="32" Height="32" CornerRadius="8"
+                                            Background="#0F2040" Margin="0 0 10 0">
+                                        <fa:IconImage Icon="Plug" Width="14" Height="14"
+                                                      Foreground="#4F8EF7"
+                                                      HorizontalAlignment="Center"
+                                                      VerticalAlignment="Center"/>
+                                    </Border>
+                                    <TextBlock Text="Serial Port Settings" FontSize="16"
+                                               FontWeight="Bold" Foreground="#CDD9F0"
+                                               VerticalAlignment="Center"/>
+                                </StackPanel>
+
+                                <Grid Margin="0 0 0 14">
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="10"/>
+                                        <ColumnDefinition Width="*"/>
+                                    </Grid.ColumnDefinitions>
+                                    <StackPanel Grid.Column="0">
+                                        <TextBlock Text="BAUD RATE" Style="{StaticResource SectionLabel}"/>
+                                        <ComboBox x:Name="cmbBaudRate" Style="{StaticResource InputCombo}">
+                                            <ComboBoxItem Content="300"/>
+                                            <ComboBoxItem Content="600"/>
+                                            <ComboBoxItem Content="1200"/>
+                                            <ComboBoxItem Content="2400"/>
+                                            <ComboBoxItem Content="4800"/>
+                                            <ComboBoxItem Content="9600"/>
+                                            <ComboBoxItem Content="14400"/>
+                                            <ComboBoxItem Content="19200"/>
+                                            <ComboBoxItem Content="115200"/>
+                                        </ComboBox>
+                                    </StackPanel>
+                                    <StackPanel Grid.Column="2">
+                                        <TextBlock Text="PORT NAME" Style="{StaticResource SectionLabel}"/>
+                                        <ComboBox x:Name="cmbPorts" Style="{StaticResource InputCombo}"
+                                                  SelectionChanged="cmbPorts_SelectionChanged"/>
+                                    </StackPanel>
+                                </Grid>
+
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="*"/>
+                                        <ColumnDefinition Width="10"/>
+                                        <ColumnDefinition Width="*"/>
+                                    </Grid.ColumnDefinitions>
+                                    <Button Grid.Column="0" Content="Refresh Ports"
+                                            Style="{StaticResource BtnGhost}"
+                                            Click="BtnRefreshPorts_Click"/>
+                                    <Button Grid.Column="2" x:Name="btnConfirm"
+                                            Content="Save Port"
+                                            Style="{StaticResource BtnSuccess}"
+                                            Click="BtnConfirm_Click"/>
+                                </Grid>
                             </StackPanel>
-
-                        </Grid>
+                        </Border>
                     </Grid>
-                </Border>
 
-            </Grid>
+                    <!-- ── ROW 2: Business Info ── -->
+                    <Border Grid.Row="2" Style="{StaticResource CardBorder}" Margin="0 0 0 20">
+                        <Border.Background>
+                            <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                                <GradientStop Color="#0C1E38" Offset="0"/>
+                                <GradientStop Color="#080F1E" Offset="1"/>
+                            </LinearGradientBrush>
+                        </Border.Background>
+                        <StackPanel>
+                            <StackPanel Orientation="Horizontal" Margin="0 0 0 18">
+                                <Border Width="32" Height="32" CornerRadius="8"
+                                        Background="#0F2040" Margin="0 0 10 0">
+                                    <fa:IconImage Icon="Building" Width="14" Height="14"
+                                                  Foreground="#4F8EF7"
+                                                  HorizontalAlignment="Center"
+                                                  VerticalAlignment="Center"/>
+                                </Border>
+                                <TextBlock Text="Business Information" FontSize="16"
+                                           FontWeight="Bold" Foreground="#CDD9F0"
+                                           VerticalAlignment="Center"/>
+                            </StackPanel>
 
+                            <!-- Row 1: Name / Phone / Email -->
+                            <Grid Margin="0 0 0 14">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="16"/>
+                                    <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="16"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <StackPanel Grid.Column="0">
+                                    <TextBlock Text="BUSINESS NAME" Style="{StaticResource SectionLabel}"/>
+                                    <TextBox x:Name="txtBusinessName" Style="{StaticResource InputBox}"/>
+                                </StackPanel>
+                                <StackPanel Grid.Column="2">
+                                    <TextBlock Text="PHONE" Style="{StaticResource SectionLabel}"/>
+                                    <TextBox x:Name="txtPhone" Style="{StaticResource InputBox}"/>
+                                </StackPanel>
+                                <StackPanel Grid.Column="4">
+                                    <TextBlock Text="EMAIL" Style="{StaticResource SectionLabel}"/>
+                                    <TextBox x:Name="txtEmail" Style="{StaticResource InputBox}"/>
+                                </StackPanel>
+                            </Grid>
+
+                            <!-- Row 2: Address / GST / Currency -->
+                            <Grid Margin="0 0 0 14">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="16"/>
+                                    <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="16"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <StackPanel Grid.Column="0">
+                                    <TextBlock Text="ADDRESS" Style="{StaticResource SectionLabel}"/>
+                                    <TextBox x:Name="txtAddress" Style="{StaticResource InputBox}"/>
+                                </StackPanel>
+                                <StackPanel Grid.Column="2">
+                                    <TextBlock Text="GST NUMBER" Style="{StaticResource SectionLabel}"/>
+                                    <TextBox x:Name="txtGst" Style="{StaticResource InputBox}"/>
+                                </StackPanel>
+                                <StackPanel Grid.Column="4">
+                                    <TextBlock Text="CURRENCY SYMBOL" Style="{StaticResource SectionLabel}"/>
+                                    <TextBox x:Name="txtCurrency" Style="{StaticResource InputBox}"/>
+                                </StackPanel>
+                            </Grid>
+
+                            <!-- Row 3: Footer / Toggles / Save -->
+                            <Grid Margin="0 0 0 6">
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="16"/>
+                                    <ColumnDefinition Width="*"/>
+                                </Grid.ColumnDefinitions>
+                                <StackPanel Grid.Column="0">
+                                    <TextBlock Text="RECEIPT FOOTER TEXT" Style="{StaticResource SectionLabel}"/>
+                                    <TextBox x:Name="txtReceiptFooter" Style="{StaticResource InputBox}"/>
+                                </StackPanel>
+                                <StackPanel Grid.Column="2" VerticalAlignment="Bottom">
+                                    <Grid>
+                                        <Grid.ColumnDefinitions>
+                                            <ColumnDefinition Width="*"/>
+                                            <ColumnDefinition Width="10"/>
+                                            <ColumnDefinition Width="180"/>
+                                        </Grid.ColumnDefinitions>
+                                        <StackPanel Grid.Column="0" Orientation="Horizontal"
+                                                    VerticalAlignment="Bottom" Margin="0 0 0 4">
+                                            <CheckBox x:Name="chkAllowCash"   Style="{StaticResource ToggleBtn}"
+                                                      Content="Allow Cash"   Margin="0 0 22 0"/>
+                                            <CheckBox x:Name="chkAllowOnline" Style="{StaticResource ToggleBtn}"
+                                                      Content="Allow Online"/>
+                                        </StackPanel>
+                                        <Button Grid.Column="2" Content="Save Business Info"
+                                                Style="{StaticResource BtnSuccess}"
+                                                Click="SaveBusinessInfo_Click"/>
+                                    </Grid>
+                                </StackPanel>
+                            </Grid>
+                        </StackPanel>
+                    </Border>
+
+                    <!-- ── ROW 3: Printer Settings ── -->
+                    <Border Grid.Row="3" Style="{StaticResource CardBorder}" Margin="0 0 0 20">
+                        <Border.Background>
+                            <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
+                                <GradientStop Color="#0C1E38" Offset="0"/>
+                                <GradientStop Color="#080F1E" Offset="1"/>
+                            </LinearGradientBrush>
+                        </Border.Background>
+                        <StackPanel>
+                            <StackPanel Orientation="Horizontal" Margin="0 0 0 18">
+                                <Border Width="32" Height="32" CornerRadius="8"
+                                        Background="#0F2040" Margin="0 0 10 0">
+                                    <fa:IconImage Icon="Print" Width="14" Height="14"
+                                                  Foreground="#4F8EF7"
+                                                  HorizontalAlignment="Center"
+                                                  VerticalAlignment="Center"/>
+                                </Border>
+                                <TextBlock Text="Thermal Printer Settings" FontSize="16"
+                                           FontWeight="Bold" Foreground="#CDD9F0"
+                                           VerticalAlignment="Center"/>
+                            </StackPanel>
+
+                            <Grid>
+                                <Grid.ColumnDefinitions>
+                                    <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="16"/>
+                                    <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="16"/>
+                                    <ColumnDefinition Width="*"/>
+                                    <ColumnDefinition Width="16"/>
+                                    <ColumnDefinition Width="180"/>
+                                </Grid.ColumnDefinitions>
+
+                                <StackPanel Grid.Column="0">
+                                    <TextBlock Text="PRINTER NAME" Style="{StaticResource SectionLabel}"/>
+                                    <ComboBox x:Name="cmbPrinterName" Style="{StaticResource InputCombo}"/>
+                                </StackPanel>
+                                <StackPanel Grid.Column="2">
+                                    <TextBlock Text="PRINTER TYPE" Style="{StaticResource SectionLabel}"/>
+                                    <ComboBox x:Name="cmbPrinterType" Style="{StaticResource InputCombo}">
+                                        <ComboBoxItem Content="thermal"    IsSelected="True"/>
+                                        <ComboBoxItem Content="inkjet"/>
+                                        <ComboBoxItem Content="laser"/>
+                                        <ComboBoxItem Content="dot_matrix"/>
+                                    </ComboBox>
+                                </StackPanel>
+                                <StackPanel Grid.Column="4">
+                                    <TextBlock Text="PAPER SIZE" Style="{StaticResource SectionLabel}"/>
+                                    <ComboBox x:Name="cmbPaperSize" Style="{StaticResource InputCombo}">
+                                        <ComboBoxItem Content="58mm"/>
+                                        <ComboBoxItem Content="72mm"/>
+                                        <ComboBoxItem Content="80mm" IsSelected="True"/>
+                                        <ComboBoxItem Content="A4"/>
+                                        <ComboBoxItem Content="A5"/>
+                                    </ComboBox>
+                                </StackPanel>
+                                <Button Grid.Column="6" Content="Save Printer"
+                                        Style="{StaticResource BtnSuccess}"
+                                        VerticalAlignment="Bottom"
+                                        Click="SavePrinterSettings_Click"/>
+                            </Grid>
+
+                            <Border Background="#071525" CornerRadius="6" Padding="12 8" Margin="0 14 0 0">
+                                <StackPanel Orientation="Horizontal">
+                                    <fa:IconImage Icon="InfoCircle" Width="13" Height="13"
+                                                  Foreground="#3A6090" Margin="0 0 8 0"
+                                                  VerticalAlignment="Center"/>
+                                    <TextBlock FontSize="12" Foreground="#3A6090" TextWrapping="Wrap"
+                                               VerticalAlignment="Center"
+                                               Text="Select the thermal printer connected to this system. Paper size 80mm is standard for most receipt printers. Changes will apply to all new card and recharge receipts."/>
+                                </StackPanel>
+                            </Border>
+                        </StackPanel>
+                    </Border>
+
+                </Grid>
+            </ScrollViewer>
         </Border>
-        <!-- ================= CHANGE PASSWORD MODAL (FIXED) ================= -->
+
+        <!-- =================== CHANGE PASSWORD MODAL =================== -->
         <Grid x:Name="ChangePasswordOverlay"
               Visibility="Hidden"
               Background="#E6000000"
               Grid.ColumnSpan="2"
               Panel.ZIndex="999">
 
-            <Border Width="600"
-                    CornerRadius="16"
-                    Background="#0E2442"
-                    Padding="20"
-                    VerticalAlignment="Center"
-                    HorizontalAlignment="Center">
+            <Border Width="600" CornerRadius="16" Background="#0E2442"
+                    Padding="20" VerticalAlignment="Center" HorizontalAlignment="Center">
+                <Border.Effect>
+                    <DropShadowEffect Color="#000000" BlurRadius="40" ShadowDepth="0" Opacity="0.8"/>
+                </Border.Effect>
 
                 <Grid>
                     <Grid.RowDefinitions>
@@ -357,77 +798,56 @@
                         <RowDefinition Height="Auto"/>
                     </Grid.RowDefinitions>
 
-                    <!-- HEADER -->
-                    <Grid >
+                    <!-- Header -->
+                    <Grid Grid.Row="0">
                         <Grid.ColumnDefinitions>
                             <ColumnDefinition/>
                             <ColumnDefinition Width="Auto"/>
                         </Grid.ColumnDefinitions>
-
-                        <TextBlock Text="Change Password"
-                                   FontSize="26"
-                                   FontWeight="SemiBold"
-                                   Foreground="White"/>
-                        
-                        <Border Grid.Column="1"
-                                Width="28"
-                                Height="28"
-                                CornerRadius="14"
-                                Background="#1C3C66"
-                                Cursor="Hand"
+                        <TextBlock Text="Change Password" FontSize="26"
+                                   FontWeight="SemiBold" Foreground="White"/>
+                        <Border Grid.Column="1" Width="28" Height="28" CornerRadius="14"
+                                Background="#1C3C66" Cursor="Hand"
                                 MouseLeftButtonUp="CloseChangePasswordModal">
-                            <fa:IconImage Icon="Times"
-                                          Width="12"
-                                          Foreground="White"
-                                          HorizontalAlignment="Center"
-                                          VerticalAlignment="Center"/>
+                            <fa:IconImage Icon="Times" Width="12" Foreground="White"
+                                          HorizontalAlignment="Center" VerticalAlignment="Center"/>
                         </Border>
                     </Grid>
-    
-                    <!-- BODY -->
-                    <StackPanel Grid.Row="1" Margin="0,20,0,0">
-                        <TextBlock Text="Username" Foreground="White" FontSize="20" FontFamily="Times New Roman" Margin="0 0 0 5"/>
-                        <TextBox x:Name="txtUsername" Height="35" VerticalContentAlignment="Center" FontSize="22" FontFamily="Times New Roman" IsReadOnly="True"/>
 
-                      
-                        <TextBlock Text="New Password"  Foreground="White" FontSize="20" FontFamily="Times New Roman" Margin="0 15 0 5"/>
-                        <PasswordBox x:Name="txtNewPassword" Height="35" VerticalContentAlignment="Center" FontSize="22" FontFamily="Times New Roman"/>
+                    <!-- Body -->
+                    <StackPanel Grid.Row="1" Margin="0 20 0 0">
+                        <TextBlock Text="Username" Foreground="White" FontSize="20"
+                                   FontFamily="Times New Roman" Margin="0 0 0 5"/>
+                        <TextBox x:Name="txtUsername" Style="{StaticResource InputBox}"
+                                 IsReadOnly="True" Margin="0 0 0 14"/>
 
-                        <TextBlock Text="Confirm Password"  Foreground="White" FontSize="20" FontFamily="Times New Roman" Margin="0 15 0 5"/>
-                        <PasswordBox x:Name="txtConfirmPassword" Height="35" VerticalContentAlignment="Center" FontSize="22" FontFamily="Times New Roman"/>
+                        <TextBlock Text="New Password" Foreground="White" FontSize="20"
+                                   FontFamily="Times New Roman" Margin="0 0 0 5"/>
+                        <PasswordBox x:Name="txtNewPassword" Style="{StaticResource InputPasswordBox}"
+                                     Margin="0 0 0 14"/>
 
+                        <TextBlock Text="Confirm Password" Foreground="White" FontSize="20"
+                                   FontFamily="Times New Roman" Margin="0 0 0 5"/>
+                        <PasswordBox x:Name="txtConfirmPassword" Style="{StaticResource InputPasswordBox}"/>
                     </StackPanel>
 
-                    <!-- FOOTER -->
-                    <StackPanel Grid.Row="2"
-                                Orientation="Horizontal"
-                                HorizontalAlignment="Right"
-                                Margin="0,20,0,0">
-                        <Grid VerticalAlignment="Center" HorizontalAlignment="Center">
-                            <Grid.ColumnDefinitions>
-                                <ColumnDefinition Width="*"/>
-                                <ColumnDefinition Width="*"/>
-                            </Grid.ColumnDefinitions>
-                            <Button Content="Close"
-                                    Grid.Column="0"
-                                    Width="250"
-                                    Height="30"
-                                    Style="{StaticResource ResetButtonStyle}"
-                                    Click="CloseChangePasswordModal"/>
-                            <Button Content="Update"
-                                    Grid.Column="1"
-                                    Width="250"
-                                    Height="30"
-                                    Margin="50,0,0,0"
-                                    Style="{StaticResource BootstrapSuccessButtonStyle}"
-                                    Click="UpdatePassword_Click"/>
-                        </Grid>
-                        
-                       
-                    </StackPanel>
+                    <!-- Footer -->
+                    <Grid Grid.Row="2" Margin="0 20 0 0">
+                        <Grid.ColumnDefinitions>
+                            <ColumnDefinition Width="*"/>
+                            <ColumnDefinition Width="12"/>
+                            <ColumnDefinition Width="*"/>
+                        </Grid.ColumnDefinitions>
+                        <Button Grid.Column="0" Content="Close"
+                                Style="{StaticResource BtnGhost}" Height="38"
+                                Click="CloseChangePasswordModal"/>
+                        <Button Grid.Column="2" Content="Update Password"
+                                Style="{StaticResource BtnPrimary}" Height="38"
+                                Click="UpdatePassword_Click"/>
+                    </Grid>
                 </Grid>
             </Border>
         </Grid>
-    </Grid>
 
+    </Grid>
 </Window>

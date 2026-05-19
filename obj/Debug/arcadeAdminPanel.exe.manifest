@@ -42,14 +42,14 @@
     </dependentAssembly>
   </dependency>
   <dependency>
-    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="arcadeAdminPanel.exe" size="501144">
+    <dependentAssembly dependencyType="install" allowDelayedBinding="true" codebase="arcadeAdminPanel.exe" size="579480">
       <assemblyIdentity name="arcadeAdminPanel" version="1.0.0.0" language="neutral" processorArchitecture="msil" />
       <hash>
         <dsig:Transforms>
           <dsig:Transform Algorithm="urn:schemas-microsoft-com:HashTransforms.Identity" />
         </dsig:Transforms>
         <dsig:DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha256" />
-        <dsig:DigestValue>okfKm4coHx355rXUZUIG10IaUF2lTgPTuDqhRQu81CE=</dsig:DigestValue>
+        <dsig:DigestValue>7q4ScnSkUaJA6nSmbmUuKJB/im8eVzkmMx1jmXzVzPo=</dsig:DigestValue>
       </hash>
     </dependentAssembly>
   </dependency>

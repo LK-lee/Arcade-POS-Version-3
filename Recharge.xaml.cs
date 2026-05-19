@@ -1,11 +1,15 @@
-﻿using System;
+﻿using Newtonsoft.Json;
+using System;
 using System.Collections.Generic;
 using System.Diagnostics;
+using System.Drawing.Printing;          // PrintDocument — requires System.Drawing assembly ref
 using System.IO;
 using System.IO.Ports;
 using System.Linq;
 using System.Net;
 using System.Net.Http;
+using System.Net.Security;
+using System.Security.Cryptography.X509Certificates;
 using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
@@ -16,7 +20,16 @@ using System.Windows.Input;
 using System.Windows.Media;
 using System.Windows.Media.Imaging;
 using System.Windows.Threading;
-using Newtonsoft.Json;
+
+// Aliases — resolve ambiguity between System.Drawing and System.Windows.Media
+using DrawingFont = System.Drawing.Font;
+using DrawingFontStyle = System.Drawing.FontStyle;
+using DrawingBrushes = System.Drawing.Brushes;
+using DrawingPen = System.Drawing.Pen;
+using DrawingColor = System.Drawing.Color;
+using DrawingRectF = System.Drawing.RectangleF;
+using DrawingStringFormat = System.Drawing.StringFormat;
+using DrawingStringAlign = System.Drawing.StringAlignment;
 
 namespace arcadeAdminPanel
 {
@@ -28,20 +41,24 @@ namespace arcadeAdminPanel
         // ─────────────────────────────────────────────
         // Fields
         // ─────────────────────────────────────────────
-        private HttpListener _httpListener;
         private CancellationTokenSource _cancellationTokenSource = new CancellationTokenSource();
 
         private string Username;
         private string Role;
 
-        private string Card_UID;
         private SerialPort _serialPort;
         private StringBuilder _rfidBuffer = new StringBuilder();
 
         private List<Plan> plans;
         private string selectedPlanId;
-        private string selectedPaymentType; // e.g. "CASH" | "UPI" | "CARD"
+        private string selectedPaymentType;   // "Cash" | "Online"
         private bool _isProcessingUID = false;
+
+        // ── Bill number fetched from getBillNo API ────────────────────────────
+        private string _currentBillNo = "";
+
+        // Business info fetched from getSettings API — populated at startup, used in receipt
+        private BusinessSettings _biz = new BusinessSettings();
 
         private readonly string secretPortFilePath = Path.Combine(
             Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData),
@@ -57,15 +74,29 @@ namespace arcadeAdminPanel
             this.Username = Username;
             this.Role = Role;
 
-            string greeting = GetGreeting();
-            Login_userText.Text = $"{greeting} {Username}";
+            Login_userText.Text = $"{GetGreeting()} {Username}";
             DataContext = this;
 
             loadImage();
             _ = LoadPlanDetailsAsync();
+            _ = LoadBusinessSettingsAsync();   // fetch biz info for receipt header/footer
             GetDomainNameFromFile();
             HideMenusByUser();
             ConnectToPort();
+        }
+
+        // ─────────────────────────────────────────────
+        // HTTP Client — SSL bypass (same pattern as Settings.cs)
+        // ─────────────────────────────────────────────
+        private static HttpClient CreateHttpClient()
+        {
+            var handler = new HttpClientHandler
+            {
+                ServerCertificateCustomValidationCallback =
+                    (HttpRequestMessage msg, X509Certificate2 cert,
+                     X509Chain chain, SslPolicyErrors errors) => true
+            };
+            return new HttpClient(handler) { Timeout = TimeSpan.FromSeconds(30) };
         }
 
         // ─────────────────────────────────────────────
@@ -73,11 +104,103 @@ namespace arcadeAdminPanel
         // ─────────────────────────────────────────────
         private string GetGreeting()
         {
-            int hour = DateTime.Now.Hour;
-            if (hour >= 5 && hour < 12) return "Good Morning";
-            if (hour >= 12 && hour < 17) return "Good Afternoon";
-            if (hour >= 17 && hour < 21) return "Good Evening";
+            int h = DateTime.Now.Hour;
+            if (h >= 5 && h < 12) return "Good Morning";
+            if (h >= 12 && h < 17) return "Good Afternoon";
+            if (h >= 17 && h < 21) return "Good Evening";
             return "Good Night";
+        }
+
+        // ─────────────────────────────────────────────
+        // Load Business Settings from getSettings API
+        // ─────────────────────────────────────────────
+        private async Task LoadBusinessSettingsAsync()
+        {
+            try
+            {
+                string domain = GetDomainNameFromFile();
+                if (string.IsNullOrEmpty(domain)) return;
+
+                using (var client = CreateHttpClient())
+                {
+                    var payload = new FormUrlEncodedContent(new Dictionary<string, string>
+                    {
+                        { "action", "getSettings"                    },
+                        { "userId", SessionManager.UserId.ToString() },
+                        { "token",  SessionManager.Token             }
+                    });
+
+                    var httpResp = await client.PostAsync($"https://{domain}/index.php", payload);
+                    if (!httpResp.IsSuccessStatusCode) return;
+
+                    string json = await httpResp.Content.ReadAsStringAsync();
+                    var resp = JsonConvert.DeserializeObject<SettingsApiResponse>(json);
+
+                    if (resp?.Status == "success" && resp.Data != null)
+                    {
+                        _biz = new BusinessSettings
+                        {
+                            BusinessName = resp.Data.BusinessName ?? "",
+                            Address = resp.Data.Address ?? "",
+                            Phone = resp.Data.Phone ?? "",
+                            GstNo = resp.Data.GstNo ?? "",
+                            Currency = string.IsNullOrEmpty(resp.Data.Currency) ? "₹" : resp.Data.Currency,
+                            ReceiptFooter = string.IsNullOrEmpty(resp.Data.ReceiptFooter)
+                                                ? "Thank You | Visit Again..!"
+                                                : resp.Data.ReceiptFooter
+                        };
+                        Debug.WriteLine($"[Recharge] Biz settings loaded: {_biz.BusinessName}");
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                Debug.WriteLine($"[Recharge] LoadBusinessSettingsAsync: {ex.Message}");
+            }
+        }
+
+        // ─────────────────────────────────────────────
+        // Fetch Bill Number (getBillNo action)
+        // Called once the card is successfully scanned and
+        // the newcardDetails panel is about to become visible.
+        // ─────────────────────────────────────────────
+        private async Task LoadBillNoAsync()
+        {
+            try
+            {
+                string domain = GetDomainNameFromFile();
+                if (string.IsNullOrEmpty(domain)) return;
+
+                using (var client = CreateHttpClient())
+                {
+                    var payload = new FormUrlEncodedContent(new Dictionary<string, string>
+                    {
+                        { "action", "getBillNo"                      },
+                        { "userId", SessionManager.UserId.ToString() },
+                        { "token",  SessionManager.Token             }
+                    });
+
+                    var httpResp = await client.PostAsync($"https://{domain}/index.php", payload);
+                    if (!httpResp.IsSuccessStatusCode) return;
+
+                    string json = await httpResp.Content.ReadAsStringAsync();
+                    var resp = JsonConvert.DeserializeObject<BillNoApiResponse>(json);
+
+                    if (resp?.Status == "success" && !string.IsNullOrEmpty(resp.BillNo))
+                    {
+                        _currentBillNo = resp.BillNo;
+                        Dispatcher.Invoke(() =>
+                        {
+                            card_billno.Content = _currentBillNo;
+                        });
+                        Debug.WriteLine($"[Recharge] Bill No loaded: {_currentBillNo}");
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                Debug.WriteLine($"[Recharge] LoadBillNoAsync: {ex.Message}");
+            }
         }
 
         // ─────────────────────────────────────────────
@@ -86,7 +209,6 @@ namespace arcadeAdminPanel
         private void ConnectToPort()
         {
             Debug.WriteLine("🔌 Attempting to connect to RFID port...");
-
             try
             {
                 if (!File.Exists(secretPortFilePath))
@@ -97,7 +219,6 @@ namespace arcadeAdminPanel
                 }
 
                 string[] parts = File.ReadAllText(secretPortFilePath).Trim().Split(',');
-
                 if (parts.Length != 2 || !int.TryParse(parts[1].Trim(), out int baudrate))
                 {
                     MessageBox.Show("❌ Invalid port config.");
@@ -125,10 +246,6 @@ namespace arcadeAdminPanel
 
                 _serialPort.DataReceived += SerialPort_DataReceived;
                 _serialPort.Open();
-
-                //Debug.WriteLine("✅ Port Connected");
-                //MessageBox.Show("✅ Port Connected");
-
                 SetPortStatus(true);
             }
             catch (Exception ex)
@@ -156,27 +273,18 @@ namespace arcadeAdminPanel
                 _rfidBuffer.Append(receivedData);
 
                 string raw = _rfidBuffer.ToString();
-
                 Debug.WriteLine("📥 RAW: " + raw);
 
                 int newlineIndex = raw.IndexOfAny(new[] { '\r', '\n' });
-                if (newlineIndex < 0)
-                    return;
+                if (newlineIndex < 0) return;
 
                 string uid = raw.Substring(0, newlineIndex).Trim();
                 _rfidBuffer.Clear();
 
-                if (string.IsNullOrEmpty(uid))
-                    return;
+                if (string.IsNullOrEmpty(uid)) return;
 
                 Debug.WriteLine("🎯 UID: " + uid);
-
-                // ✅ CRITICAL: move to UI thread
-                Dispatcher.Invoke(() =>
-                {
-                    //MessageBox.Show("📡 UID SCANNED: " + uid);
-                    ProcessUID(uid);
-                });
+                Dispatcher.Invoke(() => ProcessUID(uid));
             }
             catch (Exception ex)
             {
@@ -188,19 +296,10 @@ namespace arcadeAdminPanel
         private async void ProcessUID(string uid)
         {
             if (_isProcessingUID) return;
-
             _isProcessingUID = true;
-
             try
             {
-                //Debug.WriteLine("🔥 ProcessUID: " + uid);
-                //MessageBox.Show("🔥 Processing UID: " + uid);
-
                 bool uidExists = await CheckUIDViaLiveAPI(uid);
-
-                //Debug.WriteLine("📊 UID Exists: " + uidExists);
-                //MessageBox.Show("📊 Exists Result: " + uidExists);
-
                 await UpdateUI(uidExists, uid);
             }
             catch (Exception ex)
@@ -219,66 +318,37 @@ namespace arcadeAdminPanel
             try
             {
                 string domainName = GetDomainNameFromFile();
-
-                if (string.IsNullOrEmpty(domainName))
-                {
-                    MessageBox.Show("❌ Domain missing");
-                    return false;
-                }
-
-                string apiUrl = $"https://{domainName}/index.php";
-
-                //MessageBox.Show("🌐 Calling API");
+                if (string.IsNullOrEmpty(domainName)) { MessageBox.Show("❌ Domain missing"); return false; }
 
                 var formData = new Dictionary<string, string>
-        {
-            { "action", "checkRechargeCard" },
-            { "uid", uid },
-            { "token", SessionManager.Token },
-            { "userId", SessionManager.UserId.ToString() }
-        };
-
-                using (var client = new HttpClient())
                 {
-                    var response = await client.PostAsync(apiUrl, new FormUrlEncodedContent(formData));
+                    { "action", "checkRechargeCard"              },
+                    { "uid",    uid                              },
+                    { "token",  SessionManager.Token             },
+                    { "userId", SessionManager.UserId.ToString() }
+                };
+
+                using (var client = CreateHttpClient())
+                {
+                    var response = await client.PostAsync(
+                        $"https://{domainName}/index.php",
+                        new FormUrlEncodedContent(formData));
 
                     if (!response.IsSuccessStatusCode)
-                    {
-                        MessageBox.Show("❌ API HTTP Error: " + response.StatusCode);
-                        return false;
-                    }
+                    { MessageBox.Show("❌ API HTTP Error: " + response.StatusCode); return false; }
 
                     string responseData = await response.Content.ReadAsStringAsync();
-
-                    //Debug.WriteLine("📩 API RESPONSE: " + responseData);
-                    //MessageBox.Show("📩 API RESPONSE:\n" + responseData);
-
                     dynamic json = JsonConvert.DeserializeObject(responseData);
-
                     string status = Convert.ToString(json.status);
 
                     if (!string.Equals(status, "success", StringComparison.OrdinalIgnoreCase))
-                    {
-                        MessageBox.Show("❌ API Status Failed");
-                        return false;
-                    }
+                    { MessageBox.Show("❌ API Status Failed"); return false; }
 
                     bool exists = Convert.ToBoolean(json.data.exists);
+                    if (!exists) return false;
 
-                    if (!exists)
-                    {
-                        //MessageBox.Show("❌ Card NOT FOUND");
-                        return false;
-                    }
-
-                    string name = Convert.ToString(json.data.data.candName);
-                    string uidValue = Convert.ToString(json.data.data.uid);
-
-                    card_username.Content = name;
-                    card_uid.Content = uidValue;
-
-                    //MessageBox.Show("✅ Card FOUND");
-
+                    card_username.Content = Convert.ToString(json.data.data.candName);
+                    card_uid.Content = Convert.ToString(json.data.data.uid);
                     return true;
                 }
             }
@@ -289,32 +359,44 @@ namespace arcadeAdminPanel
             }
         }
 
-
         private async Task UpdateUI(bool uidExists, string uid)
         {
             if (!uidExists)
             {
-                //MessageBox.Show("🚫 UI: Card Not Exists");
-
-                lblStatus.Content = "Card Not exists, try a new card";
+                lblStatus.Content = "Card does not exist";
                 lblStatus.Foreground = new SolidColorBrush(Colors.Red);
 
                 rrdevice.Visibility = Visibility.Visible;
-                newcardDetails.Visibility = Visibility.Hidden;
+                newcardDetails.Visibility = Visibility.Collapsed;
+
+                // Reset values
+                card_uid.Content = "";
+                card_username.Content = "";
+                card_billno.Content = "";
+
+                // Wait for 2 seconds
+                await Task.Delay(2000);
+
+                // Change message
+                lblStatus.Content = "Try another card...";
+                lblStatus.Foreground = new SolidColorBrush(Colors.White);
 
                 return;
             }
 
-            //MessageBox.Show("✅ UI: Card Exists");
+            // ── Fetch a fresh bill number before showing the panel ────────────
+            await LoadBillNoAsync();
 
+            // Success
             lblStatus.Content = "Scanned Successfully";
-            lblStatus.Foreground = new SolidColorBrush(Colors.Green);
+            lblStatus.Foreground = new SolidColorBrush(Colors.LimeGreen);
 
-            await Task.Delay(1500);
+            await Task.Delay(1200);
 
-            rrdevice.Visibility = Visibility.Hidden;
+            rrdevice.Visibility = Visibility.Collapsed;
             newcardDetails.Visibility = Visibility.Visible;
         }
+
         private void ClosePort()
         {
             if (_serialPort != null && _serialPort.IsOpen)
@@ -331,19 +413,12 @@ namespace arcadeAdminPanel
         private void ToggleButton_Checked(object sender, RoutedEventArgs e)
         {
             var current = sender as ToggleButton;
-
-            // Uncheck all plan buttons except the active one
             foreach (var btn in new[] { Toggle500, Toggle1000, Toggle1500, Toggle2000 })
-            {
-                if (btn != current)
-                    btn.IsChecked = false;
-            }
+                if (btn != current) btn.IsChecked = false;
 
             if (current?.IsChecked == true)
             {
                 selectedPlanId = GetPlanIdFromContent(current.Content.ToString());
-
-                // Mirror selected plan value into the custom recharge textbox
                 txtCustomRecharge.Text = current.Content.ToString();
             }
         }
@@ -360,20 +435,11 @@ namespace arcadeAdminPanel
         private void PaymentType_Checked(object sender, RoutedEventArgs e)
         {
             var current = sender as ToggleButton;
-
             foreach (var btn in new[] { ToggleCash, ToggleOnline })
-            {
-                if (btn != current)
-                    btn.IsChecked = false;
-            }
+                if (btn != current) btn.IsChecked = false;
 
             if (current?.IsChecked == true)
-            {
-                if (current.Content.ToString() == "CASH")
-                    selectedPaymentType = "Cash";
-                else
-                    selectedPaymentType = "Online"; // UPI + CARD → Online
-            }
+                selectedPaymentType = current.Content.ToString() == "CASH" ? "Cash" : "Online";
         }
 
         // ─────────────────────────────────────────────
@@ -384,24 +450,18 @@ namespace arcadeAdminPanel
             try
             {
                 string domainName = GetDomainNameFromFile();
-                if (string.IsNullOrEmpty(domainName))
-                {
-                    await LogMessageAsync("Domain name is missing or invalid.");
-                    return;
-                }
+                if (string.IsNullOrEmpty(domainName)) { await LogMessageAsync("Domain name is missing."); return; }
 
-                string liveApiUrl = $"https://{domainName}/index.php";
-
-                using (var client = new HttpClient())
+                using (var client = CreateHttpClient())
                 {
                     var postData = new FormUrlEncodedContent(new[]
                     {
                         new KeyValuePair<string, string>("action", "getPlans"),
                         new KeyValuePair<string, string>("userId", SessionManager.UserId.ToString()),
-                        new KeyValuePair<string, string>("token", SessionManager.Token)
+                        new KeyValuePair<string, string>("token",  SessionManager.Token)
                     });
 
-                    var response = await client.PostAsync(liveApiUrl, postData);
+                    var response = await client.PostAsync($"https://{domainName}/index.php", postData);
 
                     if (response.IsSuccessStatusCode)
                     {
@@ -411,24 +471,26 @@ namespace arcadeAdminPanel
                         if (apiResponse.Status == "success" && apiResponse.Data != null)
                             SetToggleButtonContent(apiResponse.Data);
                         else
-                            MessageBox.Show("Failed to fetch plan details.", "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+                            MessageBox.Show("Failed to fetch plan details.", "Error",
+                                MessageBoxButton.OK, MessageBoxImage.Error);
                     }
                     else
                     {
-                        MessageBox.Show("Error: Unable to fetch data from the API.", "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+                        MessageBox.Show("Error: Unable to fetch data from the API.", "Error",
+                            MessageBoxButton.OK, MessageBoxImage.Error);
                     }
                 }
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"An error occurred: {ex.Message}", "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+                MessageBox.Show($"An error occurred: {ex.Message}", "Error",
+                    MessageBoxButton.OK, MessageBoxImage.Error);
             }
         }
 
         private void SetToggleButtonContent(List<Plan> fetchedPlans)
         {
             plans = fetchedPlans;
-
             if (plans.Count > 0) Toggle500.Content = plans[0].RechargePoints.ToString();
             if (plans.Count > 1) Toggle1000.Content = plans[1].RechargePoints.ToString();
             if (plans.Count > 2) Toggle1500.Content = plans[2].RechargePoints.ToString();
@@ -442,72 +504,46 @@ namespace arcadeAdminPanel
         {
             int.TryParse(txtCustomRecharge.Text.Trim(), out int customValue);
 
-            // 🔥 FORCE custom mode if user entered value
             if (customValue > 0 && string.IsNullOrEmpty(selectedPlanId))
-            {
                 selectedPlanId = "CR";
-            }
 
-            // ✅ VALIDATION FIRST
             if (string.IsNullOrEmpty(selectedPlanId))
-            {
-                MessageBox.Show("Select a plan or enter custom amount");
-                return;
-            }
+            { MessageBox.Show("Select a plan or enter custom amount"); return; }
 
             if (selectedPlanId == "CR" && customValue <= 0)
-            {
-                MessageBox.Show("Enter valid custom recharge amount");
-                return;
-            }
+            { MessageBox.Show("Enter valid custom recharge amount"); return; }
 
             if (string.IsNullOrEmpty(selectedPaymentType))
-            {
-                MessageBox.Show("Select payment type");
-                return;
-            }
+            { MessageBox.Show("Select payment type"); return; }
 
-            // ✅ CREATE formData FIRST
             var formData = new Dictionary<string, string>
-    {
-        { "action", "recharge" },
-        { "uid", card_uid.Content.ToString().Trim() },
-        { "token", SessionManager.Token },
-        { "userId", SessionManager.UserId.ToString() },
-        { "payment_mode", selectedPaymentType.ToLower() }
-    };
-
-            // ✅ THEN ADD PLAN / CUSTOM
-            if (selectedPlanId != "CR")
             {
+                { "action",       "recharge"                              },
+                { "uid",          card_uid.Content.ToString().Trim()      },
+                { "token",        SessionManager.Token                    },
+                { "userId",       SessionManager.UserId.ToString()        },
+                { "payment_mode", selectedPaymentType.ToLower()           }
+            };
+
+            if (selectedPlanId != "CR")
                 formData.Add("planId", selectedPlanId);
-            }
             else
             {
                 formData.Add("planId", "CR");
                 formData.Add("customRecharge", customValue.ToString());
             }
 
-            // ✅ DEBUG (OPTIONAL - KEEP INSIDE METHOD)
             foreach (var item in formData)
-            {
                 Debug.WriteLine($"{item.Key}: {item.Value}");
-            }
 
-            // Disable button
             Button submitButton = sender as Button;
             if (submitButton != null) submitButton.IsEnabled = false;
 
             DispatcherTimer timer = new DispatcherTimer { Interval = TimeSpan.FromSeconds(2) };
-            timer.Tick += (s, args) =>
-            {
-                if (submitButton != null) submitButton.IsEnabled = true;
-                timer.Stop();
-            };
+            timer.Tick += (s, args) => { if (submitButton != null) submitButton.IsEnabled = true; timer.Stop(); };
             timer.Start();
 
             ClosePort();
-
             await SubmitFormDataAsync(formData);
         }
 
@@ -517,17 +553,13 @@ namespace arcadeAdminPanel
             {
                 string domainName = GetDomainNameFromFile();
                 if (string.IsNullOrEmpty(domainName))
-                {
-                    await LogMessageAsync("Domain name is missing or invalid.");
-                    return;
-                }
+                { await LogMessageAsync("Domain name is missing or invalid."); return; }
 
-                string liveApiUrl = $"https://{domainName}/index.php";
-
-                using (var client = new HttpClient())
+                using (var client = CreateHttpClient())
                 {
-                    var content = new FormUrlEncodedContent(formData);
-                    var response = await client.PostAsync(liveApiUrl, content);
+                    var response = await client.PostAsync(
+                        $"https://{domainName}/index.php",
+                        new FormUrlEncodedContent(formData));
 
                     if (response.IsSuccessStatusCode)
                     {
@@ -537,19 +569,207 @@ namespace arcadeAdminPanel
 
                         MessageBox.Show(message, "Success", MessageBoxButton.OK, MessageBoxImage.Information);
 
+                        string customerName = card_username.Content.ToString();
+                        string uid = card_uid.Content.ToString();
+
+                        // ── Use the pre-fetched bill number for the receipt ────
+                        string billNo = !string.IsNullOrEmpty(_currentBillNo)
+                            ? _currentBillNo
+                            : (jsonResponse.data?.bill_no != null
+                                ? jsonResponse.data.bill_no.ToString()
+                                : "N/A");
+
+                        string amount = "";
+
+                        if (formData.ContainsKey("customRecharge"))
+                        {
+                            amount = formData["customRecharge"];
+                        }
+                        else
+                        {
+                            var selectedPlan = plans.FirstOrDefault(p => p.PlanId == selectedPlanId);
+
+                            if (selectedPlan != null)
+                                amount = selectedPlan.RechargePoints.ToString();
+                        }
+
+                        PrintRechargeReceipt(customerName, billNo, amount, selectedPaymentType);
+
                         var mainWindow = new MainWindow(Username, Role);
                         mainWindow.Show();
                         this.Close();
                     }
                     else
                     {
-                        MessageBox.Show("Failed to submit form.", "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+                        MessageBox.Show("Failed to submit form.", "Error",
+                            MessageBoxButton.OK, MessageBoxImage.Error);
                     }
                 }
             }
             catch (Exception ex)
             {
-                MessageBox.Show($"An error occurred: {ex.Message}", "Error", MessageBoxButton.OK, MessageBoxImage.Error);
+                MessageBox.Show($"An error occurred: {ex.Message}", "Error",
+                    MessageBoxButton.OK, MessageBoxImage.Error);
+            }
+        }
+
+        // ─────────────────────────────────────────────────────────────────────
+        // PRINT RECEIPT
+        // ─────────────────────────────────────────────────────────────────────
+        private void PrintRechargeReceipt(string customerName, string billNo, string amount, string paymentMode)
+        {
+            try
+            {
+                PrinterConfig cfg = PrinterManager.LoadPrinterConfig();
+
+                if (string.IsNullOrWhiteSpace(cfg.PrinterName))
+                {
+                    MessageBox.Show("Printer not configured. Please set a printer in Settings.",
+                        "Print", MessageBoxButton.OK, MessageBoxImage.Warning);
+                    return;
+                }
+
+                MessageBoxResult ask = MessageBox.Show(
+                    "Do you want to print the receipt?",
+                    "Print Receipt",
+                    MessageBoxButton.YesNo,
+                    MessageBoxImage.Question);
+
+                if (ask != MessageBoxResult.Yes)
+                    return;
+
+                PrintDocument pd = new PrintDocument();
+                pd.PrinterSettings.PrinterName = cfg.PrinterName;
+
+                pd.PrintPage += (sender, e) =>
+                {
+                    var g = e.Graphics;
+
+                    var fBizName = new DrawingFont("Arial", 11, DrawingFontStyle.Bold);
+                    var fBold = new DrawingFont("Arial", 9, DrawingFontStyle.Bold);
+                    var fBody = new DrawingFont("Arial", 8, DrawingFontStyle.Regular);
+                    var fSmall = new DrawingFont("Arial", 7, DrawingFontStyle.Regular);
+                    var fGrand = new DrawingFont("Arial", 10, DrawingFontStyle.Bold);
+
+                    float pageW = e.PageBounds.Width;
+                    float left = 10f;
+                    float right = pageW - 10f;
+                    float colW = right - left;
+                    float y = 10f;
+                    float lh = 14f;
+                    float lhs = 12f;
+
+                    var sfC = new DrawingStringFormat { Alignment = DrawingStringAlign.Center };
+                    var sfR = new DrawingStringFormat { Alignment = DrawingStringAlign.Far };
+                    var sfL = new DrawingStringFormat { Alignment = DrawingStringAlign.Near };
+
+                    void Line(float yy)
+                    {
+                        using (var p = new DrawingPen(DrawingColor.Black, 0.5f))
+                            g.DrawLine(p, left, yy, right, yy);
+                    }
+                    void Centre(string t, DrawingFont f)
+                    {
+                        g.DrawString(t, f, DrawingBrushes.Black, new DrawingRectF(left, y, colW, lh + 4), sfC);
+                    }
+                    void Left(string t, DrawingFont f) => g.DrawString(t, f, DrawingBrushes.Black, left, y);
+                    void Right(string t, DrawingFont f) => g.DrawString(t, f, DrawingBrushes.Black, new DrawingRectF(left, y, colW, lh), sfR);
+
+                    // HEADER
+                    if (!string.IsNullOrEmpty(_biz.BusinessName))
+                    { Centre(_biz.BusinessName.ToUpper(), fBizName); y += lh + 2; }
+
+                    if (!string.IsNullOrEmpty(_biz.Address))
+                    {
+                        var sz = g.MeasureString(_biz.Address, fSmall, (int)colW);
+                        g.DrawString(_biz.Address, fSmall, DrawingBrushes.Black,
+                                     new DrawingRectF(left, y, colW, sz.Height + 4), sfC);
+                        y += sz.Height + 2;
+                    }
+
+                    if (!string.IsNullOrEmpty(_biz.Phone))
+                    { Centre("PH : " + _biz.Phone, fSmall); y += lhs; }
+
+                    if (!string.IsNullOrEmpty(_biz.GstNo))
+                    { Centre("GSTIN : " + _biz.GstNo, fSmall); y += lhs; }
+
+                    y += 4; Line(y); y += 6;
+
+                    // NAME
+                    Left("Name:  " + customerName, fBody);
+                    y += lh + 2;
+                    Line(y); y += 6;
+
+                    // DATE / BILL NO / CASHIER
+                    Left("Date: " + DateTime.Now.ToString("dd/MM/yy   HH:mm"), fBody);
+                    Right("Bill No.: " + billNo, fBody);
+                    y += lh;
+
+                    Left("Cashier: " + Username, fBody);
+                    y += lh + 2;
+                    Line(y); y += 6;
+
+                    // COLUMN HEADERS
+                    float cItem = left;
+                    float cQty = left + colW * 0.44f;
+                    float cPrice = left + colW * 0.60f;
+                    float cAmt = left + colW * 0.78f;
+
+                    g.DrawString("Item", fBold, DrawingBrushes.Black, cItem, y);
+                    g.DrawString("Qty", fBold, DrawingBrushes.Black, cQty, y);
+                    g.DrawString("Price", fBold, DrawingBrushes.Black, cPrice, y);
+                    g.DrawString("Amount", fBold, DrawingBrushes.Black, cAmt, y);
+                    y += lh + 2;
+                    Line(y); y += 6;
+
+                    // LINE ITEM
+                    string cur = string.IsNullOrEmpty(_biz.Currency) ? "₹" : _biz.Currency;
+                    string amtDisp = cur + amount;
+
+                    g.DrawString("Recharge", fBody, DrawingBrushes.Black, cItem, y);
+                    g.DrawString("1", fBody, DrawingBrushes.Black, cQty, y);
+                    g.DrawString(amtDisp, fBody, DrawingBrushes.Black, cPrice, y);
+                    g.DrawString(amtDisp, fBody, DrawingBrushes.Black, cAmt, y);
+                    y += lh + 2;
+                    Line(y); y += 6;
+
+                    // TOTALS
+                    g.DrawString("Total Qty: 1", fBody, DrawingBrushes.Black, left, y);
+
+                    float rBlockW = colW * 0.55f;
+                    float rBlockX = right - rBlockW;
+
+                    //g.DrawString("Sub", fBody, DrawingBrushes.Black, new DrawingRectF(rBlockX, y, rBlockW, lhs), sfR);
+                    y += lhs - 1;
+                    g.DrawString("Total     " + amtDisp, fBody, DrawingBrushes.Black, new DrawingRectF(rBlockX, y, rBlockW, lhs), sfR);
+                    y += lh + 4;
+                    Line(y); y += 6;
+
+                    // GRAND TOTAL
+                    g.DrawString("Grand Total  " + amtDisp, fGrand, DrawingBrushes.Black,
+                                 new DrawingRectF(left, y, colW, lh + 2), sfR);
+                    y += lh + 6;
+
+                    Left("Paid via " + paymentMode, fBody);
+                    y += lh + 4;
+                    Line(y); y += 6;
+
+                    // FOOTER
+                    string footer = string.IsNullOrEmpty(_biz.ReceiptFooter)
+                        ? "Thank You | Visit Again..!"
+                        : _biz.ReceiptFooter;
+
+                    Centre(footer, fBody);
+
+                    fBizName.Dispose(); fBold.Dispose(); fBody.Dispose();
+                    fSmall.Dispose(); fGrand.Dispose();
+                };
+
+                pd.Print();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Print Error: " + ex.Message);
             }
         }
 
@@ -573,18 +793,22 @@ namespace arcadeAdminPanel
             ClosePort();
             NavigateTo(() => new CardDetails(Username, Role));
         }
-
+        private void RouteToGameRefund(object ssender, RoutedEventArgs e)
+        {
+            ClosePort();
+            NavigateTo(() => new GameRefund(Username, Role));
+        }
         private void RouteToNewCard(object sender, RoutedEventArgs e)
         {
             ClosePort();
             NavigateTo(() => new NewCard(Username, Role));
         }
+
         private void RouteToCardReplacement(object sender, RoutedEventArgs e)
         {
             ClosePort();
             NavigateTo(() => new CardReplacement(Username, Role));
         }
-      
 
         private void RouteToRechargePlans(object sender, RoutedEventArgs e)
         {
@@ -628,22 +852,11 @@ namespace arcadeAdminPanel
             NavigateTo(() => new Login());
         }
 
-        /// <summary>
-        /// Generic navigator: opens the new window, closes current. 
-        /// Any exception is shown in a MessageBox.
-        /// </summary>
         private void NavigateTo(Func<Window> factory)
         {
-            try
-            {
-                Window w = factory();
-                this.Close();
-                w.Show();
-            }
+            try { Window w = factory(); this.Close(); w.Show(); }
             catch (Exception ex)
-            {
-                MessageBox.Show(ex.Message, "Navigation Error", MessageBoxButton.OK, MessageBoxImage.Error);
-            }
+            { MessageBox.Show(ex.Message, "Navigation Error", MessageBoxButton.OK, MessageBoxImage.Error); }
         }
 
         // ─────────────────────────────────────────────
@@ -663,7 +876,7 @@ namespace arcadeAdminPanel
 
         private void loadImage()
         {
-            var imagePaths = new Dictionary<string, Image>
+            var imagePaths = new Dictionary<string, System.Windows.Controls.Image>
             {
                 { "funtimelogo", LogoImage },
                 { "swipeCard-1", Swipe     }
@@ -671,7 +884,8 @@ namespace arcadeAdminPanel
 
             foreach (var entry in imagePaths)
             {
-                string path = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "images", $"{entry.Key}.png");
+                string path = Path.Combine(
+                    AppDomain.CurrentDomain.BaseDirectory, "images", $"{entry.Key}.png");
 
                 entry.Value.Source = File.Exists(path)
                     ? new BitmapImage(new Uri(path))
@@ -684,13 +898,10 @@ namespace arcadeAdminPanel
             string filePath = Path.Combine(
                 Environment.GetFolderPath(Environment.SpecialFolder.ApplicationData),
                 "Arcard", "SecureKey", "secret.txt");
-
             try
             {
-                if (File.Exists(filePath))
-                    return File.ReadAllText(filePath).Trim();
-                else
-                    throw new FileNotFoundException("Secret file not found.");
+                if (File.Exists(filePath)) return File.ReadAllText(filePath).Trim();
+                throw new FileNotFoundException("Secret file not found.");
             }
             catch (Exception ex)
             {
@@ -700,18 +911,12 @@ namespace arcadeAdminPanel
         }
 
         private async Task LogMessageAsync(string message)
-        {
-            await Dispatcher.InvokeAsync(() =>
-            {
-                Debug.WriteLine($"{DateTime.Now}: {message}");
-            });
-        }
+            => await Dispatcher.InvokeAsync(() => Debug.WriteLine($"{DateTime.Now}: {message}"));
 
         private async Task RespondWithJson(HttpListenerResponse response, int statusCode, object responseObject)
         {
             response.StatusCode = statusCode;
             response.ContentType = "application/json";
-
             var json = JsonConvert.SerializeObject(responseObject);
             byte[] buf = Encoding.UTF8.GetBytes(json);
             await response.OutputStream.WriteAsync(buf, 0, buf.Length);
@@ -720,22 +925,16 @@ namespace arcadeAdminPanel
 
         private void Border_MouseDown(object sender, MouseButtonEventArgs e)
         {
-            if (e.ChangedButton == MouseButton.Left)
-                this.DragMove();
+            if (e.ChangedButton == MouseButton.Left) this.DragMove();
         }
 
         private void TextBox_TextChanged(object sender, TextChangedEventArgs e)
         {
-            // Clear plan selection when user types a custom value
-            if (sender is TextBox tb)
+            if (sender is TextBox tb && !string.IsNullOrWhiteSpace(tb.Text))
             {
-                if (!string.IsNullOrWhiteSpace(tb.Text))
-                {
-                    foreach (var btn in new[] { Toggle500, Toggle1000, Toggle1500, Toggle2000 })
-                        btn.IsChecked = false;
-
-                    selectedPlanId = "CR";
-                }
+                foreach (var btn in new[] { Toggle500, Toggle1000, Toggle1500, Toggle2000 })
+                    btn.IsChecked = false;
+                selectedPlanId = "CR";
             }
         }
 
@@ -751,26 +950,52 @@ namespace arcadeAdminPanel
 
         public class Plan
         {
-            [JsonProperty("id")]
-            public int Id { get; set; }
+            [JsonProperty("id")] public int Id { get; set; }
+            [JsonProperty("planId")] public string PlanId { get; set; }
+            [JsonProperty("planName")] public string PlanName { get; set; }
+            [JsonProperty("recharge_points")] public int RechargePoints { get; set; }
+            [JsonProperty("new_card_bonus")] public int NewCardBonus { get; set; }
+            [JsonProperty("recharge_bonus")] public int RechargeBonus { get; set; }
+            [JsonProperty("amount")] public string Amount { get; set; }
+        }
 
-            [JsonProperty("planId")]
-            public string PlanId { get; set; }
+        // ── getBillNo response model ──────────────────────────────────────────
+        public class BillNoApiResponse
+        {
+            [JsonProperty("status")] public string Status { get; set; }
+            [JsonProperty("bill_no")] public string BillNo { get; set; }
+        }
 
-            [JsonProperty("planName")]
-            public string PlanName { get; set; }
+        // ── getSettings response models ───────────────────────────────────────
+        public class SettingsApiResponse
+        {
+            [JsonProperty("status")] public string Status { get; set; }
+            [JsonProperty("message")] public string Message { get; set; }
+            [JsonProperty("data")] public SettingsData Data { get; set; }
+        }
 
-            [JsonProperty("recharge_points")]
-            public int RechargePoints { get; set; }
+        public class SettingsData
+        {
+            [JsonProperty("business_name")] public string BusinessName { get; set; }
+            [JsonProperty("address")] public string Address { get; set; }
+            [JsonProperty("phone")] public string Phone { get; set; }
+            [JsonProperty("gst_no")] public string GstNo { get; set; }
+            [JsonProperty("receipt_footer")] public string ReceiptFooter { get; set; }
+            [JsonProperty("currency")] public string Currency { get; set; }
+            [JsonProperty("printer_type")] public string PrinterType { get; set; }
+            [JsonProperty("paper_size")] public string PaperSize { get; set; }
+            [JsonProperty("allow_cash")] public int AllowCash { get; set; }
+            [JsonProperty("allow_online")] public int AllowOnline { get; set; }
+        }
 
-            [JsonProperty("new_card_bonus")]
-            public int NewCardBonus { get; set; }
-
-            [JsonProperty("recharge_bonus")]
-            public int RechargeBonus { get; set; }
-
-            [JsonProperty("amount")]
-            public string Amount { get; set; }
+        private class BusinessSettings
+        {
+            public string BusinessName { get; set; } = "";
+            public string Address { get; set; } = "";
+            public string Phone { get; set; } = "";
+            public string GstNo { get; set; } = "";
+            public string Currency { get; set; } = "₹";
+            public string ReceiptFooter { get; set; } = "Thank You | Visit Again..!";
         }
     }
 }

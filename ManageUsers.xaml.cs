@@ -168,6 +168,9 @@ namespace arcadeAdminPanel
         private void RouteToGameInfo(object sender, RoutedEventArgs e)
             => NavigateTo(new GameInfo(Username, Role));
 
+        private void RouteToGameRefund(object sender, RoutedEventArgs e)
+            => NavigateTo(new GameInfo(Username, Role));
+
         private void RouteToPaymentDetails(object sender, RoutedEventArgs e)
             => NavigateTo(new PaymentDetails(Username, Role));
 

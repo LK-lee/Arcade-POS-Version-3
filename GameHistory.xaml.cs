@@ -1,5 +1,6 @@
 ﻿using System;
 using System.Collections.Generic;
+using System.Data;
 using System.IO;
 using System.Linq;
 using System.Net.Http;
@@ -8,6 +9,7 @@ using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Input;
 using System.Windows.Media.Imaging;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement.StartPanel;
 
 namespace arcadeAdminPanel
 {
@@ -88,8 +90,8 @@ namespace arcadeAdminPanel
                 var body = new Dictionary<string, string>
                 {
                     { "action",  "gameReport" },
-                    { "userId",  SessionManager.UserId.ToString()  },
-                    { "token",   SessionManager.Token   }
+                    { "userId",  SessionManager.UserId.ToString() },
+                    { "token",   SessionManager.Token }
                 };
 
                 var response = await _http.PostAsync(url, new FormUrlEncodedContent(body));
@@ -109,7 +111,6 @@ namespace arcadeAdminPanel
                                                .Sum(g => double.TryParse(g.revenue, out double r) ? r : 0)
                                                .ToString("N0");
 
-                    // Optional date from response
                     if (!string.IsNullOrWhiteSpace(apiResult.date))
                         ReportDateText.Text = apiResult.date;
 
@@ -151,7 +152,7 @@ namespace arcadeAdminPanel
                     item.gameName,
                     item.gameId,
                     item.plays,
-                    Revenue = "₹ " + item.revenue
+                    revenue = "₹ " + item.revenue
                 })
                 .ToList();
 
@@ -172,23 +173,17 @@ namespace arcadeAdminPanel
         }
 
         // ═════════════════════════════════════════════════════════════════════
-        //  VIEW DETAILS  –  Drill-down for a specific game
+        //  VIEW DETAILS  –  Drill-down for a specific game (gameCustomers API)
         // ═════════════════════════════════════════════════════════════════════
         private async void ViewDetails_Click(object sender, RoutedEventArgs e)
         {
-            Button btn = sender as Button;
-
-            if (btn == null || btn.Tag == null)
+            if (!(sender is Button btn) || btn.Tag == null)
             {
                 MessageBox.Show("Game ID not found.");
                 return;
             }
 
             string gameId = btn.Tag.ToString();
-
-            // Friendly name for header
-            var matched = _allData.FirstOrDefault(g => g.gameId == gameId);
-            string gameName = matched?.gameName ?? gameId;
 
             string domain = GetDomain();
             if (string.IsNullOrEmpty(domain))
@@ -203,31 +198,39 @@ namespace arcadeAdminPanel
 
                 var body = new Dictionary<string, string>
                 {
-                    { "action",  "Game_Play_Statistics_Details" },
-                    { "gameId",  gameId                         },
-                    { "userId",  SessionManager.UserId.ToString()          },
-                    { "token",   SessionManager.Token           }
+                    { "action", "gameCustomers" },
+                    { "gameId", gameId },
+                    { "userId", SessionManager.UserId.ToString() },
+                    { "token",  SessionManager.Token }
                 };
 
                 var response = await _http.PostAsync(url, new FormUrlEncodedContent(body));
                 response.EnsureSuccessStatusCode();
 
                 string raw = await response.Content.ReadAsStringAsync();
-                var result = JsonSerializer.Deserialize<GameSessionResponse>(raw);
+                var result = JsonSerializer.Deserialize<GameCustomersApiResponse>(raw);
 
                 if (result?.status == "success" && result.data != null)
                 {
-                    DrillDownTitle.Text = $"Player History — {gameName}";
-                    customerHistoryGrid.ItemsSource = result.data;
+                    // ── Populate header + mini-stat cards ──
+                    var game = result.data.game;
+                    DrillDownTitle.Text = $"Player History — {game?.gameName ?? gameId}";
+                    DrillGameId.Text = game?.gameId ?? "—";
+                    DrillTotalPlays.Text = game?.totalPlays.ToString() ?? "—";
+                    DrillTotalCustomers.Text = game?.totalCustomers.ToString() ?? "—";
+                    DrillTotalRevenue.Text = game != null ? "₹ " + game.totalRevenue : "—";
 
-                    // Switch view
-                    GameReportTable.Visibility = Visibility.Collapsed;
+                    // ── Populate customer table ──
+                    customerHistoryGrid.ItemsSource = result.data.customers;
+
+                    // ── Switch view ──
                     SummaryPanel.Visibility = Visibility.Collapsed;
+                    GameReportTable.Visibility = Visibility.Collapsed;
                     CustomerHistoryTable.Visibility = Visibility.Visible;
                 }
                 else
                 {
-                    MessageBox.Show(result?.message ?? "No session records found.", "Info",
+                    MessageBox.Show(result?.message ?? "No customer records found.", "Info",
                                     MessageBoxButton.OK, MessageBoxImage.Information);
                 }
             }
@@ -249,6 +252,7 @@ namespace arcadeAdminPanel
         //  API MODELS
         // ═════════════════════════════════════════════════════════════════════
 
+        // ── gameReport response ──────────────────────────────────────────────
         public class GameReportApiResponse
         {
             public string status { get; set; }
@@ -259,32 +263,53 @@ namespace arcadeAdminPanel
 
         public class GameReportItem
         {
-            public string gameId { get; set; }   // optional – include if API returns it
+            public string gameId { get; set; }
             public string gameName { get; set; }
             public int plays { get; set; }
             public string revenue { get; set; }
         }
 
-        public class GameSessionResponse
+        // ── gameCustomers response ───────────────────────────────────────────
+        // Response shape:
+        // {
+        //   "status": "success",
+        //   "message": "...",
+        //   "data": {
+        //       "game":      { gameId, gameName, totalPlays, totalCustomers, totalRevenue },
+        //       "customers": [ { UID, candName, contactNo, playedCount, totalSpent, lastPlayed } ]
+        //   }
+        // }
+
+        public class GameCustomersApiResponse
         {
             public string status { get; set; }
             public string message { get; set; }
-            public List<GameSessionDetail> data { get; set; }
+            public GameCustomersData data { get; set; }
         }
 
-        public class GameSessionDetail
+        public class GameCustomersData
         {
-            public string sessionId { get; set; }
-            public string playerUid { get; set; }
-            public string playerName { get; set; }
-            public string contactNo { get; set; }
-            public string email { get; set; }
+            public GameSummary game { get; set; }
+            public List<CustomerRecord> customers { get; set; }
+        }
+
+        public class GameSummary
+        {
             public string gameId { get; set; }
             public string gameName { get; set; }
-            public string gameCost { get; set; }
-            public string spentPoints { get; set; }
-            public string rewardPoints { get; set; }
-            public string playedDate { get; set; }
+            public int totalPlays { get; set; }
+            public int totalCustomers { get; set; }
+            public string totalRevenue { get; set; }
+        }
+
+        public class CustomerRecord
+        {
+            public string UID { get; set; }
+            public string candName { get; set; }
+            public string contactNo { get; set; }
+            public int playedCount { get; set; }
+            public string totalSpent { get; set; }
+            public string lastPlayed { get; set; }
         }
 
         // ═════════════════════════════════════════════════════════════════════
@@ -307,7 +332,8 @@ namespace arcadeAdminPanel
         private void RouteToRechargePlans(object sender, RoutedEventArgs e) => Navigate(new RechargePlans(_username, _role));
         private void RouteToRecharge(object sender, RoutedEventArgs e) => Navigate(new Recharge(_username, _role));
         private void RouteToGameInfo(object sender, RoutedEventArgs e) => Navigate(new GameInfo(_username, _role));
-        //private void RouteToGameReport(object sender, RoutedEventArgs e) { /* already here */ }
+        private void RouteToGameRefund(object s, RoutedEventArgs e) => Navigate(new GameRefund(_username, _role));
+        private void RouteToGameReport(object sender, RoutedEventArgs e) { /* already here */ }
         private void RouteToPaymentDetails(object sender, RoutedEventArgs e) => Navigate(new PaymentDetails(_username, _role));
         private void RouteToPremiumCustomers(object sender, RoutedEventArgs e) => Navigate(new PremiumCustomers(_username, _role));
         private void RouteToManageUsers(object sender, RoutedEventArgs e) => Navigate(new ManageUsers(_username, _role));

@@ -1,12 +1,103 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\Users\\kleel\\OneDrive\\Desktop\\Arcade POS Dashboard\\",
-  "Documents": [],
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5402DB12-2D80-483F-A3C2-8C64851BCBE8}|arcadeAdminPanel.csproj|c:\\users\\kleel\\onedrive\\desktop\\arcade pos dashboard\\bills.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5402DB12-2D80-483F-A3C2-8C64851BCBE8}|arcadeAdminPanel.csproj|solutionrelative:bills.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5402DB12-2D80-483F-A3C2-8C64851BCBE8}|arcadeAdminPanel.csproj|c:\\users\\kleel\\onedrive\\desktop\\arcade pos dashboard\\settings.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5402DB12-2D80-483F-A3C2-8C64851BCBE8}|arcadeAdminPanel.csproj|solutionrelative:settings.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5402DB12-2D80-483F-A3C2-8C64851BCBE8}|arcadeAdminPanel.csproj|c:\\users\\kleel\\onedrive\\desktop\\arcade pos dashboard\\bills.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5402DB12-2D80-483F-A3C2-8C64851BCBE8}|arcadeAdminPanel.csproj|solutionrelative:bills.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5402DB12-2D80-483F-A3C2-8C64851BCBE8}|arcadeAdminPanel.csproj|c:\\users\\kleel\\onedrive\\desktop\\arcade pos dashboard\\settings.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{5402DB12-2D80-483F-A3C2-8C64851BCBE8}|arcadeAdminPanel.csproj|solutionrelative:settings.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5402DB12-2D80-483F-A3C2-8C64851BCBE8}|arcadeAdminPanel.csproj|c:\\users\\kleel\\onedrive\\desktop\\arcade pos dashboard\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5402DB12-2D80-483F-A3C2-8C64851BCBE8}|arcadeAdminPanel.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": []
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Bills.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kleel\\OneDrive\\Desktop\\Arcade POS Dashboard\\Bills.xaml.cs",
+              "RelativeDocumentMoniker": "Bills.xaml.cs",
+              "ToolTip": "C:\\Users\\kleel\\OneDrive\\Desktop\\Arcade POS Dashboard\\Bills.xaml.cs",
+              "RelativeToolTip": "Bills.xaml.cs",
+              "ViewState": "AgIAAMgBAAAAAAAAAAAYwNMBAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T13:22:58.127Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Bills.xaml",
+              "DocumentMoniker": "C:\\Users\\kleel\\OneDrive\\Desktop\\Arcade POS Dashboard\\Bills.xaml",
+              "RelativeDocumentMoniker": "Bills.xaml",
+              "ToolTip": "C:\\Users\\kleel\\OneDrive\\Desktop\\Arcade POS Dashboard\\Bills.xaml",
+              "RelativeToolTip": "Bills.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-19T13:22:33.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Settings.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kleel\\OneDrive\\Desktop\\Arcade POS Dashboard\\Settings.xaml.cs",
+              "RelativeDocumentMoniker": "Settings.xaml.cs",
+              "ToolTip": "C:\\Users\\kleel\\OneDrive\\Desktop\\Arcade POS Dashboard\\Settings.xaml.cs",
+              "RelativeToolTip": "Settings.xaml.cs",
+              "ViewState": "AgIAAAgCAAAAAAAAAADwvxMCAABzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T13:19:10.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\kleel\\OneDrive\\Desktop\\Arcade POS Dashboard\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\kleel\\OneDrive\\Desktop\\Arcade POS Dashboard\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAEEBAAAAAAAAAAAIwEYBAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-19T13:18:09.564Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Settings.xaml",
+              "DocumentMoniker": "C:\\Users\\kleel\\OneDrive\\Desktop\\Arcade POS Dashboard\\Settings.xaml",
+              "RelativeDocumentMoniker": "Settings.xaml",
+              "ToolTip": "C:\\Users\\kleel\\OneDrive\\Desktop\\Arcade POS Dashboard\\Settings.xaml",
+              "RelativeToolTip": "Settings.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-05-19T13:01:24.766Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
     }
   ]
 }

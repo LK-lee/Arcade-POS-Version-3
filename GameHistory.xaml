@@ -11,33 +11,33 @@
 
     <Window.Resources>
 
-        <!-- ── DataGrid Column Header ── -->
+        <!-- ── Dark DataGrid Column Header ── -->
         <Style x:Key="DataGridColumnHeaderStyle" TargetType="DataGridColumnHeader">
             <Setter Property="Background">
                 <Setter.Value>
                     <LinearGradientBrush StartPoint="0,0" EndPoint="0,1">
-                        <GradientStop Color="#1e3c72" Offset="0"/>
-                        <GradientStop Color="#2a5298" Offset="1"/>
+                        <GradientStop Color="#0d1b2a" Offset="0"/>
+                        <GradientStop Color="#1e3c72" Offset="1"/>
                     </LinearGradientBrush>
                 </Setter.Value>
             </Setter>
-            <Setter Property="Foreground"               Value="White"/>
+            <Setter Property="Foreground"               Value="#7eb3ff"/>
             <Setter Property="FontWeight"               Value="Bold"/>
-            <Setter Property="FontSize"                 Value="15"/>
-            <Setter Property="Padding"                  Value="14,11"/>
-            <Setter Property="BorderBrush"              Value="#0d1b2a"/>
-            <Setter Property="BorderThickness"          Value="0,0,1,2"/>
+            <Setter Property="FontSize"                 Value="13"/>
+            <Setter Property="Padding"                  Value="14,12"/>
+            <Setter Property="BorderBrush"              Value="#1e3c72"/>
+            <Setter Property="BorderThickness"          Value="0,0,1,1"/>
             <Setter Property="HorizontalContentAlignment" Value="Center"/>
         </Style>
 
-        <!-- ── DataGrid Cell ── -->
+        <!-- ── Dark DataGrid Cell ── -->
         <Style x:Key="DataGridCellStyle" TargetType="DataGridCell">
             <Setter Property="Background"      Value="Transparent"/>
-            <Setter Property="BorderBrush"     Value="#dee2e6"/>
+            <Setter Property="BorderBrush"     Value="#1a2d4a"/>
             <Setter Property="BorderThickness" Value="0,0,1,1"/>
             <Setter Property="Padding"         Value="12,9"/>
-            <Setter Property="FontSize"        Value="14"/>
-            <Setter Property="Foreground"      Value="#2c3e50"/>
+            <Setter Property="FontSize"        Value="13"/>
+            <Setter Property="Foreground"      Value="#c8d8f0"/>
             <Setter Property="Template">
                 <Setter.Value>
                     <ControlTemplate TargetType="DataGridCell">
@@ -53,52 +53,52 @@
             </Setter>
             <Style.Triggers>
                 <Trigger Property="IsSelected" Value="True">
-                    <Setter Property="Background" Value="#e3f2fd"/>
-                    <Setter Property="Foreground"  Value="#1565c0"/>
-                    <Setter Property="BorderBrush" Value="#90caf9"/>
+                    <Setter Property="Background" Value="#1a3a6a"/>
+                    <Setter Property="Foreground"  Value="#ffffff"/>
+                    <Setter Property="BorderBrush" Value="#2a5298"/>
                 </Trigger>
             </Style.Triggers>
         </Style>
 
-        <!-- ── DataGrid Row ── -->
+        <!-- ── Dark DataGrid Row ── -->
         <Style x:Key="DataGridRowStyle" TargetType="DataGridRow">
-            <Setter Property="Background" Value="White"/>
+            <Setter Property="Background" Value="#0a1628"/>
             <Setter Property="Height"     Value="44"/>
             <Style.Triggers>
                 <Trigger Property="AlternationIndex" Value="0">
-                    <Setter Property="Background" Value="#f8f9fa"/>
+                    <Setter Property="Background" Value="#0d1e36"/>
                 </Trigger>
                 <Trigger Property="AlternationIndex" Value="1">
-                    <Setter Property="Background" Value="White"/>
+                    <Setter Property="Background" Value="#091528"/>
                 </Trigger>
                 <Trigger Property="IsMouseOver" Value="True">
-                    <Setter Property="Background" Value="#bbdefb"/>
+                    <Setter Property="Background" Value="#162d52"/>
                     <Setter Property="Cursor"     Value="Hand"/>
                 </Trigger>
                 <Trigger Property="IsSelected" Value="True">
-                    <Setter Property="Background" Value="#90caf9"/>
+                    <Setter Property="Background" Value="#1a3a6a"/>
                 </Trigger>
             </Style.Triggers>
         </Style>
 
-        <!-- ── DataGrid (master) ── -->
+        <!-- ── Dark DataGrid (master) ── -->
         <Style x:Key="ModernDataGridStyle" TargetType="DataGrid">
-            <Setter Property="Background"              Value="White"/>
-            <Setter Property="BorderBrush"             Value="#0d1b2a"/>
-            <Setter Property="BorderThickness"         Value="1"/>
-            <Setter Property="GridLinesVisibility"     Value="All"/>
-            <Setter Property="HorizontalGridLinesBrush" Value="#dee2e6"/>
-            <Setter Property="VerticalGridLinesBrush"   Value="#dee2e6"/>
-            <Setter Property="RowHeaderWidth"          Value="0"/>
-            <Setter Property="SelectionMode"           Value="Single"/>
-            <Setter Property="SelectionUnit"           Value="FullRow"/>
-            <Setter Property="CanUserResizeRows"       Value="False"/>
-            <Setter Property="CanUserAddRows"          Value="False"/>
-            <Setter Property="AlternationCount"        Value="2"/>
-            <Setter Property="AutoGenerateColumns"     Value="False"/>
-            <Setter Property="ColumnHeaderStyle"       Value="{StaticResource DataGridColumnHeaderStyle}"/>
-            <Setter Property="CellStyle"               Value="{StaticResource DataGridCellStyle}"/>
-            <Setter Property="RowStyle"                Value="{StaticResource DataGridRowStyle}"/>
+            <Setter Property="Background"               Value="#0a1628"/>
+            <Setter Property="BorderBrush"              Value="#1e3c72"/>
+            <Setter Property="BorderThickness"          Value="1"/>
+            <Setter Property="GridLinesVisibility"      Value="All"/>
+            <Setter Property="HorizontalGridLinesBrush" Value="#1a2d4a"/>
+            <Setter Property="VerticalGridLinesBrush"   Value="#1a2d4a"/>
+            <Setter Property="RowHeaderWidth"           Value="0"/>
+            <Setter Property="SelectionMode"            Value="Single"/>
+            <Setter Property="SelectionUnit"            Value="FullRow"/>
+            <Setter Property="CanUserResizeRows"        Value="False"/>
+            <Setter Property="CanUserAddRows"           Value="False"/>
+            <Setter Property="AlternationCount"         Value="2"/>
+            <Setter Property="AutoGenerateColumns"      Value="False"/>
+            <Setter Property="ColumnHeaderStyle"        Value="{StaticResource DataGridColumnHeaderStyle}"/>
+            <Setter Property="CellStyle"                Value="{StaticResource DataGridCellStyle}"/>
+            <Setter Property="RowStyle"                 Value="{StaticResource DataGridRowStyle}"/>
         </Style>
 
         <!-- ── Pagination Button ── -->
@@ -161,6 +161,14 @@
             <Setter Property="BorderBrush"     Value="#1e3c72"/>
         </Style>
 
+        <!-- ── Mini Stat Card (used in drill-down game info row) ── -->
+        <Style x:Key="MiniStatStyle" TargetType="Border">
+            <Setter Property="CornerRadius"    Value="10"/>
+            <Setter Property="Padding"         Value="14,10"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="BorderBrush"     Value="#1e3c72"/>
+        </Style>
+
     </Window.Resources>
 
     <Grid>
@@ -180,7 +188,6 @@
 
             <StackPanel>
 
-                <!-- Logo -->
                 <Image x:Name="LogoImage" Width="170" Margin="0,20"
                        HorizontalAlignment="Center"/>
 
@@ -236,13 +243,19 @@
                 </Button>
 
                 <!-- ACTIVE -->
-          <!--      <Button Style="{StaticResource menuButtonActive}" Click="RouteToGameReport">
+     <!--          <Button Style="{StaticResource menuButtonActive}" Click="RouteToGameReport">
                     <StackPanel Orientation="Horizontal">
                         <fa:IconImage Icon="ChartBar"     Style="{StaticResource ActiveMenuButtonIcon}"/>
                         <TextBlock   Text="Game Report"   Style="{StaticResource ActiveMenuButtonText}"/>
                     </StackPanel>
-                </Button> -->
-
+                </Button>
+-->
+                <Button x:Name="MenuGameRefund" Style="{StaticResource menuButton}" Click="RouteToGameRefund" Visibility="Visible">
+                    <StackPanel Orientation="Horizontal">
+                        <fa:IconImage Icon="Undo"   Style="{StaticResource menuButtonIcon}"/>
+                        <TextBlock   Text="Game Refund" Style="{StaticResource menuButtonText}"/>
+                    </StackPanel>
+                </Button>
                 <Button Style="{StaticResource menuButton}" Click="RouteToPaymentDetails">
                     <StackPanel Orientation="Horizontal">
                         <fa:IconImage Icon="SyncAlt"       Style="{StaticResource menuButtonIcon}"/>
@@ -286,7 +299,7 @@
             <Border.Background>
                 <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1">
                     <GradientStop Color="#09203F" Offset="0"/>
-                    <GradientStop Color="#ffffff" Offset="1"/>
+                    <GradientStop Color="#040d1a" Offset="1"/>
                 </LinearGradientBrush>
             </Border.Background>
 
@@ -304,7 +317,7 @@
                            Foreground="#ccd7ff"
                            Margin="10,10,10,6"/>
 
-                <!-- ══ SUMMARY CARDS (visible on Game Report list) ══ -->
+                <!-- ══ SUMMARY CARDS (Game Report list view) ══ -->
                 <Grid x:Name="SummaryPanel" Grid.Row="1" Margin="10,6,10,10">
                     <Grid.ColumnDefinitions>
                         <ColumnDefinition Width="*"/>
@@ -316,15 +329,15 @@
                     <Border Grid.Column="0" Style="{StaticResource SummaryCardStyle}" Margin="0,0,8,0">
                         <Border.Background>
                             <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
-                                <GradientStop Color="#1a2a4a" Offset="0"/>
-                                <GradientStop Color="#243b6e" Offset="1"/>
+                                <GradientStop Color="#0d1e36" Offset="0"/>
+                                <GradientStop Color="#162d52" Offset="1"/>
                             </LinearGradientBrush>
                         </Border.Background>
                         <StackPanel>
                             <StackPanel Orientation="Horizontal">
                                 <fa:IconImage Icon="Gamepad" Width="20" Height="20"
                                               Foreground="#7eb3ff" Margin="0,0,8,0"/>
-                                <TextBlock Text="Total Games" Foreground="#a0b4d0"
+                                <TextBlock Text="Total Games" Foreground="#6888aa"
                                            FontSize="13" VerticalAlignment="Center"/>
                             </StackPanel>
                             <TextBlock x:Name="TotalGamesText" Text="—"
@@ -337,15 +350,15 @@
                     <Border Grid.Column="1" Style="{StaticResource SummaryCardStyle}" Margin="4,0,4,0">
                         <Border.Background>
                             <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
-                                <GradientStop Color="#1a3a2a" Offset="0"/>
-                                <GradientStop Color="#1f5c3e" Offset="1"/>
+                                <GradientStop Color="#0d2218" Offset="0"/>
+                                <GradientStop Color="#0f3624" Offset="1"/>
                             </LinearGradientBrush>
                         </Border.Background>
                         <StackPanel>
                             <StackPanel Orientation="Horizontal">
                                 <fa:IconImage Icon="PlayCircle" Width="20" Height="20"
                                               Foreground="#5de2a0" Margin="0,0,8,0"/>
-                                <TextBlock Text="Total Plays" Foreground="#9dcfb5"
+                                <TextBlock Text="Total Plays" Foreground="#4a8a6a"
                                            FontSize="13" VerticalAlignment="Center"/>
                             </StackPanel>
                             <TextBlock x:Name="TotalPlaysText" Text="—"
@@ -358,15 +371,15 @@
                     <Border Grid.Column="2" Style="{StaticResource SummaryCardStyle}" Margin="8,0,0,0">
                         <Border.Background>
                             <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
-                                <GradientStop Color="#3a2a10" Offset="0"/>
-                                <GradientStop Color="#6b4c10" Offset="1"/>
+                                <GradientStop Color="#221a08" Offset="0"/>
+                                <GradientStop Color="#362a0f" Offset="1"/>
                             </LinearGradientBrush>
                         </Border.Background>
                         <StackPanel>
                             <StackPanel Orientation="Horizontal">
                                 <fa:IconImage Icon="MoneyBill" Width="20" Height="20"
                                               Foreground="#ffd166" Margin="0,0,8,0"/>
-                                <TextBlock Text="Total Revenue" Foreground="#d4b87a"
+                                <TextBlock Text="Total Revenue" Foreground="#7a6030"
                                            FontSize="13" VerticalAlignment="Center"/>
                             </StackPanel>
                             <TextBlock x:Name="TotalRevenueText" Text="—"
@@ -386,7 +399,7 @@
                     <Border.Background>
                         <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1.5">
                             <GradientStop Color="#09203F" Offset="0"/>
-                            <GradientStop Color="#000"    Offset="1"/>
+                            <GradientStop Color="#040d1a" Offset="1"/>
                         </LinearGradientBrush>
                     </Border.Background>
 
@@ -398,7 +411,7 @@
                         </Grid.RowDefinitions>
 
                         <!-- Table header bar -->
-                        <Grid Grid.Row="0" Margin="14,12,14,6">
+                        <Grid Grid.Row="0" Margin="16,14,16,6">
                             <Grid.ColumnDefinitions>
                                 <ColumnDefinition Width="*"/>
                                 <ColumnDefinition Width="Auto"/>
@@ -414,10 +427,10 @@
 
                             <TextBlock x:Name="ReportDateText"
                                        Grid.Column="1"
-                                       Foreground="#a0b4d0"
-                                       FontSize="14"
+                                       Foreground="#6888aa"
+                                       FontSize="13"
                                        VerticalAlignment="Center"
-                                       Margin="0,0,10,0"/>
+                                       Margin="0,0,4,0"/>
                         </Grid>
 
                         <!-- DataGrid -->
@@ -449,9 +462,9 @@
                         <StackPanel Grid.Row="2"
                                     Orientation="Horizontal"
                                     HorizontalAlignment="Right"
-                                    Margin="10,6,10,10">
+                                    Margin="10,6,14,12">
                             <TextBlock x:Name="PageInfoText"
-                                       Foreground="#a0b4d0" FontSize="13"
+                                       Foreground="#6888aa" FontSize="13"
                                        VerticalAlignment="Center" Margin="0,0,14,0"/>
                             <Button Content="◀  Previous" Width="100"
                                     Click="PreviousPage"
@@ -476,18 +489,19 @@
                     <Border.Background>
                         <LinearGradientBrush StartPoint="0.5,0" EndPoint="0.5,1.5">
                             <GradientStop Color="#09203F" Offset="0"/>
-                            <GradientStop Color="#000"    Offset="1"/>
+                            <GradientStop Color="#040d1a" Offset="1"/>
                         </LinearGradientBrush>
                     </Border.Background>
 
                     <Grid>
                         <Grid.RowDefinitions>
                             <RowDefinition Height="Auto"/>
+                            <RowDefinition Height="Auto"/>
                             <RowDefinition Height="*"/>
                         </Grid.RowDefinitions>
 
                         <!-- Header bar -->
-                        <Grid Grid.Row="0" Margin="14,12,14,6">
+                        <Grid Grid.Row="0" Margin="16,14,16,10">
                             <Grid.ColumnDefinitions>
                                 <ColumnDefinition Width="*"/>
                                 <ColumnDefinition Width="Auto"/>
@@ -508,19 +522,93 @@
                                     Click="BackToReport_Click"/>
                         </Grid>
 
+                        <!-- Game Summary Mini-Cards (drill-down) -->
+                        <Grid x:Name="GameSummaryPanel" Grid.Row="1" Margin="14,0,14,12">
+                            <Grid.ColumnDefinitions>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="*"/>
+                                <ColumnDefinition Width="*"/>
+                            </Grid.ColumnDefinitions>
+
+                            <!-- Game ID -->
+                            <Border Grid.Column="0" Style="{StaticResource MiniStatStyle}" Margin="0,0,6,0">
+                                <Border.Background>
+                                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                                        <GradientStop Color="#0d1e36" Offset="0"/>
+                                        <GradientStop Color="#162d52" Offset="1"/>
+                                    </LinearGradientBrush>
+                                </Border.Background>
+                                <StackPanel>
+                                    <TextBlock Text="GAME ID" Foreground="#4a6888" FontSize="11" FontWeight="Bold"/>
+                                    <TextBlock x:Name="DrillGameId" Text="—"
+                                               Foreground="#7eb3ff" FontSize="20"
+                                               FontWeight="Bold" Margin="0,4,0,0"/>
+                                </StackPanel>
+                            </Border>
+
+                            <!-- Total Plays -->
+                            <Border Grid.Column="1" Style="{StaticResource MiniStatStyle}" Margin="6,0,6,0">
+                                <Border.Background>
+                                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                                        <GradientStop Color="#0d2218" Offset="0"/>
+                                        <GradientStop Color="#0f3624" Offset="1"/>
+                                    </LinearGradientBrush>
+                                </Border.Background>
+                                <StackPanel>
+                                    <TextBlock Text="TOTAL PLAYS" Foreground="#2d6644" FontSize="11" FontWeight="Bold"/>
+                                    <TextBlock x:Name="DrillTotalPlays" Text="—"
+                                               Foreground="#5de2a0" FontSize="20"
+                                               FontWeight="Bold" Margin="0,4,0,0"/>
+                                </StackPanel>
+                            </Border>
+
+                            <!-- Total Customers -->
+                            <Border Grid.Column="2" Style="{StaticResource MiniStatStyle}" Margin="6,0,6,0">
+                                <Border.Background>
+                                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                                        <GradientStop Color="#1a0d36" Offset="0"/>
+                                        <GradientStop Color="#2a1652" Offset="1"/>
+                                    </LinearGradientBrush>
+                                </Border.Background>
+                                <StackPanel>
+                                    <TextBlock Text="CUSTOMERS" Foreground="#4a2d88" FontSize="11" FontWeight="Bold"/>
+                                    <TextBlock x:Name="DrillTotalCustomers" Text="—"
+                                               Foreground="#b39dff" FontSize="20"
+                                               FontWeight="Bold" Margin="0,4,0,0"/>
+                                </StackPanel>
+                            </Border>
+
+                            <!-- Total Revenue -->
+                            <Border Grid.Column="3" Style="{StaticResource MiniStatStyle}" Margin="6,0,0,0">
+                                <Border.Background>
+                                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                                        <GradientStop Color="#221a08" Offset="0"/>
+                                        <GradientStop Color="#362a0f" Offset="1"/>
+                                    </LinearGradientBrush>
+                                </Border.Background>
+                                <StackPanel>
+                                    <TextBlock Text="REVENUE" Foreground="#6a500a" FontSize="11" FontWeight="Bold"/>
+                                    <TextBlock x:Name="DrillTotalRevenue" Text="—"
+                                               Foreground="#ffd166" FontSize="20"
+                                               FontWeight="Bold" Margin="0,4,0,0"/>
+                                </StackPanel>
+                            </Border>
+                        </Grid>
+
                         <!-- Customer DataGrid -->
                         <DataGrid x:Name="customerHistoryGrid"
-                                  Grid.Row="1"
+                                  Grid.Row="2"
                                   Style="{StaticResource ModernDataGridStyle}"
                                   IsReadOnly="True"
-                                  Margin="10,4,10,10">
+                                  Margin="10,0,10,10">
                             <DataGrid.Columns>
-                                <DataGridTextColumn Header="Player Name"  Binding="{Binding playerName}"  Width="2*"/>
-                                <DataGridTextColumn Header="Contact"      Binding="{Binding contactNo}"   Width="1.5*"/>
-                                <DataGridTextColumn Header="Email"        Binding="{Binding email}"       Width="2*"/>
-                                <DataGridTextColumn Header="Spent Points" Binding="{Binding spentPoints}" Width="1.2*"/>
-                                <DataGridTextColumn Header="Reward Pts"   Binding="{Binding rewardPoints}" Width="1.2*"/>
-                                <DataGridTextColumn Header="Played On"    Binding="{Binding playedDate}"  Width="1.5*"/>
+                                <DataGridTextColumn Header="Player Name"   Binding="{Binding candName}"     Width="2*"/>
+                                <DataGridTextColumn Header="UID"           Binding="{Binding UID}"          Width="1.4*"/>
+                                <DataGridTextColumn Header="Contact"       Binding="{Binding contactNo}"    Width="1.5*"/>
+                                <DataGridTextColumn Header="Played Count"  Binding="{Binding playedCount}"  Width="1.2*"/>
+                                <DataGridTextColumn Header="Total Spent"   Binding="{Binding totalSpent}"   Width="1.2*"/>
+                                <DataGridTextColumn Header="Last Played"   Binding="{Binding lastPlayed}"   Width="1.8*"/>
                             </DataGrid.Columns>
                         </DataGrid>
                     </Grid>
